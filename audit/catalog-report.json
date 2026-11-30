@@ -167290,9 +167290,9 @@
       "sha256": "1e4b9866642c5f751948d2f524d4a861921dcf7729359756ba3bf462614c9cce"
     },
     {
-      "bytes": 40682,
+      "bytes": 39854,
       "path": "games/arkhamhorror/content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheDevourerBelow/behavior.js",
-      "sha256": "af93bdd1e1016c8d35168f7e814279d23d55a472c8bcb426bc4fe3008a5a2c55"
+      "sha256": "eba4d77437ffda09efdac8ce8088830cd0130448a5bc01103e763841bb8c4d51"
     },
     {
       "bytes": 31771,
@@ -167300,9 +167300,9 @@
       "sha256": "b8a48d55add50f9c9032f462c2e166d236ec11c6abb81e89cbff67d1d0756f77"
     },
     {
-      "bytes": 3734,
+      "bytes": 3756,
       "path": "games/arkhamhorror/content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheDevourerBelow/index.js",
-      "sha256": "f6b26cb056dbe85733744033d500d5f4a7cc5e3c33571ee036376c689a2ea5c0"
+      "sha256": "a31c870c56af6e7f8c9f3a0eef2f5157222131128ddf3d3c6c33a641ba5d0663"
     },
     {
       "bytes": 720,
@@ -167310,19 +167310,19 @@
       "sha256": "a33fabad870d0b965687f1be6d92b075fb45bfe8c0d30b6ffd6be4e252c5a90e"
     },
     {
-      "bytes": 24262,
+      "bytes": 23218,
       "path": "games/arkhamhorror/content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheGathering/behavior.js",
-      "sha256": "9df493cf02a19051197ce4a9e9c82034c4edcc300165a7f36b46bad8b49ed3e4"
+      "sha256": "28413970ac9d4043df51a7264a5513c644f33a9e6fc29b1cbbaa39a4446273cd"
     },
     {
-      "bytes": 21614,
+      "bytes": 21608,
       "path": "games/arkhamhorror/content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheGathering/definition.js",
-      "sha256": "7280ba814ec24e305ae374a3a411ef55e19f7f2b6ede8f3b43ed042b7829b5eb"
+      "sha256": "ca86c4c07b5878a311d992629c941c5f2176e446ee7c53d452329ba78664f9e7"
     },
     {
-      "bytes": 3063,
+      "bytes": 3031,
       "path": "games/arkhamhorror/content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheGathering/index.js",
-      "sha256": "9e3989a95002083260b923f79a6a691d44b0412e09b2ce164c02f97b12e936a0"
+      "sha256": "7937e1ccbd97262515ec4f8b042dda219bf165264524db4cc21e51475e7439da"
     },
     {
       "bytes": 584,
@@ -167340,9 +167340,9 @@
       "sha256": "61d1e4f6ca38534757e739f1f64d6ac77e8a38da3e5e9068961265f99ec8666e"
     },
     {
-      "bytes": 3575,
+      "bytes": 3593,
       "path": "games/arkhamhorror/content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheMidnightMasks/index.js",
-      "sha256": "9e833bdfe4692856603f9e43e2b04f2869af7653b6eec23b480fa4afdc3f83c9"
+      "sha256": "93df45dc32c85a04e001c7d3591e4cbfdea4fd4402d5b868943766bf8896fb70"
     },
     {
       "bytes": 436,
@@ -167415,9 +167415,9 @@
       "sha256": "1f0cbbba9ade5f817260e8cff33c64d39275b046e61b71519301dfd98124144b"
     },
     {
-      "bytes": 2548,
+      "bytes": 2595,
       "path": "games/arkhamhorror/content/campaigns/returnToTheDunwichLegacy/scenarios/returnToTheEssexCountyExpress/behavior.js",
-      "sha256": "5e9d728e5e3664b8052b173ebf30bb2f83a355f772836bb5bb425c8b14c19347"
+      "sha256": "3dfd1675377e6ff73e2ad72225a26017e9798d197d2ef56af654f63160803769"
     },
     {
       "bytes": 3873,
@@ -167475,14 +167475,14 @@
       "sha256": "79b1a153910a73c3dcba568d647b92e36ba026fc4860d7f409bc3bad9d60c9fa"
     },
     {
-      "bytes": 1858,
+      "bytes": 1643,
       "path": "games/arkhamhorror/content/campaigns/returnToTheDunwichLegacy/scenarios/returnToUndimensionedAndUnseen/behavior.js",
-      "sha256": "8e7887726223981284a061dde7b42aae7d6c9f0ed8107e177d79f027b048380c"
+      "sha256": "41bd8b592504d050ffa28c467ac7937bd1be5140c0f21429eae6007019140ad2"
     },
     {
-      "bytes": 3111,
+      "bytes": 3164,
       "path": "games/arkhamhorror/content/campaigns/returnToTheDunwichLegacy/scenarios/returnToUndimensionedAndUnseen/definition.js",
-      "sha256": "cc571e8c506f6ea8a4e633e6a797dece57ef6224c570fd553d53603ecf900a38"
+      "sha256": "c680a621da779a6bf6925bf5dcee96399a61f376d5570513dd889ddc97de0c8d"
     },
     {
       "bytes": 1093,
@@ -167530,9 +167530,9 @@
       "sha256": "5f7fda5846416b8002ccd698e826f9ea4ca6df9b0f15b884850f147186d5db4e"
     },
     {
-      "bytes": 4580,
+      "bytes": 5183,
       "path": "games/arkhamhorror/content/campaigns/returnToThePathToCarcosa/scenario-utils.js",
-      "sha256": "d05b90ed5fa5efc28cfaccdb37008d3d69b9da6885fbb67a3f03b9c8e53a3d33"
+      "sha256": "6afd215a790ca125b5075d28049fb51d02228cdb288fdc851f0edd41fd5edd5b"
     },
     {
       "bytes": 4112,
@@ -171137,7 +171137,7 @@
     {
       "bytes": 1486,
       "path": "games/arkhamhorror/src/cards/12-a-3-acceptance.js",
-      "sha256": "2e6cf405485d0fce9c4ffe2380d33f1371faacc81b60ec70a65d2996efa461d2"
+      "sha256": "2382e5e2a0fc6f533754a62d697bf8a40f50b36d298ebcc5658489a9f436c4bc"
     },
     {
       "bytes": 1282,
@@ -171150,9 +171150,9 @@
       "sha256": "bbfe98302e964572a186703bf44dfe836439f6e9ed558514889b415cb08629bf"
     },
     {
-      "bytes": 1068,
+      "bytes": 1604,
       "path": "games/arkhamhorror/src/cards/50-a-acceptance.js",
-      "sha256": "736f75bdbf6bf5467114ca7bb1db2faf157a4303b1051eca512ce2c7c72bac71"
+      "sha256": "4d331107d908016c9bf0b85037586b962138f92798cbfa47a6e192ea27787b58"
     },
     {
       "bytes": 1047,
@@ -173065,9 +173065,9 @@
       "sha256": "c30351241e4dbee0947d22fab559c6f43876d575a250bf058baf3727b40f9593"
     },
     {
-      "bytes": 216733,
+      "bytes": 217469,
       "path": "games/arkhamhorror/src/cards/encounter-entries/index.js",
-      "sha256": "97dac178d50741ad5221ef33d30e960d9e34a39eacde1af3943535575cfbdb09"
+      "sha256": "1f44d509097e6638463d73c9d433fb8547db20e2b1e0b43e34cc0eee8247d6c5"
     },
     {
       "bytes": 436,
@@ -173675,14 +173675,34 @@
       "sha256": "faf0228cad6ea45500e364a35e8f66dcd1014786ed675dc0c127b250c7e78a0a"
     },
     {
-      "bytes": 1224,
+      "bytes": 1138,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/_shared/ghouls_of_umôrdhoth/50040.js",
-      "sha256": "6c38f74b611b35c00f5ef57b5f86d76f7ea46d95c3ea609d1943e697af960fe7"
+      "sha256": "e4f69b98aaed7f2f18987be9914cd23983e83a02e1d03f0389233305dae8df51"
+    },
+    {
+      "bytes": 121,
+      "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheDevourerBelow/50035.js",
+      "sha256": "cbb76b9f130aa1b435578651b44bfdcc3281ca487abdd15a3227f401326ac75f"
     },
     {
       "bytes": 1935,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheDevourerBelow/50037.js",
       "sha256": "422c6718345443ceb9a11757d18851cb42a7bf0591a5b4370ed66236b6f40c75"
+    },
+    {
+      "bytes": 118,
+      "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheGathering/50014.js",
+      "sha256": "ca27135d2e33c1238740f6ebef8f04383cecd00507bea38ba00c33f5b94a1cd2"
+    },
+    {
+      "bytes": 357,
+      "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheGathering/50015.js",
+      "sha256": "e44dd84df6e7c9553e40ff23e84d17d911edbbe7d3ecd3be983d608c12aac8ab"
+    },
+    {
+      "bytes": 584,
+      "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheGathering/50016.js",
+      "sha256": "0c887f3972b0f9b1ff8bbec4ac70f3d0cb5cb47a6cb785e10728a480e9fa84bb"
     },
     {
       "bytes": 883,
@@ -173712,17 +173732,27 @@
     {
       "bytes": 1262,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheGathering/50024.js",
-      "sha256": "cad4a4c1831576f226e82d0f8aa826ff0a909203508df0636ad8a8885638459b"
+      "sha256": "02f79041d7134cf829675a0e37bda2974835ee4bcdc2bbc67d984da2422c9ac3"
     },
     {
-      "bytes": 1083,
+      "bytes": 1081,
+      "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheMidnightMasks/50027.js",
+      "sha256": "033d09dd10e0064154fd73d7fde72af57ed061be9d1845bb68b2f49e9bffd05b"
+    },
+    {
+      "bytes": 1979,
+      "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheMidnightMasks/50030.js",
+      "sha256": "396ed5c295528fc0bd16e416facb20955cd4d6e3697ccb0abb902900c7949822"
+    },
+    {
+      "bytes": 1079,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheMidnightMasks/50031.js",
-      "sha256": "c74d045128c0fb22ee56407f29195b9236a1dbc943e5380e1c950d338354d21c"
+      "sha256": "95b3c1c3dc523a1cfe050d06de880f7a2ed2e289cfc1947f4e3b9894c0bef754"
     },
     {
-      "bytes": 1324,
+      "bytes": 1447,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheMidnightMasks/50044.js",
-      "sha256": "0878f8592c29e47e899fe32351a27e26269bcca6af3bf6a10ca8bdbd383d1be3"
+      "sha256": "197387f75dba27c11366aac31ecc46d47be9faf1b0fbfc036debed7051fb1c61"
     },
     {
       "bytes": 1198,
@@ -173730,39 +173760,39 @@
       "sha256": "3cd5adfa2545b5afc812aec3d10ba81d1e0cc6bf00eb6c24c88820e9ffe8ba3c"
     },
     {
-      "bytes": 1421,
+      "bytes": 926,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToNightOfTheZealot/returnToTheMidnightMasks/50046.js",
-      "sha256": "faed0dfe3fc2676465aaa00318f89ebe23ef98aafbe0c1fb1a1f13b7521ac59c"
+      "sha256": "b209a15c736e0ad5632889a0769e11a79cd1d38d43994ae94f6d116b62e926e8"
     },
     {
-      "bytes": 878,
+      "bytes": 885,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/_shared/beyond_the_threshold/51061.js",
-      "sha256": "23e7bfd83200638358cdcec5f8bf8c8b1511b9661c8285680dd3513b3d17109f"
+      "sha256": "b92b3d0eba696b3f950a45a5d9dce38fbf9393a63e4d7a5b559e08e257780baf"
     },
     {
-      "bytes": 683,
+      "bytes": 1779,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/_shared/creeping_cold/51066.js",
-      "sha256": "bdca6aef14ecf905db342bf070774929ab58dddd2897916afb9522b8fb5b4f4e"
+      "sha256": "a6ed12ab1559ed4e4c44f85db763b8fc62a9e5bae96ed7a99d1f57efa26a20fe"
     },
     {
-      "bytes": 1319,
+      "bytes": 1383,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/_shared/erratic_fear/51068.js",
-      "sha256": "e061e26151608f7174dfdd4b9468f8ac6d54fa19a98d71ade45d3f856ab8d806"
+      "sha256": "a98b62968ebf7d9834d550543ee41324e4ef36a0b0eacda9b9ae1fa9676101be"
     },
     {
-      "bytes": 1021,
+      "bytes": 926,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/_shared/resurgent_evils/51064.js",
-      "sha256": "e64589fec52e4646535942027f529667ea1412f10c49a0754e897cc42778b5b1"
+      "sha256": "8c5814b15abd0515a9661aa85e5b2d137b49a4f13775d487866194098de72509"
     },
     {
-      "bytes": 705,
+      "bytes": 746,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/_shared/yog_sothoths_emissaries/51071.js",
-      "sha256": "a7605e95651f8739bc195d17e45e9593d4a49361fe691b5e9ee0eeb3111c9154"
+      "sha256": "fdcc88f38f7743f00d2f523a3d8b259c66e7463bdcbb56470baa96cc061e9695"
     },
     {
-      "bytes": 605,
+      "bytes": 735,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/returnToExtracurricularActivities/51014.js",
-      "sha256": "f3381a7d1632032971d02a1120a7f32d54cd02526fd8428f3243e0780171fde2"
+      "sha256": "050b9de4e361cdd51d5f135327fb7a0fc54dcb7c96345328abc1f4e77d523636"
     },
     {
       "bytes": 547,
@@ -173770,14 +173800,24 @@
       "sha256": "c6615d19f3690f8e3305a6a5300e563631b26ec672c4da78c7ec5a2a545af7e1"
     },
     {
-      "bytes": 550,
+      "bytes": 806,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/returnToTheEssexCountyExpress/51030.js",
-      "sha256": "19bfe4db4fb4c11690a3cb9bf30d37e2994c851626cc42d3400ead8570c5ab37"
+      "sha256": "3afd21e6b799edf0e980aa1c00392797cbd496e5c0e946ca3b7201ee9f496df8"
     },
     {
-      "bytes": 1006,
+      "bytes": 274,
+      "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/returnToUndimensionedAndUnseen/51043.js",
+      "sha256": "6d2449e7a7d92ae8dfe3192ba96d262ef325f9da1077c4bd434634879dd9a2cf"
+    },
+    {
+      "bytes": 270,
+      "path": "games/arkhamhorror/src/cards/encounter-entries/returnToTheDunwichLegacy/returnToUndimensionedAndUnseen/51044.js",
+      "sha256": "860050da7b683e7a8204f7d0875563041bdca4ffd8dc1183364edae647e2772c"
+    },
+    {
+      "bytes": 452,
       "path": "games/arkhamhorror/src/cards/encounter-entries/returnToThePathToCarcosa/_shared/decaying_reality/52066.js",
-      "sha256": "65080ca8ddea69c3488792dac3946a45a080e64f237f22344669b4fe1a277f37"
+      "sha256": "ce3c7072153347d4dbb0baced9b01a0187ef9f7b078758d9452933e1ee8cf931"
     },
     {
       "bytes": 699,
@@ -192225,9 +192265,9 @@
       "sha256": "82c8e21670e5408ef892855107889cada30da8dbedf060480489bbd89b5af184"
     },
     {
-      "bytes": 443,
+      "bytes": 483,
       "path": "games/arkhamhorror/src/cards/entries/51011.js",
-      "sha256": "bf851b2fe283011c8be4f0738930f811ea5065f413a495f5dc9de4e144c021ff"
+      "sha256": "5f8140bef7da8cfc90a0a8c16d8e93f0194028d1f95ebfd8a485048078699d1a"
     },
     {
       "bytes": 705,
@@ -194300,9 +194340,9 @@
       "sha256": "53bd710733b4c8e6b0def7a536e5ad20d0124a4c2d8049b52f54040f586ac7d9"
     },
     {
-      "bytes": 129932,
+      "bytes": 129950,
       "path": "games/arkhamhorror/src/engine/api-misc.js",
-      "sha256": "c9cfa58d3ef059e4492827bab8cfc07f109383a3c62970f9c04d6004cc77d763"
+      "sha256": "1bfed037e9e2c1910bb3d90f6d9ac1be2b2f837066c0c67894b168f713a1d4ca"
     },
     {
       "bytes": 17721,
@@ -194380,9 +194420,9 @@
       "sha256": "5a275c26562932f414a38f54e3b4255b92a21010fd65105e2fcbd32a93c813a1"
     },
     {
-      "bytes": 5474,
+      "bytes": 5584,
       "path": "games/arkhamhorror/src/engine/card-lookup.js",
-      "sha256": "e9e000edc3863eb2626d1c3033de7c6e9c44a3bb076c19d45734e5f7ae312896"
+      "sha256": "91306931948849277e78e9f381f0d00513b2170dfcd809624f1df36312b9c67d"
     },
     {
       "bytes": 25069,
@@ -194435,9 +194475,9 @@
       "sha256": "4a67794c761bc1bba0fcfd8b6b1adc62ed244deb128cfd50e6650a71ff91c915"
     },
     {
-      "bytes": 65268,
+      "bytes": 65951,
       "path": "games/arkhamhorror/src/engine/combat.js",
-      "sha256": "3bb62ff180b3295e8451980c8282e01139ac81726c55fd9c4cd558ca0d37fe2c"
+      "sha256": "fd47088f4bf3777b5b366692577320f5cbfe935cb56096b54fa6d952390d8eb1"
     },
     {
       "bytes": 6056,
@@ -194465,9 +194505,9 @@
       "sha256": "27777358070a3245802b15ef4d6eaaecf70b5181d7237449179313fbde180fb1"
     },
     {
-      "bytes": 48232,
+      "bytes": 48601,
       "path": "games/arkhamhorror/src/engine/deck-ops.js",
-      "sha256": "da6819c767a6cfc08bedb539fb35092089db110106adcc695301517da44abccf"
+      "sha256": "5cf8e2410f6272f2f7e55efccb8b16b95f01b8b11329d947022d42f64e7da543"
     },
     {
       "bytes": 6750,
@@ -194530,14 +194570,14 @@
       "sha256": "d6a9f8ade7fc32518f3032c754a8d39ad943c92182c16d978fef2529c75e5d50"
     },
     {
-      "bytes": 55723,
+      "bytes": 55786,
       "path": "games/arkhamhorror/src/engine/encounter.js",
-      "sha256": "51772698ac484921d7ec80ad17b73e2943e2f1913e4c88fb492e81de59afaae0"
+      "sha256": "f0e094dcbb224bda4501289353e7f80319bee3c110917e6f7cd85e4c0f8b224c"
     },
     {
-      "bytes": 92968,
+      "bytes": 93311,
       "path": "games/arkhamhorror/src/engine/enemies.js",
-      "sha256": "a6a5b6c47d150ba38a94fb7d73acb8b9ab6917052ea87d39c2a6aa64e258b077"
+      "sha256": "79ec0be04ab499e9ad0228f3e9d30271b3d4b86a476d6a1237cd73af84da08ec"
     },
     {
       "bytes": 2196,
@@ -194550,9 +194590,9 @@
       "sha256": "6446e1e4f2f2faf0f33435ee62519b539790e838dc7fbb6215b80db209308c24"
     },
     {
-      "bytes": 2224,
+      "bytes": 2550,
       "path": "games/arkhamhorror/src/engine/enemy-damage.js",
-      "sha256": "6dc9261c3959ef085734e5dad983022ad41ec13e01423c8a1002c082174cea53"
+      "sha256": "c960ba336628c2d158cc9cae6d20a19aa4a2a1ec51fe27a5528a551fbaabe111"
     },
     {
       "bytes": 6665,
@@ -194610,9 +194650,9 @@
       "sha256": "9e3dd6c306db63a6c58c379a9dd431e99545428104a6810640910abf5806f135"
     },
     {
-      "bytes": 189219,
+      "bytes": 189237,
       "path": "games/arkhamhorror/src/engine/engine.js",
-      "sha256": "0a07ae602cad69e3fad767e771167fbd1e550915547b75d7a65db317661dc3f4"
+      "sha256": "08849bb8345d777abeb82a4e982a9aa4260d3d026b4c7afa0c5dfa9f9fa35913"
     },
     {
       "bytes": 6159,
@@ -194745,9 +194785,9 @@
       "sha256": "c03411577dc3ee280fcc39eaa9723761c4c5fcfb32331e6740d9cdd13c667e77"
     },
     {
-      "bytes": 58291,
+      "bytes": 58537,
       "path": "games/arkhamhorror/src/engine/harm-threat.js",
-      "sha256": "a0c7228c33323c2d2091e30cf7f306ab009725578529c97ff878b6da07e0fe64"
+      "sha256": "eb5a098f6f6816eb3146cea6ac1d73750c91d4b05b8a98d222040a10c68dbf74"
     },
     {
       "bytes": 2926,
@@ -195115,9 +195155,9 @@
       "sha256": "0c8e1117ca237fcbeddde18d55d6820049c6c9fbf0760b0bded8a93023621914"
     },
     {
-      "bytes": 152048,
+      "bytes": 152196,
       "path": "games/arkhamhorror/src/engine/scenario-runtime.js",
-      "sha256": "b4bfa611a3945870bbb60e83e99226c19914c12d522ff93495536a2160581f2a"
+      "sha256": "65f8c99b52b9febef90315faf9efce422f2fb2cf86926b00748bbed5becdc035"
     },
     {
       "bytes": 3045,
@@ -195520,7 +195560,7 @@
     "raw": "catalog/sources 按来源保存完整原始记录，包括 linked_card 与构筑限制；provenance 按原始字段路径定位。"
   },
   "quarantined": [],
-  "resourceVersion": "6b408f2d9b5367cbf0502cb15857a4467a92797de54a3104e4c37cb5b90ac067",
+  "resourceVersion": "49bc76fbb6d057d380866e41616a14f246e0405abeeceb07b05d4c7f847db9b9",
   "schemaVersion": 1,
   "sourceManifest": [
     {

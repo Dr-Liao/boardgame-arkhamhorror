@@ -35,7 +35,9 @@ export const behavior = {
   locationRevealed(state, location, api) {
     base.locationRevealed?.(state, location, api)
     // 51028 车头：揭示后把放在一边的火车机修工放置入场。
-    if ((location.originalCode || location.code) === '51028') api.storyAsset?.('51031', location.id)
+    if ((location.originalCode || location.code) === '51028' && api.storyAsset?.('51031', location.id)) {
+      api.takeFromSetAside('51031')
+    }
   },
   // 51026 烟雾缭绕推进时生成背面敌人列车主宰（卡背 51026b）。
   agendaAdvancing(state, agenda, api) {

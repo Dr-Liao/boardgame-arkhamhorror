@@ -16,11 +16,15 @@ export default {
       api.scenario.addEnemyToVictory(source)
       api.info(`🤝 ${inv.name} 与耶利米·皮尔斯谈判，将他加入胜利区。`)
       const difficulty = 4
-      api.test(inv.seat, 'willpower', difficulty, result => {
-        if (result?.success) return
-        const amount = Math.max(0, difficulty - Number(result?.value ?? 0))
-        if (amount > 0) api.scenario.addDoom(amount)
-        api.info(`耶利米·皮尔斯：意志检定失败 ${amount} 点，在当前密谋上放置 ${amount} 个毁灭标记。`)
+      api.test(inv.seat, 'willpower', difficulty, {
+        source: { code: '50044', actionKind: 'parley' },
+        resolve: result => {
+          if (result.success) return
+          const failedBy = result.failedBy ?? Math.max(0, difficulty - result.value)
+          if (!failedBy) return
+          api.scenario.addDoom(failedBy)
+          api.info(`耶利米·皮尔斯：意志检定失败 ${failedBy} 点，在当前密谋上放置 ${failedBy} 个毁灭标记。`)
+        },
       })
     },
   }],

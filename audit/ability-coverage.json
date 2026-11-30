@@ -7,12 +7,12 @@
     "effectsTopLevelFields": 0,
     "escapeCards": 0,
     "descriptorEntries": 1767,
-    "descriptorAbilities": 2567,
+    "descriptorAbilities": 2575,
     "abilityKinds": 12,
     "windows": 165,
     "effectPrimitives": 56,
-    "nonPlayerCards": 523,
-    "behaviorLines": 99355,
+    "nonPlayerCards": 532,
+    "behaviorLines": 99315,
     "declaredScenarios": 3
   },
   "channels": {
@@ -21,8 +21,8 @@
   },
   "nonPlayer": {
     "byScope": {
-      "enemy": 172,
-      "location": 144,
+      "enemy": 176,
+      "location": 149,
       "treachery": 46,
       "storyAsset": 120,
       "act": 16,
@@ -541,10 +541,19 @@
       "11766",
       "12009",
       "12099",
+      "50015",
+      "50016",
+      "50027",
+      "50030",
       "50044",
       "50045",
       "50046",
+      "51014",
+      "51030",
+      "51043",
+      "51044",
       "51068",
+      "51071",
       "83055",
       "83056",
       "83057",
@@ -554,8 +563,8 @@
       "screechingByakhee",
       "wolfManDrew"
     ],
-    "abilities": 579,
-    "modifiers": 155
+    "abilities": 587,
+    "modifiers": 157
   },
   "declaration": {
     "abilityScopes": [
@@ -689,7 +698,7 @@
       "content/campaigns/theScarletKeys/scenarios/withoutATrace/behavior.js",
       "content/campaigns/warOfTheOuterGods/scenarios/warOfTheOuterGods/behavior.js"
     ],
-    "behaviorLines": 99355,
+    "behaviorLines": 99315,
     "declaredScenarios": 3
   },
   "cards": [

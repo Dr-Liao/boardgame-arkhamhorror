@@ -3690,7 +3690,7 @@
     },
     {
       "path": "src/cards/cards-data.js",
-      "sha256": "02fc72506df2078ca7c21a98988d331c9ac766cd34f18adae8faabdaa0734737"
+      "sha256": "5c3c37e3e89c3c3bb18d3ed4b1118d7701707b9e73c126c817bea48c1b9d60ec"
     },
     {
       "path": "tools/audit-eote.mjs",

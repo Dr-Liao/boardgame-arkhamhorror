@@ -9,7 +9,6 @@
 //   afterDeckSetup → 放一边区（食尸鬼祭司、丽塔、墙上的洞、客厅、远在房屋之上/之下、选中的阁楼/地窖）
 //   actions / performAction → 书房（异常通道）「[action][action] 抽 3 张」仅队长可用
 //   spawnLocation → 书房强制：敌人要生成在不在场的地点时，把该地点放置入场并在那里生成
-//   afterInvestigate → 卧室（调查失败随机弃 1）、浴室（揭示符号后失去剩余行动并结束回合，近似）
 //   resolveEncounterCard → 50024 狂信徒之印、50040 地底深寒
 //   checkObjectives → 幕 1「只有会客厅的线索可推进」（3/人，随时可付，非轮末）
 //   roundEnded / agendaForced → 阶段收尾
@@ -24,7 +23,7 @@ import { ALL_CARDS } from '../../../../../src/cards/cards-data.js'
 import {
   ACT_CODES, ACT1_CODE, ACT2_CODE, ACT3_CODE, AGENDA_CODES, AGENDA1_CODE, AGENDA2_CODE, AGENDA3_CODE,
   ACTS, AGENDAS, STAGE_CARDS, LOCATIONS, LOCATION_IDS, SETUP_LOCATION_IDS, SET_ASIDE_CODES,
-  START_LOCATION, GUEST_HALL, ENCOUNTER_DECK, ENCOUNTER_DECK_CODES, SET_ASIDE_LOCATION_IDS,
+  START_LOCATION, GUEST_HALL, ENCOUNTER_DECK, ENCOUNTER_DECK_CODES, SET_ASIDE_LOCATION_IDS, REMOVED_CARD_CODES,
   RESOLUTION_KEYS, SCENARIO_TEXT, scenario, enemyDefinition,
 } from './definition.js'
 
@@ -94,6 +93,10 @@ export function prepareScenario(state, api = {}) {
   state.scenarioZones ||= {}
   state.scenarioZones.setAside = setAside
   state.scenarioZones.setAsideLocations = []
+  const unusedAttic = LOCATIONS[atticId === 'attic' ? 'atticReturn' : 'attic'].code
+  const unusedCellar = LOCATIONS[cellarId === 'cellar' ? 'cellarReturn' : 'cellar'].code
+  state.removedFromGame = [...new Set([...(state.removedFromGame || []),
+    ...REMOVED_CARD_CODES, unusedAttic, unusedCellar])]
   state.acts = ACT_CODES.map(code => clone((state.scenario?.stageCards || STAGE_CARDS)[code]))
   state.agendas = AGENDA_CODES.map(code => clone((state.scenario?.agendas || AGENDAS)
     .find(agenda => codeOf(agenda) === code) || AGENDAS[AGENDA_CODES.indexOf(code)]))
@@ -205,35 +208,6 @@ export function spawnLocation(state, code, fallback, engagedSeat, api = {}) {
 }
 
 // ---------------------------------------------------------------------------
-// 地点调查余波：卧室 / 浴室
-// ---------------------------------------------------------------------------
-export function afterInvestigate(state, inv, location, result, api = {}) {
-  if (!inv || !location) return false
-  const code = codeOf(location)
-  if (code === LOCATIONS.bedroom.code && result && result.success === false) {
-    safeCall(api, 'discardRandom', inv.seat, 1)
-    info(api, `卧室：${inv.name} 调查检定失败，随机弃掉 1 张手牌。`)
-    return true
-  }
-  return false
-}
-
-/** 浴室：调查时揭示 [skull]/[cultist]/[tablet]/[auto_fail] 后失去剩余行动并结束回合。
- *  近似：在「本回合调查后」检查最后一次混乱标记（引擎无逐标记地点回调）。 */
-export function afterTest(state, inv, result = null, api = {}) {
-  if (!inv || !result) return false
-  const loc = locationOf(state, inv.location)
-  if (!loc || codeOf(loc) !== LOCATIONS.bathroom.code) return false
-  if (result.action !== 'investigate' && result.skill !== 'intellect') return false
-  const face = String(result.token?.face || result.tokenFace || result.face || '')
-  if (!['skull', 'cultist', 'tablet', 'autofail'].includes(face)) return false
-  info(api, `浴室：${inv.name} 调查时揭示了 ${face}，失去所有剩余行动并结束回合。`)
-  safeCall(api, 'loseActions', inv.seat)
-  safeCall(api, 'endTurn', inv.seat)
-  return true
-}
-
-// ---------------------------------------------------------------------------
 // 敌人特殊规则：50038 食墓鬼（攻击后随机弃手牌）、50039 乌默尔多斯的祭司（无手牌时不能被躲避）
 // （遭遇组 ghoulsOfUmordhoth 随本章进入牌库；揭示结算见单卡条目 50040）
 // ---------------------------------------------------------------------------
@@ -290,9 +264,11 @@ function act1Back(state, api) {
 function act2Back(state, api) {
   safeCall(api, 'place', 'parlor')
   safeCall(api, 'reveal', 'parlor')
-  safeCall(api, 'storyAsset', LITA_CODE, 'parlor')
-  if (typeof api.spawn === 'function') {
-    const boss = api.spawn(GHOUL_PRIEST_CODE, 'holeInTheWall')
+  if (safeCall(api, 'storyAsset', LITA_CODE, 'parlor')) safeCall(api, 'takeFromSetAside', LITA_CODE)
+  if (typeof api.spawnSetAsideEnemy === 'function' || typeof api.spawn === 'function') {
+    const boss = api.spawnSetAsideEnemy
+      ? api.spawnSetAsideEnemy(GHOUL_PRIEST_CODE, 'holeInTheWall')
+      : api.spawn(GHOUL_PRIEST_CODE, 'holeInTheWall')
     if (boss) info(api, `👹 首领「${boss.name}」出现在「走廊」。`)
   }
   setFlag(state, 'retGatheringAct2Back', true)
@@ -508,11 +484,10 @@ export const behavior = {
   setupScenario,
   setupLocations,
   afterDeckSetup,
+  locationPlaced: (_state, location, api) => api.takeFromSetAside(codeOf(location)),
   actions,
   performAction,
   spawnLocation,
-  afterInvestigate,
-  afterTest,
   enemyAttackResolved,
   canEvadeEnemy,
   actReveal,

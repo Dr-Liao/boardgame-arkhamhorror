@@ -1,8 +1,9 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { fixture, play, use, move, settle, validateMove } from './core-fixture.mjs'
-import { drawEncounter, performTest } from '../src/engine/engine.js'
+import { asset, enemy, fixture, legalMoves, play, use, move, settle, validateMove } from './core-fixture.mjs'
+import { createGameState, drawCards, drawEncounter, performTest, startScenario } from '../src/engine/engine.js'
 import { resolveTransaction } from '../src/engine/resolution.js'
+import { viewState } from '../src/integration/observation.js'
 
 test('50006 打出后支付费用、消耗一次行动并获得十个资源', () => {
   const state = fixture('01003')
@@ -140,14 +141,78 @@ test('51011 普通牌移除拥有者的同号副本，牌库顶是弱点则按�
   }
 })
 
-function gathering() {
-  return fixture('01001', 1, { campaignId: 'returnToNightOfTheZealot' })
+function gathering(seats = 1) {
+  return fixture('01001', seats, { campaignId: 'returnToNightOfTheZealot' })
 }
+
+test('50011 真实开局用新幕与书房，随机保留一阁楼一地窖，并移出未选印刷', () => {
+  const seenAttic = new Set()
+  const seenCellar = new Set()
+  for (const seed of ['core-acceptance', 'rtg0', 'rtg5']) {
+    const state = createGameState({ playerInvestigator: '01001', campaignId: 'returnToNightOfTheZealot', seed },
+      [{ seat: 0 }, { seat: 1 }])
+    settle(state)
+    assert.equal(state.scenario.id, 'returnToTheGathering')
+    const { atticId, cellarId } = state.scenarioFlags.retGatheringVariants
+    const chosenAttic = atticId === 'attic' ? '01113' : '50018'
+    const chosenCellar = cellarId === 'cellar' ? '01114' : '50020'
+    seenAttic.add(chosenAttic)
+    seenCellar.add(chosenCellar)
+    assert.deepEqual(state.locations.map(card => card.originalCode || card.code).sort(), ['50013', '50014', '50015', '50016'])
+    assert.ok(state.investigators.every(inv => inv.location === 'study'))
+    assert.equal(state.acts[0].originalCode, '50012')
+    assert.ok(state.encounterDeck.includes('50024'))
+    assert.ok(!state.encounterDeck.includes('01116'))
+    assert.deepEqual(state.scenarioZones.setAside.slice().sort(),
+      ['01115', '01116', '01117', '50017', '50019', '50021', chosenAttic, chosenCellar].sort())
+    assert.deepEqual(state.removedFromGame.slice().sort(),
+      ['01108', '01111', '01112', chosenAttic === '01113' ? '50018' : '01113', chosenCellar === '01114' ? '50020' : '01114'].sort())
+  }
+  assert.equal(seenAttic.size, 2)
+  assert.equal(seenCellar.size, 2)
+})
+
+test('50014 会客厅禁止基本抽牌行动，牌效抽牌及离开后的基本抽牌仍可执行', () => {
+  const state = gathering()
+  move(state, { action: 'move', locationId: 'guestHall' })
+  settle(state)
+  assert.ok(!legalMoves(state, 0).some(candidate => candidate.action === 'draw'))
+  assert.match(validateMove(state, 0, { action: 'draw' }), /禁止/)
+  resolveTransaction(state, 0, { action: 'testDraw' }, draft => drawCards(draft, draft.investigators[0], 1, []))
+  assert.equal(state.investigators[0].hand.length, 1)
+  move(state, { action: 'move', locationId: 'study' })
+  settle(state)
+  move(state, { action: 'draw' })
+  settle(state)
+  assert.equal(state.investigators[0].hand.length, 2)
+})
+
+test('50016 调查浴室时四种指定符号在标记窗口结束当前回合，普通标记继续行动', () => {
+  for (const token of ['skull', 'cultist', 'tablet', 'autofail', '0']) {
+    const state = gathering(2)
+    move(state, { action: 'move', locationId: 'guestHall' })
+    settle(state)
+    move(state, { action: 'move', locationId: 'bathroom' })
+    settle(state)
+    state.chaosBag = [token]
+    move(state, { action: 'investigate' })
+    settle(state)
+    assert.equal(state.currentSeat, token === '0' ? 0 : 1)
+    assert.equal(state.investigators[0].actionsLeft, token === '0' ? 17 : 0)
+    if (token !== '0') {
+      const window = state.log.findIndex(line => line.includes('调查浴室时揭示指定符号'))
+      const result = state.log.findIndex(line => /调查(成功|失败)/.test(line))
+      assert.ok(window >= 0 && result > window)
+    }
+  }
+})
 
 test('50017 揭示走廊后将选中的阁楼、地窖及客厅放置入场', () => {
   const state = gathering()
   const { atticId, cellarId } = state.scenarioFlags.retGatheringVariants
   const rooms = [atticId, cellarId, 'parlor']
+  const roomCodes = ['50017', ...rooms.map(id => state.scenario.locations[id].code)]
+  assert.ok(roomCodes.every(code => state.scenarioZones.setAside.includes(code)))
   assert.ok(rooms.every(id => !state.locations.some(location => location.id === id)))
   state.investigators[0].location = 'guestHall'
   state.investigators[0].clues = 3
@@ -155,6 +220,8 @@ test('50017 揭示走廊后将选中的阁楼、地窖及客厅放置入场', ()
   settle(state)
   assert.ok(state.locations.find(location => location.code === '50017')?.revealed)
   assert.ok(rooms.every(id => state.locations.some(location => location.id === id && !location.revealed)))
+  assert.ok(roomCodes.every(code => !state.scenarioZones.setAside.includes(code)))
+  assert.ok(viewState(state, 0).setAsideCards.every(card => !roomCodes.includes(card.code)))
 })
 
 for (const [code, locationId, variantField, destination] of [
@@ -163,7 +230,9 @@ for (const [code, locationId, variantField, destination] of [
 ]) {
   test(`${code} 首次揭示后放置关联地点，关联地点保持未揭示`, () => {
     const state = gathering()
-    state.scenarioFlags.retGatheringVariants[variantField] = locationId
+    assert.equal(state.scenarioFlags.retGatheringVariants[variantField], locationId)
+    const destinationCode = state.scenario.locations[destination].code
+    assert.ok(state.scenarioZones.setAside.includes(destinationCode))
     state.investigators[0].location = 'guestHall'
     state.investigators[0].clues = 3
     move(state, { action: 'resource' })
@@ -173,8 +242,66 @@ for (const [code, locationId, variantField, destination] of [
     settle(state)
     assert.ok(state.locations.find(location => location.code === code)?.revealed)
     assert.equal(state.locations.find(location => location.id === destination)?.revealed, false)
+    assert.ok(!state.scenarioZones.setAside.includes(destinationCode))
   })
 }
+
+function masksWithNewLocations() {
+  const state = fixture('01001', 2, { campaignId: 'returnToNightOfTheZealot', seed: 'rtg2' })
+  startScenario(state, 1, [])
+  settle(state)
+  for (const inv of state.investigators) {
+    inv.hand = []
+    inv.assets = []
+  }
+  return state
+}
+
+const locationAbility = (state, seat, id) => legalMoves(state, seat).find(candidate =>
+  candidate.action === 'entityAbility' && candidate.entityId === id)
+
+test('50027 东城区仅补充自控弹药或补给，每席独立享有一次', () => {
+  const state = masksWithNewLocations()
+  const east = state.locations.find(card => card.code === '50027')
+  assert.ok(east)
+  east.revealed = true
+  for (const inv of state.investigators) inv.location = east.id
+  const weapon = asset(state, '01016', { usesType: 'ammo', uses: 1 })
+  asset(state, '01058', { usesType: 'charges', uses: 1 })
+  const supplies = asset(state, '01095', { usesType: 'supplies', uses: 0 }, 1)
+  move(state, locationAbility(state, 0, east.id))
+  settle(state)
+  assert.equal(state.investigators[0].assets.find(card => card.id === weapon.id).uses, 3)
+  assert.ok(!locationAbility(state, 0, east.id))
+  move(state, { action: 'endTurn' })
+  settle(state)
+  move(state, locationAbility(state, 1, east.id))
+  settle(state)
+  assert.equal(state.investigators[1].assets.find(card => card.id === supplies.id).uses, 2)
+  assert.ok(!locationAbility(state, 1, east.id))
+})
+
+test('50030 河岸城弃有意志图标的牌，移除远处异教徒对应毁灭并用尽团队限次', () => {
+  const state = masksWithNewLocations()
+  const river = state.locations.find(card => card.code === '50030')
+  assert.ok(river)
+  river.revealed = true
+  for (const inv of state.investigators) {
+    inv.location = river.id
+    inv.hand = ['01089']
+  }
+  const cultist = enemy(state, { traits: ['Cultist'], location: 'easttown', engagedSeat: null, doom: 3 })
+  const other = enemy(state, { traits: ['Monster'], location: 'easttown', engagedSeat: null, doom: 3 })
+  move(state, locationAbility(state, 0, river.id))
+  settle(state)
+  assert.ok(state.investigators[0].discard.includes('01089'))
+  assert.equal(state.enemies.find(card => card.id === cultist.id).doom, 1)
+  assert.equal(state.enemies.find(card => card.id === other.id).doom, 3)
+  move(state, { action: 'endTurn' })
+  settle(state)
+  assert.ok(!locationAbility(state, 1, river.id))
+  assert.ok(state.investigators[1].hand.includes('01089'))
+})
 
 for (const [code, locationId, keyword] of [
   ['50022', 'bedroom', 'hunter'],

@@ -491,8 +491,8 @@ export function createMiscApi(state, events, deps) {
     // Phase 5（5c-18）：抽牌并把引擎的抽牌日志写进事件流。
     // 「扒手」这类旧 handler 自己遍历 drawCards 的返回值打日志，走 api.drawCards 会丢掉
     // 「抽取了 1 张牌」这行——它进 state.log 也进重放指纹，因此需要一个同源的带日志版本。
-    drawCardsLogged: (seat, amount) => {
-      const texts = drawCards(state, state.investigators[seat], amount, events)
+    drawCardsLogged: (seat, amount, options) => {
+      const texts = drawCards(state, state.investigators[seat], amount, events, options)
       for (const text of texts) info(state, events, text)
       return texts.length
     },

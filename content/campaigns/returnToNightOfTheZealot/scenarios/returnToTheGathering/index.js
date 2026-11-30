@@ -15,9 +15,9 @@ import { behavior, scenarioSummary, implementedEntryFlags, currentActCode, curre
 import { scenarioManifest } from '../../../../scenario-manifest.js'
 import { sharedEncounterIdentities } from '../../../../packs/shared-identities.js'
 
-// 本章有规则读点的 50xxx 卡条目（地点揭示 50017–50021、诡计显现 50024/50040）。
+// 本章有规则读点的 50xxx 卡条目。
 export const implementedEncounterCodes = Object.freeze([
-  '50017', '50018', '50019', '50020', '50021', '50024', '50040',
+  '50014', '50015', '50016', '50017', '50018', '50019', '50020', '50021', '50024', '50040',
 ])
 
 export const manifest = scenarioManifest(scenario, identities, {

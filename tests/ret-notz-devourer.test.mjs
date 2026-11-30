@@ -239,12 +239,6 @@ test('RtDB：50033 / 50034 / 50035 / 50039 特殊规则读点', () => {
   const evadeAtLakeside = { ...lakeState, skillTest: { seat: 0, source: { label: '躲避' } }, scenarioFlags: {} }
   devourer.behavior.chaosTokenRevealed(evadeAtLakeside, { seat: 0, location: 'lakeside' }, '0', { info() {} })
   assert.equal(evadeAtLakeside.skillTest.pendingExtraReveals, undefined)
-  // 50035 尸横遍野的空地：本地点的敌人每次至多受 1 点伤害。
-  const clearing = { code: '50035', originalCode: '50035', id: 'clearing', name: '阿卡姆密林 · 尸横遍野的空地' }
-  const dmgState = { locations: [clearing], scenarioFlags: {}, campaign: {} }
-  const enemy = { id: 'e2', code: '50041', location: 'clearing', traits: ['Humanoid', 'Cultist'] }
-  assert.equal(devourer.behavior.enemyDamageAmount(dmgState, enemy, 3, { info() {} }), 1)
-  assert.equal(devourer.behavior.enemyDamageAmount(dmgState, enemy, 1, { info() {} }), 1)
   // 50039 乌默尔多斯的祭司：与没有手牌的调查员交战时不能被躲避。
   const acolyte = { id: 'e3', code: '50039', originalCode: '50039' }
   assert.equal(devourer.behavior.canEvadeEnemy({}, { seat: 0, hand: [] }, acolyte), false)

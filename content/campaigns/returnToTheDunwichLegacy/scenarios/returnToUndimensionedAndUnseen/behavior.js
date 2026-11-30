@@ -1,6 +1,6 @@
 // 重返无人知晓 · 章节行为：混合子嗣池、按献祭数生成，其余沿用基础章。
 import { BASE_BEHAVIORS, shuffleWith } from '../../shared.js'
-import { BROOD_POOL, BROOD_PER_PLAYER, FORMULA_CODE } from './definition.js'
+import { BROOD_POOL, FORMULA_CODE } from './definition.js'
 
 const base = BASE_BEHAVIORS.undimensionedAndUnseen
 
@@ -26,10 +26,7 @@ export const behavior = {
     brood.initial.forEach((locationId, index) => {
       const code = brood.spawned[index]
       if (!code) return
-      const enemy = api.spawnEnemy(state, code, locationId, null)
-      if (!enemy) return
-      const printed = Number(state.scenario.enemies[code]?.health || 1)
-      enemy.health = printed + state.numInvestigators * (BROOD_PER_PLAYER[code] || 1)
+      api.spawnEnemy(state, code, locationId, null)
     })
   },
   retBroodPool(state) { return [...(state.scenarioZones?.brood?.spawned || [])] },

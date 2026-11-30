@@ -323,7 +323,6 @@ export default {
   'hub.deck.recommended': 'Use recommended deck',
   'hub.deck.recommendedLoading': 'Loading recommended deck…',
   'hub.deck.recommendedUnavailable': 'The recommended deck cannot be used with this card pool.',
-  'hub.deck.recommendedSaved': 'Saved “{name}” to the local deck library.',
   'hub.deck.hintCanBuild': 'Use a recommended deck, build manually, load from the local deck library, or import from ArkhamDB.',
   'hub.deck.hintSelectFirst': 'Choose an investigator first, then build the deck automatically or manually.',
   'hub.deck.savedPreviewAria': 'Saved deck preview',

@@ -786,7 +786,7 @@ test('场上的体能训练保留快速反应开关，可关掉再打开',async(
   // 点开关不能把这张资产卡打开成详情或选中。
   await expect(page.locator('.ah-carddetail-modal')).toHaveCount(0)
   await expect(page.locator('.ah-minicard.is-selected')).toHaveCount(0)
-  const threat=page.locator('.ah-threat-row [data-reaction-code="01018"]').first()
+  const threat=page.locator('.ah-threat-zone [data-reaction-code="01018"]').first()
   await expect(threat).toBeVisible()
   await expect(threat).toHaveAttribute('data-reaction-mode','ask')
   await expect(threat).toHaveText('')

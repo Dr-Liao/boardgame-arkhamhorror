@@ -315,7 +315,10 @@ function resolveDrawnEncounter(state, resolvingInv, events, { code, encounter, e
       if (!picked) { discard().push(code); return finishDraw() }
       loc = picked
     } else if (def.spawn) {
-      if (!locationExists(state, def.spawn)) { discard().push(code); return finishDraw() }
+      if (!locationExists(state, def.spawn) && !scenarioBehavior(state).spawnLocation) {
+        discard().push(code)
+        return finishDraw()
+      }
       loc = def.spawn
     } else if (printedSpawnLocation(registeredEntry(code))) {
       // 「生成 - 最后方 / 线索最多 / 离所有人最远 / 古代地点」这类印刷生成点：位置由

@@ -187,7 +187,7 @@ test('520xx 单卡条目已注册并带有本章 behavior 会读取的规则字�
     ['52053', entry => entry.enemyScript?.onHunterMove && entry.enemyRule?.hunterWhenNoInvestigatorWithin === 2],
     ['52055', entry => entry.locationRule?.parley?.remember === '找到塔楼的钥匙'],
     ['52056', entry => entry.locationRule?.parley?.remember === '找到了一个向导'],
-    ['52066', entry => entry.treacheryRule?.test?.skill === 'willpower'],
+    ['52066', entry => typeof entry.encounterResolve === 'function'],
     ['52069', entry => entry.enemyRule?.lowSanitySwap?.threshold === 4],
   ]
   for (const [code, check] of expectations) {

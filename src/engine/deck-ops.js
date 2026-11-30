@@ -8,6 +8,7 @@ import { notePromiseEvent } from './turn-promises.js'
 import { effectRecipient, playerEffectCanAffect } from './effect-recipient.js'
 import { capabilityBlocked } from './modifiers.js'
 import { availablePlayResources } from './play-payment.js'
+import { cardTitle } from './card-lookup.js'
 // 牌堆操作（查看 / 占卜 / 检索 / 移动 / 抽牌 / 弃牌）从 engine.js 拆出的模块
 // （Phase 6 · 6d-28）。
 //
@@ -665,18 +666,25 @@ function moveCardTo(state, inv, rawSpec, events) {
   return code
 }
 
-function removeOwnedCopies(state, seat, code, events) {
+function removeOwnedCopies(state, seat, code, events, { byTitle = false } = {}) {
   const inv = state.investigators[seat]
-  if (!inv || !cardDef(code)) return 0
+  const definition = cardDef(code)
+  if (!inv || !definition) return 0
+  const title = byTitle ? cardTitle(code) : null
+  const matches = candidate => candidate === code || (title !== null && cardTitle(candidate) === title)
   const destination = 'removedFromGame'
   let removed = 0
   for (const zone of ['deck', 'discard', 'hand']) {
-    while (inv[zone].includes(code) && moveCardTo(state, seat, { code, from: zone, to: destination, ownerSeat: seat }, events)) removed++
+    for (const matchingCode of new Set(inv[zone].filter(matches))) {
+      while (inv[zone].includes(matchingCode) && moveCardTo(state, seat, {
+        code: matchingCode, from: zone, to: destination, ownerSeat: seat,
+      }, events)) removed++
+    }
   }
   for (const controller of state.investigators) {
     for (const [zone, list] of [['play', controller.assets], ['threat', controller.threat]]) {
       for (const card of list.slice()) {
-        if (card.code === code && (card.ownerSeat ?? controller.seat) === seat
+        if (matches(card.code) && (card.ownerSeat ?? controller.seat) === seat
           && moveCardTo(state, seat, { id: card.id, from: zone, to: destination, ownerSeat: controller.seat }, events)) removed++
       }
     }
@@ -684,9 +692,9 @@ function removeOwnedCopies(state, seat, code, events) {
   const detach = (pile, defaultOwner = null) => {
     for (let index = (pile?.length || 0) - 1; index >= 0; index--) {
       const card = pile[index]
-      if (card.code !== code || (card.ownerSeat ?? defaultOwner) !== seat) continue
+      if (!matches(card.code) || (card.ownerSeat ?? defaultOwner) !== seat) continue
       pile.splice(index, 1)
-      ;(state.removedFromGame ||= []).push(code)
+      ;(state.removedFromGame ||= []).push(card.code)
       removed++
     }
   }
@@ -699,7 +707,7 @@ function removeOwnedCopies(state, seat, code, events) {
   detach(state.playerLocationAttachments)
   for (const location of state.locations) {
     const barricades = location.barricades || (location.barricade ? [location.barricade] : null)
-    if (!barricades?.some(card => card.code === code && card.ownerSeat === seat)) continue
+    if (!barricades?.some(card => matches(card.code) && card.ownerSeat === seat)) continue
     detach(barricades)
     if (barricades.length) location.barricade = barricades.at(-1)
     else { delete location.barricade; delete location.barricades }
@@ -715,7 +723,7 @@ function presentWeaknessDraw(state, inv, def, events) {
   })
 }
 
-function drawCards(state, inv, n, events, { skipTekeli = false } = {}) {
+function drawCards(state, inv, n, events, { skipTekeli = false, drawnCodes = [] } = {}) {
   inv = effectRecipient(state, inv)
   if (!inv || !playerEffectCanAffect(state, inv.seat)) return []
   // 08006 预示者：牌库顶被揭示的弱点封锁时不能抽牌。
@@ -734,7 +742,6 @@ function drawCards(state, inv, n, events, { skipTekeli = false } = {}) {
   const texts = []
   let reshuffles = 0
   let drawnCount = 0
-  const drawnCodes = []
   for (let i = 0; i < n; i++) {
     if (inv.deck.length === 0) {
       hiddenEnemiesAttackFromHand(state, inv, { registeredEntry, cardDef, enemyAttack, info, events })

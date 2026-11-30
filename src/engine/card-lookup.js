@@ -35,6 +35,11 @@ export function sourceCardDef(state, source) {
   return story ? cardDef(story.code) : null
 }
 
+export function cardTitle(code) {
+  const card = cardDef(code)
+  return card?.nameEn || card?.name || code
+}
+
 export function cardDef(code) {
   const printedCode = collectionLoanPrintedCode(code)
   if (printedCode) {

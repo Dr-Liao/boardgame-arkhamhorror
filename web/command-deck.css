@@ -76,17 +76,149 @@
 .ah-roster-player-name,.ah-roster-player small { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ah-roster-player-name { font-size: 10px; color: #c9c6ae; line-height: 1.25; }
 .ah-roster-player small { font-size: 8px; color: #96a599; line-height: 1.3; }
-.ah-header-phases { display: flex; gap: 8px; align-items: stretch; }
-.ah-header-phase { display: flex; align-items: center; gap: 6px; padding: 3px 10px; border-bottom: 2px solid transparent; color: #a9b1a0; }
-.ah-header-phase .ah-icon { width: 17px; height: 17px; }
-.ah-header-phase strong { display: block; white-space: nowrap; font-size: 12px; font-weight: 500; }
-.ah-header-phase small { display: block; font-size: 9px; white-space: nowrap; opacity: .8; }
-.ah-header-phase.is-current { color: #f6d996; border-bottom-color: #e1c17e; background: linear-gradient(0deg,#d6b86c20,transparent); }
-.ah-header-phase.ah-phase-mythos strong { font-family: KaiTi, STKaiti, '楷体', 'Noto Serif CJK SC', serif; font-size: 16px; letter-spacing: 2px; text-shadow: 0 0 9px #c8b4ef55; }
-.ah-header-phase.ah-phase-mythos { color: #c8b6db; }
-.ah-header-phase.ah-phase-enemy { color: #ef9388; }
-.ah-header-phase.ah-phase-enemy.is-current { border-bottom-color: #ef9388; background: linear-gradient(0deg,#c3584829,transparent); }
-.ah-table.ah-calm.ah-noir .bg-game-status { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ah-table.ah-calm .bg-game-head.ah-table-header {
+  --ah-header-control-height: 32px;
+  display: grid;
+  grid-template-columns: auto minmax(135px, 1fr) minmax(0, max-content);
+  gap: 8px 16px;
+  padding: 8px clamp(10px, 1.25vw, 24px);
+}
+.ah-header-phases {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 3px;
+  border: 1px solid var(--ah-theme-edge);
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--ah-theme-header) 80%, #000);
+}
+.ah-header-phase {
+  --ah-phase-ink: var(--ah-theme-accent-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+  min-height: var(--ah-header-control-height);
+  padding: 3px 8px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  color: var(--ah-theme-muted);
+}
+.ah-header-phase .ah-icon { width: 15px; height: 15px; flex: none; color: var(--ah-phase-ink); }
+.ah-header-phase strong { font-size: 12px; font-weight: 500; line-height: 1.15; text-align: center; }
+.ah-header-phase.is-current {
+  color: var(--ah-phase-ink);
+  border-color: color-mix(in srgb, var(--ah-phase-ink) 44%, transparent);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--ah-phase-ink) 18%, var(--ah-theme-panel)), var(--ah-theme-panel));
+  box-shadow: inset 0 -2px color-mix(in srgb, var(--ah-phase-ink) 78%, transparent);
+}
+.ah-header-phase.is-current strong { font-weight: 700; }
+.ah-header-phase.ah-phase-mythos { --ah-phase-ink: #d6c2f0; }
+.ah-header-phase.ah-phase-enemy { --ah-phase-ink: #f3a594; }
+.ah-header-status { display: grid; gap: 2px; min-width: 0; }
+.ah-table.ah-calm.ah-noir .ah-header-status .bg-game-title,
+.ah-table.ah-calm.ah-noir .ah-header-status .bg-game-status {
+  max-width: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ah-table.ah-calm.ah-noir .ah-header-status .bg-game-title { font-size: 13px; letter-spacing: .06em; }
+.ah-table.ah-calm.ah-noir .ah-header-status .bg-game-status { font-size: 12px; }
+.ah-table .bg-game-actions.ah-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 8px;
+  min-width: 0;
+}
+.ah-header-action-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  min-width: 0;
+  padding: 2px;
+  border: 1px solid var(--ah-theme-edge);
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--ah-theme-panel) 62%, transparent);
+}
+.ah-header-utilities { margin-inline-start: auto; }
+.ah-table.ah-calm .ah-header-actions .ah-header-action-group > .bg-btn,
+.ah-table.ah-calm .ah-header-utilities .ah-session-menu > summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: var(--ah-header-control-height);
+  padding: 4px 7px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ah-theme-accent-strong);
+  font-size: var(--ah-header-action-font-size, 12px);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.ah-header-actions .ah-header-action-group .ah-icon { width: 15px; height: 15px; flex: none; }
+.ah-table.ah-calm .ah-header-actions .ah-header-action-group > .bg-btn:hover:not(:disabled),
+.ah-table.ah-calm .ah-header-actions .ah-header-action-group > .bg-btn[aria-expanded='true'],
+.ah-table.ah-calm .ah-header-utilities .ah-session-menu > summary:hover,
+.ah-table.ah-calm .ah-header-utilities .ah-session-menu[open] > summary {
+  border-color: var(--ah-theme-edge);
+  background: color-mix(in srgb, var(--ah-theme-accent) 16%, var(--ah-theme-panel));
+}
+.ah-header-actions :is(button, summary):focus-visible { outline: 2px solid var(--ah-theme-accent-strong); outline-offset: -2px; }
+.ah-table.ah-calm .ah-header-actions .ah-header-utilities > .ah-header-refresh,
+.ah-table.ah-calm .ah-header-utilities .ah-session-menu > summary {
+  min-width: var(--ah-header-control-height);
+  font-size: 18px;
+}
+.ah-header-utilities .ah-session-menu summary::-webkit-details-marker { display: none; }
+.ah-table.ah-calm .ah-header-utilities .ah-session-menu-items {
+  top: calc(100% + 6px);
+  gap: 2px;
+  padding: 5px;
+  border-color: var(--ah-theme-edge);
+  background: var(--ah-theme-panel);
+  box-shadow: 0 8px 24px #0007;
+}
+.ah-table.ah-calm .ah-header-actions .ah-session-menu-items .bg-btn {
+  min-height: var(--ah-header-control-height);
+  padding: 5px 9px;
+  border-radius: 4px;
+  text-align: start;
+  white-space: nowrap;
+}
+@media (max-width: 1200px) {
+  .ah-table.ah-calm .bg-game-head.ah-table-header { grid-template-columns: auto minmax(0, 1fr); gap: 5px 12px; }
+  .ah-header-actions { grid-column: 1 / -1; justify-self: end; }
+}
+@media (max-width: 640px) {
+  .ah-table.ah-calm .bg-game-head.ah-table-header {
+    --ah-header-control-height: 34px;
+    --ah-header-action-font-size: 11px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+  }
+  .ah-header-phases { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ah-header-phase { gap: 3px; padding-inline: 2px; }
+  .ah-header-phase .ah-icon { width: 13px; height: 13px; }
+  .ah-header-phase strong { min-width: 0; font-size: 11px; overflow-wrap: anywhere; }
+  .ah-header-status { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; padding: 1px 2px; }
+  .ah-table.ah-calm.ah-noir .ah-header-status .bg-game-status { flex: 1 1 200px; white-space: normal; overflow-wrap: anywhere; }
+  .ah-header-actions { justify-self: stretch; }
+  .ah-table.ah-calm .ah-header-actions .ah-header-action-group > .bg-btn { padding-inline: 5px; }
+}
+@media (max-width: 480px) {
+  .ah-header-zones { flex-basis: 100%; }
+  .ah-header-references, .ah-header-zones > button, .ah-header-references > button { flex: 1 0 auto; }
+}
+@media (max-width: 360px) {
+  .ah-header-references .ah-icon,
+  .ah-header-feedback-label { display: none; }
+}
 @container (max-width: 520px) {
   .ah-command-team { display: grid; grid-template-columns: minmax(0,1fr) 112px; gap: 6px; }
   .ah-command-roster { display: grid; grid-template-columns: repeat(auto-fit,minmax(68px,1fr)); gap: 4px; justify-content: stretch; }
@@ -105,14 +237,9 @@
   .ah-table.ah-calm.ah-noir .ah-table-script { grid-template-columns: 390px minmax(400px,1fr); gap: 14px; }
   .ah-table.ah-calm.ah-noir .ah-story-group { gap: 14px; }
   .ah-table.ah-calm.ah-noir .ah-story-book { height: 120px; }
-  .ah-header-phase { padding: 3px 5px; gap: 4px; }.ah-header-phases { gap: 2px; }
   .ah-command-resources { grid-template-columns: max-content 100px; gap: 10px; }.ah-table.ah-calm.ah-noir .ah-command-deck .ah-chaos-bag { min-width: 100px; }.ah-roster-member { padding: 5px; }.ah-roster-character { gap: 4px; }
 }
 @media (max-width: 980px) {
-  .ah-table.ah-calm.ah-noir .bg-game-head { flex-wrap: wrap; gap: 4px 10px; }
-  .ah-header-phases { order: 4; flex: 1 0 100%; justify-content: center; }
-  .ah-header-phase { flex: 1; justify-content: center; }
-  .ah-header-phase small { display: none; }
   .ah-table.ah-calm.ah-noir .ah-table-shell { grid-template-rows: 268px minmax(0,1fr) 184px 58px; }
   .ah-table.ah-calm.ah-noir .ah-table-script { grid-template-columns: minmax(0,1fr); gap: 5px; padding: 3px 0; }
   .ah-table.ah-calm.ah-noir .ah-story-group { width: 100%; }
@@ -141,9 +268,6 @@
   .ah-roster-player-name { font-size: 9px; }.ah-roster-player small { font-size: 7px; }
   /* 4 人局在窄屏保持单行，避免名单换成两行把指挥台撑到地图上。 */
   .ah-command-roster { grid-auto-flow: column; grid-auto-columns: minmax(0,1fr); grid-template-columns: none; }
-  .ah-header-phase { padding: 2px 3px; gap: 3px; }.ah-header-phase .ah-icon { width: 13px; height: 13px; }
-  .ah-header-phase strong { font-size: 10px; }.ah-header-phase.ah-phase-mythos strong { font-size: 13px; letter-spacing: 1px; }
-  .ah-table.ah-calm.ah-noir .bg-game-status { max-width: none; }
 }
 @media (max-width: 480px) {
   /* 手机竖屏固定地图行高，避免名单/资源区高度变化让 123px/114px 来回跳。 */

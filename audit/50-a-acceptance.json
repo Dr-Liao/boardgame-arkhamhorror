@@ -17,15 +17,27 @@
   },
   "summary": {
     "total": 368,
-    "verified": 5,
-    "unverified": 363,
+    "verified": 72,
+    "unverified": 296,
     "unimplemented": 0,
-    "testsPassed": 13
+    "testsPassed": 78
   },
   "testFiles": [
     {
       "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
-      "sha256": "46cbfeefcad989ff65670d3515390aa33d56668fdcd042946c34dd79b5ed4083"
+      "sha256": "82b8655b450528c7fbe2ba7d5fb34544f610d7a27198f984ca750f28b2e2887d"
+    },
+    {
+      "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+      "sha256": "f2e4d4ea257c39d3c203da1cce553a5e6d9fd4b465448e3b2355dabc1b3aa8fe"
+    },
+    {
+      "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+      "sha256": "3cd2357475b13179ad38eae9b1b8dce578355397fe1bfcd8ecb139fa7bf1769d"
+    },
+    {
+      "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+      "sha256": "ad8378bca34def39e1ca7d7378904c87b5e9baaff31fd1a567d53cd84be9d186"
     }
   ],
   "entries": [
@@ -33,41 +45,61 @@
       "code": "50001",
       "name": "体能训练",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[fast] Spend 1 resource: You get +1 [willpower] for this skill test. [fast] Spend 1 resource: You get +1 [combat] for this skill tes"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50001 仅在对应两种技能检定中可重复各花 1 资源获取 +1"
+        }
+      ]
     },
     {
       "code": "50002",
       "name": "炸药爆破",
       "type": "event",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Choose either your location or a connecting location. Deal 3 damage to each enemy and to each investigator at the chosen location. T"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50002 选择当前或相连地点，对该处每名调查员与敌人各造成 3 伤且不触发借机攻击"
+        }
+      ]
     },
     {
       "code": "50003",
       "name": "超感知",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[fast] Spend 1 resource: You get +1 [intellect] for this skill test. [fast] Spend 1 resource: You get +1 [agility] for this skill te"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50003 仅在对应两种技能检定中可重复各花 1 资源获取 +1"
+        }
+      ]
     },
     {
       "code": "50004",
       "name": "屏障",
       "type": "event",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Attach to your location. Non-[[Elite]] enemies cannot move into or spawn at attached location. Each time a non-[[Elite]] enemy would"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50004 附属地点阻止非精英生成与移动，精英不受限，调查员离开后弃置屏障"
+        }
+      ]
     },
     {
       "code": "50005",
       "name": "沉重打击",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[fast] Spend 1 resource: You get +1 [combat] for this skill test. [fast] Spend 1 resource: You get +1 [agility] for this skill test."
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50005 仅在对应两种技能检定中可重复各花 1 资源获取 +1"
+        }
+      ]
     },
     {
       "code": "50006",
@@ -85,121 +117,181 @@
       "code": "50007",
       "name": "神秘研究",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[fast] Spend 1 resource: You get +1 [willpower] for this skill test. [fast] Spend 1 resource: You get +1 [intellect] for this skill "
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50007 仅在对应两种技能检定中可重复各花 1 资源获取 +1"
+        }
+      ]
     },
     {
       "code": "50008",
       "name": "记忆抹消",
       "type": "event",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Fast. Play after a phase begins. Choose a non-[[Elite]] enemy in your location. Until the end of the phase, reduce the chosen enemy'"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50008 仅在阶段开始可选同地点非精英，文本失效且攻击伤害和恐惧减 1，阶段后恢复"
+        }
+      ]
     },
     {
       "code": "50009",
       "name": "深挖",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[fast] Spend 1 resource: You get +1 [willpower] for this skill test. [fast] Spend 1 resource: You get +1 [agility] for this skill te"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50009 仅在对应两种技能检定中可重复各花 1 资源获取 +1"
+        }
+      ]
     },
     {
       "code": "50010",
       "name": "幸运兔脚",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[reaction] After you fail a skill test, exhaust Rabbit's Foot: Search the top X cards of your deck for a card, draw it, and shuffle "
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50010 自己检定失败后可横置并选抽失败差值范围内的牌，其余牌洗回且成功时不触发"
+        }
+      ]
     },
     {
       "code": "50011",
       "name": "重返聚集于此",
       "type": "scenario",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "开局只把选中的阁楼和地窖写进放一边区，未入选版本未按卡背记入移出游戏区。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "50011 真实开局用新幕与书房，随机保留一阁楼一地窖，并移出未选印刷"
+        }
+      ]
     },
     {
       "code": "50012",
       "name": "神秘通道",
       "type": "act",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位章节引用，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Objective - Only investigators in the Guest Hall may spend the requisite number of clues, as a group, to advance."
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50012 只使用会客厅调查员持有的线索组队推进第一幕"
+        }
+      ]
     },
     {
       "code": "50013",
       "name": "书房",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位章节引用，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[action] [action]: Draw 3 cards. Only the lead investigator can activate this ability. Forced - When an enemy attempts to spawn at a"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50013 只有领队能花两行动抽三张，且可为尝试生成的敌人放置缺席地点"
+        }
+      ]
     },
     {
       "code": "50014",
       "name": "会客厅",
       "type": "location",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "会客厅没有「不能进行抽牌行动」的地点规则读点。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "50014 会客厅禁止基本抽牌行动，牌效抽牌及离开后的基本抽牌仍可执行"
+        }
+      ]
     },
     {
       "code": "50015",
       "name": "卧室",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位章节引用，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Forced - After you fail a skill test while investigating the Bedroom: Discard 1 card at random from your hand."
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50015 卧室调查失败才随机弃一张，成功保留手牌"
+        }
+      ]
     },
     {
       "code": "50016",
       "name": "浴室",
       "type": "location",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "浴室在检定结束后按结果近似结束回合，缺印刷要求的逐枚标记触发。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "50016 调查浴室时四种指定符号在标记窗口结束当前回合，普通标记继续行动"
+        }
+      ]
     },
     {
       "code": "50017",
       "name": "走廊",
       "type": "location",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "走廊揭示后正确放置阁楼、地窖和客厅，但这些牌仍留在公开的「放在一边」区。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "50017 揭示走廊后将选中的阁楼、地窖及客厅放置入场"
+        }
+      ]
     },
     {
       "code": "50018",
       "name": "阁楼",
       "type": "location",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "正面能放置关联地点，放上地图后关联牌仍留在「放在一边」区。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "50018 首次揭示后放置关联地点，关联地点保持未揭示"
+        }
+      ]
     },
     {
       "code": "50019",
       "name": "开阔坟场",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Forced - After you reveal Field of Graves: Test [willpower] (4). For each point you fail by, discard 1 card at random from each play"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50019 揭示后意志难度 4，按失败差值让两位调查员分别随机弃牌"
+        }
+      ]
     },
     {
       "code": "50020",
       "name": "地窖",
       "type": "location",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "正面能放置关联地点，放上地图后关联牌仍留在「放在一边」区。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "50020 首次揭示后放置关联地点，关联地点保持未揭示"
+        }
+      ]
     },
     {
       "code": "50021",
       "name": "食尸鬼洞穴",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Forced - After you reveal Ghoul Pits: Test [agility] (3). For each point you fail by, search the encounter deck and discard pile for"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50021 揭示后敏捷难度 3，按失败差值从遭遇牌库和弃牌堆抽鼠群"
+        }
+      ]
     },
     {
       "code": "50022",
@@ -229,9 +321,13 @@
       "code": "50024",
       "name": "狂信徒之印",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Revelation - Each investigator with 3 or fewer cards in hand must take 1 damage and 1 horror. Each investigator with 4 or more cards"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50024 显现按手牌 3/4 分流，少牌者同时受伤及恐惧，多牌者失败弃两张且成功保留"
+        }
+      ]
     },
     {
       "code": "50025",
@@ -261,9 +357,13 @@
       "code": "50027",
       "name": "东城区",
       "type": "location",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "东城区入场后，没有每场一次为受控支援添加两个弹药或补给的行动。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "50027 东城区仅补充自控弹药或补给，每席独立享有一次"
+        }
+      ]
     },
     {
       "code": "50028",
@@ -285,17 +385,25 @@
       "code": "50030",
       "name": "河岸城",
       "type": "location",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "河岸城没有弃意志图标牌并移除异教徒毁灭的组限行动。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "50030 河岸城弃有意志图标的牌，移除远处异教徒对应毁灭并用尽团队限次"
+        }
+      ]
     },
     {
       "code": "50031",
       "name": "假面惊骇",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "毁灭分支按有资格的调查员人数判断。只要有人持有至少两个线索就跳过毁灭，无论恐惧是否实际放置。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50031 按实际恐惧决定是否加毁灭，支援承受计入，完全防止可直接推进密谋"
+        }
+      ]
     },
     {
       "code": "50032a",
@@ -317,49 +425,73 @@
       "code": "50033",
       "name": "阿卡姆密林",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位章节引用，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Forced - After an investigator at this location succeeds at a skill test on a treachery: That treachery gains surge. (Group limit on"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50033 本地诡计检定成功后每轮仅为一张诡计赋予涌动"
+        }
+      ]
     },
     {
       "code": "50034",
       "name": "阿卡姆密林",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位章节引用，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Forced - After you reveal a chaos token from the chaos bag while investigating this location: Reveal and resolve an additional chaos"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50034 仅对应的调查检定额外揭示并结算一枚标记"
+        }
+      ]
     },
     {
       "code": "50035",
       "name": "阿卡姆密林",
       "type": "location",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "地点把所有传入 enemyDamageAmount 的伤害钳到 1，卡面只限制每次攻击伤害。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50035 限制每次攻击的伤害，炸药爆破等非攻击伤害不封顶"
+        }
+      ]
     },
     {
       "code": "50036",
       "name": "阿卡姆密林",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位章节引用，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Forced - After you reveal a chaos token from the chaos bag during an evasion attempt at this location: Reveal and resolve an additio"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50036 仅对应的躲避检定额外揭示并结算一枚标记"
+        }
+      ]
     },
     {
       "code": "50037",
       "name": "乌默尔多斯的饥饿",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Revelation - Each investigator must discard 1 card at random from his or her hand. Each investigator who has no cards in his or her "
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50037 随机弃一张后检查空手阵亡，场上的每名受伤敌人各治愈 1 点"
+        }
+      ]
     },
     {
       "code": "50038",
       "name": "食墓鬼",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位章节引用，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Forced - After Grave-Eater attacks you: Discard 1 card at random from your hand."
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50038 攻击结算后使受攻击的调查员随机弃一张手牌"
+        }
+      ]
     },
     {
       "code": "50039",
@@ -373,9 +505,13 @@
       "code": "50040",
       "name": "地底深寒",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Revelation - Test [willpower] (3). For each point you fail by, you must discard 1 card at random from your hand. For each card you c"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50040 失败差值由随机弃牌和不足部分的伤害补足，成功无惩罚"
+        }
+      ]
     },
     {
       "code": "50041",
@@ -405,41 +541,61 @@
       "code": "50044",
       "name": "耶利米·皮尔斯",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Spawn - Your House. Otherwise, Rivertown. [action]: Parley. Add Jeremiah Pierce to the victory display. Then, test [willpower] (4). "
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50044 优先在房屋生成，否则在河岸城，谈判先入胜利区，失败依差值加毁灭"
+        }
+      ]
     },
     {
       "code": "50045",
       "name": "比利·库伯",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Spawn - Easttown. Forced - After a [[Monster]] enemy is defeated at Billy Cooper's location: Add Billy Cooper to the victory display"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50045 东城区生成，只在本地点怪物被击败时进入胜利区"
+        }
+      ]
     },
     {
       "code": "50046",
       "name": "阿尔玛·希尔",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "谈判用 discardEncounterTop(3) 替代逐张抽取并结算三张遭遇卡。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-notz-repair.test.mjs",
+          "test": "50046 南区生成，谈判逐张抽取并结算牌库顶三张遭遇后进入胜利区"
+        }
+      ]
     },
     {
       "code": "51001",
       "name": "子弹袋",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：You have two additional hand slots, which can only be used to hold [[Weapon]] assets. While you have [[Weapon]] assets held in 2 or "
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51001 同时容纳两件普通手持物和两件武器，仅武器占用至少两格时加意志"
+        }
+      ]
     },
     {
       "code": "51002",
       "name": "金属棍棒",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[action]: Fight. You get +2 [combat] for this attack. If you perform this attack against an enemy engaged with another investigator,"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51002 攻击检定加二，只有对队友交战敌人成功才增加伤害，失败不误伤队友"
+        }
+      ]
     },
     {
       "code": "51003",
@@ -457,25 +613,37 @@
       "code": "51004",
       "name": "奇怪的溶液",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Researched. Uses (3 supplies). [action] Spend 1 supply and exhaust Strange Solution: Choose an investigator at your location to gain"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51004 研究记录解锁升级，效果只可选择同地调查员并扣一补给和横置"
+        }
+      ]
     },
     {
       "code": "51005",
       "name": "走私品",
       "type": "event",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Choose an asset controlled by an investigator at your location. Either (choose one): - Place 2 ammo or supply tokens on that asset a"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51005 选择同地队友支援补充两个弹药并抽牌，或翻倍补给且不抽牌"
+        }
+      ]
     },
     {
       "code": "51006",
       "name": "逃跑本能",
       "type": "event",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Fast. Play when an enemy enters your location. Immediately move to a connecting location. (The enemy still enters your previous loca"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51006 遭遇敌人生成或由相邻地点进入时可立即移动，敌人留在原地"
+        }
+      ]
     },
     {
       "code": "51007",
@@ -497,33 +665,53 @@
       "code": "51008",
       "name": "净心术",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Uses (4 charges). [action] Spend 1 charge: Heal 2 horror from among investigators at your location."
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51008 治疗两点恐惧，可同一人或与同地队友分摊，每次花一行动和充能"
+        }
+      ]
     },
     {
       "code": "51009",
       "name": "哎呀！",
       "type": "event",
-      "status": "pending",
-      "dimension": "interaction",
-      "reason": "已有真实引擎行为用例，缺本卡相关界面在 1440 与 390 下的完整操作证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51009 差值三点仍可改伤其他敌人且免队友误伤，四点没有反应"
+        }
+      ]
     },
     {
       "code": "51010",
       "name": "随机应变",
       "type": "skill",
-      "status": "pending",
-      "dimension": "interaction",
-      "reason": "已有真实引擎行为用例，缺本卡相关界面在 1440 与 390 下的完整操作证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "51010 只能投入自己的较难检定且万能图标最多三个"
+        }
+      ]
     },
     {
       "code": "51011",
       "name": "穿越门扉",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "牌库顶是普通牌时直接批量移除副本，跳过印刷要求的抽取及 cardDrawn 窗口。弱点分支走正常抽取。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51011 先打开实际抽取的反应窗口，然后移出拥有者副本，弱点正常结算"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a.test.mjs",
+          "test": "51011 普通牌移除拥有者的同号副本，牌库顶是弱点则按常规抽取"
+        }
+      ]
     },
     {
       "code": "51012",
@@ -545,9 +733,13 @@
       "code": "51014",
       "name": "被奴役的保安",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Hunter. Retaliate. Forced - After Enthralled Security Guard attacks you: Discard the top 2 cards of your deck. Forced - After Enthra"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51014 真实抽取具猎手和反击，攻击弃两张牌，成功躲避或自动躲避都会击败保安"
+        }
+      ]
     },
     {
       "code": "51015",
@@ -665,9 +857,13 @@
       "code": "51028",
       "name": "车头",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Engine Car is connected to the location to the left of it. Engine Car cannot be investigated. Forced - After you reveal Engine Car: "
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51028 车头只有左邻，消除左邻线索后可揭示，机修工移出放一边区并入场"
+        }
+      ]
     },
     {
       "code": "51029",
@@ -681,9 +877,13 @@
       "code": "51030",
       "name": "行李车厢",
       "type": "location",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Baggage Car is connected to the locations to the left and right of it. Baggage Car cannot be investigated. [action] Choose and disca"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51030 真实列车的行李车厢前后相邻，禁止调查并付行动和弃手牌发现线索"
+        }
+      ]
     },
     {
       "code": "51031",
@@ -785,17 +985,25 @@
       "code": "51043",
       "name": "犹格·索托斯之子",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "生命按人数的表把 +2/人和相邻变体的 +1/人对调。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51043 和 51044 双席开局分别有 6 与 3 生命，均庞大，仅咒文可攻击或伤害"
+        }
+      ]
     },
     {
       "code": "51044",
       "name": "犹格·索托斯之子",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "生命按人数的表把 +2/人和相邻变体的 +1/人对调。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51043 和 51044 双席开局分别有 6 与 3 生命，均庞大，仅咒文可攻击或伤害"
+        }
+      ]
     },
     {
       "code": "51045",
@@ -929,9 +1137,13 @@
       "code": "51061",
       "name": "萦绕的回忆",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Revelation - For each card in your hand, if there is a copy of that card in your discard pile, take 1 horror (to a maximum of 3 horr"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51061 同标题的不同等级也算副本，恐惧三点封顶，无匹配时弃牌库顶三张"
+        }
+      ]
     },
     {
       "code": "51062",
@@ -953,9 +1165,13 @@
       "code": "51064",
       "name": "复苏之邪",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Peril. Revelation - You must either (choose one): - Draw the top 2 cards of the encounter deck. - Place 1 doom on the current agenda"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51064 险境下由抽卡者选毁灭并推进密谋，或继续抽两张遭遇"
+        }
+      ]
     },
     {
       "code": "51065",
@@ -969,9 +1185,13 @@
       "code": "51066",
       "name": "莫测寒冷",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Revelation - Test [agility] (4). For each point you fail by, you must either choose and discard 1 card from your play area or from y"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51066 敏捷检定失败三点可逐点选择弃手牌、弃场上支援或受伤，成功不触发惩罚"
+        }
+      ]
     },
     {
       "code": "51067",
@@ -985,9 +1205,13 @@
       "code": "51068",
       "name": "暴力命令",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Revelation - Put Violent Commands into play in your threat area. [action]: Deal 2 damage to an investigator at your location and dis"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51068 持有者回合结束检定，同地点任一调查员可发动伤害效果并弃置"
+        }
+      ]
     },
     {
       "code": "51069",
@@ -1009,9 +1233,13 @@
       "code": "51071",
       "name": "潜伏者之仆",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Hunter. Forced - At the end of the enemy phase: Each investigator at Vassal of the Lurker's location discards 1 card from the top of"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-dwl-repair.test.mjs",
+          "test": "51071 敌军阶段结束时只让同地点调查员弃掉一张牌，并在整备抽牌前结算"
+        }
+      ]
     },
     {
       "code": "51072",
@@ -1025,105 +1253,169 @@
       "code": "52001",
       "name": ".32柯尔特手枪",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Uses (6 ammo). [action] Spend 1 ammo: Fight. You deal +1 damage for this attack. [fast] Spend 1 resource: Return .32 Colt to your ha"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52001 装弹、耗弹攻击、支付资源返回手牌和重新装弹"
+        }
+      ]
     },
     {
       "code": "52002",
       "name": "“吃枪子吧！”",
       "type": "event",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Fast. Play when you activate the Fight ability on a [[Firearm]] asset. Spend 1 additional ammo token from that asset. When you revea"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52002 枪械攻击才可支付额外弹药，选择一个标记结算并无视另一个"
+        }
+      ]
     },
     {
       "code": "52003",
       "name": "逻辑推理",
       "type": "event",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：For each clue you have (to a maximum of 3), either heal 2 horror from an investigator at your location or discard a [[Terror]] card "
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52003 按线索重复治疗或弃置同地点恐怖牌，至多三次且保留线索"
+        }
+      ]
     },
     {
       "code": "52004",
       "name": "古代雕文",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Researched. Uses (3 charges). [action] Spend 1 charge: Investigate. If you succeed, you may put an asset with printed cost of X or l"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52004 翻译后可升级，消耗充能调查成功后按差值从手里免费放置支援"
+        }
+      ]
     },
     {
       "code": "52005",
       "name": "潜行",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[fast] During your turn, exhaust Stealth: Evade. The chosen enemy gets -2 evade for this evasion attempt. If you successfully evade "
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52005 免费横置降低躲避难度，解除交战但保持敌人重整"
+        }
+      ]
     },
     {
       "code": "52006",
       "name": "建议",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Uses (3 charges). If Suggestion has no charges, discard it. [action] Exhaust Suggestion: Evade. Add your [willpower] value to your s"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52006 躲避加入意志，成功差值不足二或失败时才消耗充能，耗尽后弃置"
+        }
+      ]
     },
     {
       "code": "52007",
       "name": "炼金转化",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Uses (4 charges). [action] Exhaust Alchemical Transmutation, spend 1 charge: Test [willpower] (0). For each point you succeed by, ga"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52007 支付行动、横置与充能进行检定，差值资源累计封顶且指定符号造成伤害"
+        }
+      ]
     },
     {
       "code": "52008",
       "name": "灵力风暴",
       "type": "event",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Fight. This attack uses [willpower] instead of [combat]. You get +2 [willpower] for this attack. If you succeed, instead of its stan"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52008 意志加二攻击，成功伤害同地点敌人，指定符号即使失败也伤害当地调查员"
+        }
+      ]
     },
     {
       "code": "52009",
       "name": "提灯",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[action]: Investigate. Your location gets -1 shroud for this investigation. [action] Discard Lantern: Deal 1 damage to an enemy at y"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52009 调查降低一帷幕，弃置伤害一或移出伤害二，伤害行动无借机攻击"
+        }
+      ]
     },
     {
       "code": "52010",
       "name": "挖墓人的铲子",
       "type": "asset",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：[action]: Fight. You get +2 [combat] for this attack. [action] Discard Gravedigger's Shovel: Discover 1 clue at your location (or re"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52010 攻击加二战斗，弃置发现一线索或移出发现两线索"
+        }
+      ]
     },
     {
       "code": "52011",
       "name": "邪秽誓约(嗜血)",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Campaign Mode only. Peril. Hidden. Revelation - Secretly add this card to your hand. Forced - When the game ends or you are eliminat"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52011 恰好击败时保留隐私弱点，伤害超出剩余生命时可以弃置"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52011 留在手中时，关末或提前退场均少获两点经验"
+        }
+      ]
     },
     {
       "code": "52012",
       "name": "邪秽誓约(好奇)",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Campaign Mode only. Peril. Hidden. Revelation - Secretly add this card to your hand. Forced - When the game ends or you are eliminat"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52012 留在手中时，关末或提前退场均少获两点经验"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52012 调查开始有线索或检定失败时保留隐私弱点，成功调查空地点可弃置"
+        }
+      ]
     },
     {
       "code": "52013",
       "name": "邪秽誓约(胆怯)",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "evidence",
-      "reason": "已定位单卡条目，现有实跑证据未覆盖本卡的全部印刷子句。卡面起句：Campaign Mode only. Peril. Hidden. Revelation - Secretly add this card to your hand. Forced - When the game ends or you are eliminat"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52013 只能选择同地点已横置且未交战的敌人，成功躲避后弃置"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52013 留在手中时，关末或提前退场均少获两点经验"
+        }
+      ]
     },
     {
       "code": "52014",
@@ -1593,9 +1885,13 @@
       "code": "52066",
       "name": "渗血墙壁",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "implementation",
-      "reason": "显现以帷幕为难度发起意志检定，失败只施加 1 恐惧，缺失去 1 个行动。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-50-a-ptc-repair.test.mjs",
+          "test": "52066 神话阶段按当前地点帷幕检定，失败损失下一调查阶段行动并受恐惧"
+        }
+      ]
     },
     {
       "code": "52067",

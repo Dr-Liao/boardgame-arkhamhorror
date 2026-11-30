@@ -1674,7 +1674,7 @@ function abilityApi(state, events) {
       asset.ignoreRegulationRound = state.round
       return true
     },
-    removeOwnedCopies: (seat, code) => deckOpsApi().removeOwnedCopies(state, seat, code, events),
+    removeOwnedCopies: (seat, code, options) => deckOpsApi().removeOwnedCopies(state, seat, code, events, options),
     placeHiddenWeakness: (seat, code) => {
       const inv = state.investigators[seat]
       const definition = cardDef(code)

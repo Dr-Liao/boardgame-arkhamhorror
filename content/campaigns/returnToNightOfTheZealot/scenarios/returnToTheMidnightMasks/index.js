@@ -17,7 +17,7 @@ import { scenarioManifest } from '../../../../scenario-manifest.js'
 import { sharedEncounterIdentities } from '../../../../packs/shared-identities.js'
 
 // 本章有规则读点的 50xxx 卡条目：诡计 50031，异教徒 50044/50045/50046。
-export const implementedEncounterCodes = Object.freeze(['50031', '50044', '50045', '50046'])
+export const implementedEncounterCodes = Object.freeze(['50027', '50030', '50031', '50044', '50045', '50046'])
 
 export const manifest = scenarioManifest(scenario, identities, {
   campaignId: 'returnToNightOfTheZealot',

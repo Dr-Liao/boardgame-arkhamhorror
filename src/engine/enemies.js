@@ -17,7 +17,7 @@ import { playerLocationRuleActive } from './location-attachments.js'
 import { consumeHarmBonus } from './effect-state.js'
 import { distributeConcealed } from './tsk-concealed.js'
 import { hasWindowListener } from './window-listeners.js'
-import { adjustEnemyDamage, enemyDamagePlaced, enemyDamageRedirectTarget } from './enemy-damage.js'
+import { adjustEnemyDamage, enemyAttackDamageCap, enemyDamagePlaced, enemyDamageRedirectTarget } from './enemy-damage.js'
 import { enemyAttachmentRules, enemyAttackingDamageBonus, enemyIsMassive } from './enemy-keyword-movement.js'
 import { cardOutcomeAudioScoped, noteCardOutcomeSound } from './card-outcome-audio.js'
 
@@ -1063,6 +1063,9 @@ function damageEnemy(state, enemy, amount, seat, events, source = null, presenta
   const adjusted = scenarioBehavior(state).enemyDamageAmount?.(state,enemy,total,scenarioRuntime(state,events),seat,source)
   if (Number.isFinite(adjusted)) total=Math.max(0,adjusted)
   total = adjustEnemyDamage(state, enemy, total, seat, source, events, deps)
+  if (presentation.attack || presentation.attackDamageCap != null) {
+    total = Math.min(total, presentation.attackDamageCap ?? enemyAttackDamageCap(state, enemy))
+  }
   if (!total) return false
   // P7 TDC 11568 玛莉亚·里维拉：伤害改为放在受控剧情资产上（控制器与敌人在同一地点）。
   const redirect = storyAssetEnemyDamageRedirect(state, enemy)
@@ -1202,7 +1205,9 @@ function applyHarm(state, inv, damage, horror, events, direct, attack = null, as
   const encounterHarm = harmContext.source?.kind === 'encounter'
   const revealHarm = !attackOrigin && !directOrigin && (encounterHarm || cardOutcomeAudioScoped(state)) ? new Map() : null
   const dealtHarm = !reassignment && hasWindowListener(state, 'harmDealtToInvestigator') ? new Map() : null
+  let placedHorror = 0
   const recordPlacement = (recipient, kind, amount, owner = inv) => {
+    if (kind === 'horror') placedHorror += amount
     if (revealHarm && amount > 0) {
       const total = revealHarm.get(owner.seat) || { seat: owner.seat, damage: 0, horror: 0, selfDamage: 0, selfHorror: 0 }
       total[kind] += amount
@@ -1442,7 +1447,7 @@ function applyHarm(state, inv, damage, horror, events, direct, attack = null, as
     ...(attack?.attackKey ? { attackKey: attack.attackKey } : {}),
   }, events, { allowNested: true })
   checkDefeated(state, inv.seat, events)
-  if (inv.defeated || inv.resigned) return
+  if (inv.defeated || inv.resigned) return { horror: placedHorror }
   if ([...assignedDamage.values()].some(amount => amount > 0)) {
     triggerReaction(state, inv.seat, 'damagePlaced', events, {
       amount: [...assignedDamage.values()].reduce((total, amount) => total + amount, 0),
@@ -1454,6 +1459,7 @@ function applyHarm(state, inv, damage, horror, events, direct, attack = null, as
     triggerReaction(state, inv.seat, 'horrorPlaced', events)
     triggerThreatForced(state, inv, 'onHorror', events)
   }
+  return { horror: placedHorror }
 }
 
 function defeatedAssetRetaliation(state, owner, amount, events, asset = null) {
@@ -1473,7 +1479,7 @@ function applyDamage(state, inv, amount, events, direct, presentation) {
 }
 
 function applyHorror(state, inv, amount, events, direct) {
-  applyHarm(state, inv, 0, amount, events, direct)
+  return applyHarm(state, inv, 0, amount, events, direct)?.horror ?? 0
 }
 
   return { enemyZoneApi, enemyOutcomePublicApi, prepareEnemyOutcome, shuffleEnemyIntoEncounterDeck, canDamageEnemy, enemyHealth, enemyFightValue, enemyEvadeValue, enemiesEngagedWith, enemyAttacksAsIfEngaged, enemyAttack, spawnEnemy, engageEnemy, disengageEnemy, defeatEnemy, damageEnemy, autoEvadeEnemy, applyHarm, defeatedAssetRetaliation, applyDamage, applyHorror, presentCardDamage }

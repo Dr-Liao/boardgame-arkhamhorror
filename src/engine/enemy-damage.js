@@ -1,4 +1,5 @@
 import { registeredEntry } from './ability.js'
+import { locationRuleFor } from '../cards/card-rules.js'
 import { enemyTextBlanked } from './card-text.js'
 import { sourceCardDef } from './card-lookup.js'
 import { nextInstanceId } from './rules-state.js'
@@ -22,6 +23,13 @@ export function increaseEnemyDamage(context, amount) {
 export function enemyDamageRedirectTarget(state, enemy) {
   return state.enemies.find(candidate => candidate !== enemy && !enemyTextBlanked(state, candidate)
     && registeredEntry(candidate.originalCode || candidate.code)?.enemyRule?.redirectDamageToSelf?.(state, candidate, enemy)) || null
+}
+
+export function enemyAttackDamageCap(state, enemy) {
+  const location = state.locations.find(card => card.id === enemy.location)
+  return location?.revealed
+    ? locationRuleFor(location.originalCode || location.code)?.maxDamagePerAttack ?? Infinity
+    : Infinity
 }
 
 export function adjustEnemyDamage(state, enemy, amount, seat, source, events, hooks) {

@@ -9,8 +9,26 @@ export default {
     api.test(inv.seat, 'agility', 4, result => {
       if (result.success) return
       const failedBy = Math.max(0, 4 - Number(result.value || 0))
-      for (let i = 0; i < failedBy; i += 1) api.damage(inv.seat, 1)
+      for (let i = 0; i < failedBy && !inv.defeated; i += 1) {
+        const hands = [...new Set(api.discardableHandCards(inv.seat).map(card => card.code))]
+        const assets = inv.assets.filter(asset => api.canDiscardAsset(inv.seat, asset.id))
+        const options = [
+          { id: 'damage', label: '受到 1 点伤害' },
+          ...hands.map(code => ({ id: `hand:${code}`, label: api.cardName(code), cardCode: code })),
+          ...assets.map(asset => ({ id: `asset:${asset.id}`, label: api.cardName(asset.code), cardCode: asset.code })),
+        ]
+        const choice = options.length === 1 ? 'damage' : api.choose({
+          kind: 'effect', source: '51066', seat: inv.seat,
+          prompt: `莫测寒冷（${i + 1}/${failedBy}）：选择弃一张牌或受到 1 点伤害。`,
+          options,
+        })
+        const fromHand = hands.find(code => `hand:${code}` === choice)
+        const fromPlay = assets.find(asset => `asset:${asset.id}` === choice)
+        if (fromHand && api.discardFromHand(inv.seat, fromHand)) continue
+        if (fromPlay && api.discardAsset(inv.seat, fromPlay.id)) continue
+        api.damage(inv.seat, 1)
+      }
     })
-    return true
+    return false
   },
 }

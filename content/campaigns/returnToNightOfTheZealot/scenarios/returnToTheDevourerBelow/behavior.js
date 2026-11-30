@@ -15,7 +15,6 @@
 //   enemySpawned → 50032b：乌默尔多斯入场时按剩余幕数放资源；50041：生成后放 1 毁灭或 1 线索（密谋≠1 时两者）
 //   enemyStatModifier → 50032b：乌默尔多斯 +X 攻击、+X 倍调查员人数的生命；50043 面具 +2 生命；
 //                       01175 低剩余神智交战 +1 攻击/+1 躲避；01144：每个敌人 +1 攻击/+1 躲避
-//   enemyDamageAmount → 50035：本地点的敌人每次受到伤害不超过 1 点（近似：该地点所有敌人伤害封顶 1）
 //   enemyAttackResolved → 50038：攻击你后随机弃 1 张手牌
 //   canEvadeEnemy → 50039：与没有手牌的调查员交战时不能被躲避
 //   chaosTokenRevealed → 50034（调查时）/50036（躲避时）：额外揭示并结算 1 个混乱标记（每次检定一次）
@@ -45,7 +44,6 @@ const GRAVE_EATER_CODE = '50038'
 const ACOLYTE_OF_UMORDHOTH_CODE = '50039'
 const GREAT_WILLOW_CODE = '50033'
 const LAKESIDE_CODE = '50034'
-const CORPSE_RIDDEN_CLEARING_CODE = '50035'
 const WOODEN_BRIDGE_CODE = '50036'
 const BYAKHEE_CODE = '01175'
 const MASK_CODE = '50043'
@@ -296,17 +294,6 @@ export function enemyStatModifier(state, enemy, stat) {
   // 01144 密谋 2（仪式开始）：每个敌人 +1 攻击 +1 躲避（基础章节把这条写成无人读的 passive 数据）。
   if ((stat === 'fight' || stat === 'evade') && currentAgendaCode(state) === AGENDA2_CODE) total += 1
   return total
-}
-
-// 50035 尸横遍野的空地：本地点的每个敌人每次受到的伤害不能超过 1 点。
-// 近似：enemyDamageAmount 拿不到 presentation.attack，「每次攻击」按「每次伤害」封顶。
-export function enemyDamageAmount(state, enemy, amount, api = {}) {
-  if (!enemy || !(amount > 0)) return amount
-  const location = locationOf(state, enemy.location)
-  if (!location || codeOf(location) !== CORPSE_RIDDEN_CLEARING_CODE) return amount
-  if (amount <= 1) return amount
-  info(api, `🛡️ 「${location.name}」：${enemy.name} 本次只受到 1 点伤害（原本 ${amount} 点）。`)
-  return 1
 }
 
 // 50038 食墓鬼：强制 - 食墓鬼攻击你后：从你的手中随机弃掉 1 张卡牌。
@@ -783,7 +770,6 @@ export const behavior = {
   spawnLocation,
   enemySpawned,
   enemyStatModifier,
-  enemyDamageAmount,
   enemyAttackResolved,
   canEvadeEnemy,
   chaosTokenRevealed,

@@ -130,7 +130,7 @@ test('重返研究形态只有在记录对应研究后才可购买', () => {
   }
 })
 
-test('移出同编号副本按所有者结算，保留同名升级和其他调查员的卡', () => {
+test('51011 移出同标题副本按所有者结算，包含升级版本并保留其他调查员的卡', () => {
   const state = fixture('01001', 2)
   let [owner, other] = state.investigators
   const code = '50001'
@@ -146,10 +146,11 @@ test('移出同编号副本按所有者结算，保留同名升级和其他调�
   settle(state)
   ;[owner, other] = state.investigators
   assert.deepEqual(owner.deck, ['51011'])
-  assert.deepEqual(owner.hand, [sameName])
+  assert.deepEqual(owner.hand, [])
   assert.deepEqual(owner.discard, ['51011'])
   assert.deepEqual(other.hand, [code])
   assert.deepEqual(other.assets.map(card => card.id), [foreign.id])
   assert.ok(!other.assets.some(card => card.id === borrowed.id))
   assert.equal(state.removedFromGame.filter(card => card === code).length, 4)
+  assert.ok(state.removedFromGame.includes(sameName))
 })

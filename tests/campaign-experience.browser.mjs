@@ -133,8 +133,21 @@ for(const width of [1440,390]) test(`调查纪事长目录限高滚动并自动�
   await nav.getByRole('button',{name:/第 2 章 · 导入记录/}).click()
   await expect(story.locator('.ah-story-page h1')).toHaveText('第 2 章 · 导入记录')
 })
-for(const width of [1440,390]) test(`推荐卡组保存后载入手动编辑，预览卡图与详情 ${width}`,async({page})=>{
+for(const width of [1440,390]) test(`推荐卡组应用后可预览与编辑，本地卡组库不变 ${width}`,async({page})=>{
   await page.setViewportSize({width,height:1000})
+  const libraryPath = '/api/mods/arkhamhorror/decks'
+  const libraryBefore = await (await page.request.get(libraryPath)).json()
+  const libraryWrites = []
+  page.on('request', request => {
+    if (new URL(request.url()).pathname === libraryPath && request.method() !== 'GET') libraryWrites.push(request.method())
+  })
+  const savedDeckAfter = async moveResponse => {
+    expect(moveResponse.ok()).toBe(true)
+    const { sessionId } = moveResponse.request().postDataJSON()
+    const response = await page.request.get(`/api/session?sessionId=${encodeURIComponent(sessionId)}`)
+    expect(response.ok()).toBe(true)
+    return (await response.json()).session.state.campaign.investigators[0].deck
+  }
   const hub=await start(page)
   await hub.getByRole('button',{name:'战役总览',exact:true}).click()
   await hub.getByRole('button',{name:'选择调查员',exact:true}).click()
@@ -148,11 +161,11 @@ for(const width of [1440,390]) test(`推荐卡组保存后载入手动编辑，�
   await modal.getByRole('button',{name:'取消',exact:true}).click()
   const built=page.waitForResponse(r=>r.url().endsWith('/api/move')&&r.request().postDataJSON()?.move?.action==='hubSetDeck')
   await hub.getByRole('button',{name:/使用推荐卡组/}).click()
-  const baseline=(await (await built).json()).session.state.campaign.investigators[0].deck
-  await expect(hub.locator('.ah-deck-save-status')).toContainText('已保存 · 33 张')
-  await expect(hub.getByRole('status').filter({ hasText: '存入本地卡组库' })).toBeVisible()
-  const library = await (await page.request.get('/api/mods/arkhamhorror/decks')).json()
-  expect(library.decks.filter(deck => deck.arkhamdbId === '40741')).toHaveLength(1)
+  const baseline=await savedDeckAfter(await built)
+  await expect(hub.locator('.ah-deck-save-status')).toContainText('已保存 · 32 张')
+  await expect(hub.getByRole('status').filter({ hasText: '存入本地卡组库' })).toHaveCount(0)
+  expect(await (await page.request.get(libraryPath)).json()).toEqual(libraryBefore)
+  expect(libraryWrites).toEqual([])
   const gallery=hub.getByLabel('已保存牌组预览')
   await expect(gallery.locator('.ah-deck-inspect')).toHaveCount(new Set(baseline).size)
   const preview=gallery.locator('.ah-deck-inspect').first()
@@ -175,11 +188,11 @@ for(const width of [1440,390]) test(`推荐卡组保存后载入手动编辑，�
   await modal.getByRole('button',{name:/^加入 .* 0\//}).first().click()
   const save=page.waitForResponse(r=>r.url().endsWith('/api/move')&&r.request().postDataJSON()?.move?.action==='hubSetDeck')
   await modal.getByRole('button',{name:'保存牌组',exact:true}).click()
-  const updated=(await (await save).json()).session.state.campaign.investigators[0].deck
-  expect(updated).toHaveLength(33);expect([...updated].sort()).not.toEqual([...baseline].sort())
+  const updated=await savedDeckAfter(await save)
+  expect(updated).toHaveLength(32);expect([...updated].sort()).not.toEqual([...baseline].sort())
   for(const code of ['01010','01011']) expect(updated.filter(c=>c===code)).toEqual(baseline.filter(c=>c===code))
-  await expect(hub.locator('.ah-deck-save-status')).toContainText('已保存 · 33 张')
-  await expect(hub.getByRole('status').filter({ hasText: '存入本地卡组库' })).toBeVisible()
+  await expect(hub.locator('.ah-deck-save-status')).toContainText('已保存 · 32 张')
+  await expect(hub.getByRole('status').filter({ hasText: '存入本地卡组库' })).toHaveCount(0)
   await hub.getByRole('button',{name:/编辑已保存牌组/}).click()
   await expect(modal.locator('.ah-office-deck-tray h3')).toContainText('30/30')
 })

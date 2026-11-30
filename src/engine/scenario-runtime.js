@@ -1,5 +1,6 @@
 import { filterHand, spliceHand } from './hand-icons.js'
 import { ALL_CARDS } from '../cards/cards-data.js'
+import { cardTitle } from './card-lookup.js'
 import { exhaustEnemy } from './enemy-exhaustion.js'
 import { offerEncounterLook } from './encounter-look.js'
 import { applyPhysicalFace } from './physical-faces.js'
@@ -443,6 +444,7 @@ function scenarioRuntime(state, events, testSource = null) {
       ? info(state, events, text, presentation)
       : emitPresentation(state, events, { type: 'presentation', ...presentation, text }),
     cardName: code => cardName(code),
+    cardTitle,
     cardType: code => cardDef(code)?.type || null,
     cardTraits: code => cardDef(code)?.traits || [],
     // 混乱标记的中文名：「旧印」「骷髅」…（条目写日志时用，不要复制标签表）。
@@ -2164,6 +2166,7 @@ function scenarioRuntime(state, events, testSource = null) {
     transferAssetControl: (asset, seat) => abilityApi(state, events).transferAssetControl(asset, seat),
     healAsset: (asset, options) => abilityApi(state, events).healAsset(asset, options),
     discardFromHand: (seat, code) => abilityApi(state, events).discardFromHand(seat, code),
+    discardableHandCards: seat => abilityApi(state, events).discardableHandCards(seat),
     discardHandCardsAsCost: (seat, cards) => abilityApi(state, events).discardHandCardsAsCost(seat, cards),
     // 内容层「把某张牌直接交给某席位」的写入口（蒂奇/哈珀章节 setup 等）。
     // 走 hand-entry 的唯一入手指令，避免内容模块直接 import 引擎牌堆实现——

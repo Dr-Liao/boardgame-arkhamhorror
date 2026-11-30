@@ -15,9 +15,14 @@ const chapter = CHAPTER_BY_ID.returnToUndimensionedAndUnseen
 const base = BASE_SCENARIOS.undimensionedAndUnseen
 const groups = CHAPTER_ENCOUNTER_GROUPS.returnToUndimensionedAndUnseen
 const asideCodes = ['02254', '02255', '51042', '51043', '51044', '51045']
+export const BROOD_POOL = ['51042', '51043', '51044', '51045', '02255']
+export const BROOD_PER_PLAYER = { '51042': 1, '51043': 2, '51044': 1, '51045': 1, '02255': 1 }
 
 const cards = retEncounterCards(groups)
 const definitions = retEncounterDefinitions(cards)
+for (const code of BROOD_POOL) {
+  definitions.enemies[code] = { ...definitions.enemies[code], healthPerPlayerBonus: BROOD_PER_PLAYER[code] }
+}
 
 export const scenario = {
   ...base,
@@ -47,7 +52,4 @@ export const RECORDS = {
     'youCalmedTheTownsfolk', 'youWarnedTheTownsfolk', 'investigatorsWereUnconsciousForSeveralHours'],
 }
 export const REFERENCE_CODE = chapter.code
-export const BROOD_POOL = ['51042', '51043', '51044', '51045', '02255']
-// 印刷生命 + 每名调查员增加的数值（参考各变体的 HealthModifier）。
-export const BROOD_PER_PLAYER = { '51042': 1, '51043': 1, '51044': 2, '51045': 1, '02255': 1 }
 export const FORMULA_CODE = '02254'

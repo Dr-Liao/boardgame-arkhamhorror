@@ -1,4 +1,5 @@
 import { filterHand } from './hand-icons.js'
+import { locationRuleFor } from '../cards/card-rules.js'
 import { attachmentTextBlanked } from './attachment-rules.js'
 import { consumeHarmBonus } from './effect-state.js'
 import { canLeaveControlledAsset } from './asset-departure.js'
@@ -115,6 +116,8 @@ export function createHarmThreat(deps) {
 
   function drawBlocked(state, inv) {
     if (capabilityBlocked(state, inv, 'draw') || capabilityBlocked(state, inv, 'drawCards')) return true
+    const location = state.locations.find(card => card.id === inv.location)
+    if (location?.revealed && locationRuleFor(location.originalCode || location.code)?.noDrawAction) return true
     return (inv.threat || []).some(card => !attachmentTextBlanked(state, card)
       && (card.noDrawAction === true || getThreatEffect(card, state)?.noDrawAction === true))
   }

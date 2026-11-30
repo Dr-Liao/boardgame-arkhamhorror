@@ -161,7 +161,8 @@ function feedbackEntry() {
   if (typeof openFeedback !== 'function') return null
   const label = t('game.feedback')
   return h('button', { className: 'bg-btn secondary ah-feedback-entry', title: label, 'aria-label': label,
-    onclick: () => openFeedback() }, '💬 ' + label)
+    onclick: () => openFeedback() }, h('span', { 'aria-hidden': 'true' }, '💬'),
+    h('span', { className: 'ah-header-feedback-label' }, label))
 }
 const canAct = (s, seat) => seat === mySeat(s) && (!s.online || (state.online?.connected && !state.online?.busy && state.online?.room?.members.some(member => member.host && member.online)))
 // Some choices (e.g. who starts next) accept several seats; answer as myself when I'm one of them.
@@ -1739,6 +1740,8 @@ function renderCardGame(s, autoPassing = false) {
     () => { state.arkhamTimelineOpen = !state.arkhamTimelineOpen; render() },
     timelineOpen ? renderTableLog(h, s, def => openCardDetailDef(def, {runtime:true})) : null)
   const body = tableRegions.body({ script, map, player, actions, timeline })
+  const victoryCount = zoneCards(s, 'victory').length
+  const asideCount = zoneCards(s, 'aside').length
 
   const root = h('div', { className: 'bg-game ah-table ah-calm ah-noir ah-direct-table ah-theme' + (visibleChoice ? ' ah-table-has-choice' : ''), ...presentationAttributes(st), 'data-revision': st.revision,
     onkeydown: event => { if (event.key === 'Escape' && !state.cardDetail) {
@@ -1749,41 +1752,46 @@ function renderCardGame(s, autoPassing = false) {
       render()
     } },
   },
-    h('div', { className: 'bg-game-head' },
-      h('div', { className: 'bg-game-title', title: st.scenario?.name || s.modName }, st.scenario?.name?.split('：').at(-1) || s.modName),
+    h('header', { className: 'bg-game-head ah-table-header' },
       tableRegions.headerPhases(st),
-      h('div', { className: 'bg-game-status' + (over ? ' bg-over' : ''), title: statusText },
-        statusText),
-      h('div', { className: 'bg-game-actions' },
-        h('button', { className: 'bg-btn secondary ah-card-zone-launcher ah-victory-launcher',
-          'aria-label': t('table.victory.aria', { count: zoneCards(s, 'victory').length }),
-          'aria-haspopup': 'dialog', 'aria-expanded': String(state.arkhamZoneOpen?.kind === 'victory'),
-          onclick: () => { state.arkhamZoneOpen = { sessionId: s.sessionId, kind: 'victory' }; render() } },
-        tableIcon('star'), h('span', {}, t('table.victory')), h('b', {}, zoneCards(s, 'victory').length)),
-        h('button', { className: 'bg-btn secondary ah-card-zone-launcher ah-aside-launcher',
-          'aria-label': t('table.aside.aria', { count: zoneCards(s, 'aside').length }),
-          'aria-haspopup': 'dialog', 'aria-expanded': String(state.arkhamZoneOpen?.kind === 'aside'),
-          onclick: () => { state.arkhamZoneOpen = { sessionId: s.sessionId, kind: 'aside' }; render() } },
-        tableIcon('supply'), h('span', {}, t('table.aside')), h('b', {}, zoneCards(s, 'aside').length)),
-        st.sharedPlayCards?.length ? h('button', { className: 'bg-btn secondary ah-card-zone-launcher',
-          'aria-label': t('game.zone.sharedPlay'), 'aria-haspopup': 'dialog',
-          'aria-expanded': String(state.arkhamZoneOpen?.kind === 'sharedPlay'),
-          onclick: () => { state.arkhamZoneOpen = { sessionId: s.sessionId, kind: 'sharedPlay' }; render() } },
-        tableIcon('supply'), h('span', {}, t('game.zone.sharedPlay')), h('b', {}, st.sharedPlayCards.length)) : null,
-        h('button', { className: 'bg-btn secondary', 'data-situation-toggle': 'true', 'aria-haspopup': 'dialog',
-          'aria-expanded': String(situationView.opened), title: t('table.situation.title'), onclick: () => situationView.open(s.sessionId) }, t('table.situation')),
-        h('button', { className: 'bg-btn secondary', onclick: () => arkhamCatalog.open() }, t('table.catalog')),
-        h('button', { className: 'bg-btn secondary ah-header-rulebook', title: t('table.rulebook.title'), onclick: () => openRule() }, tableIcon('book'), t('table.rulebook')),
-        h('button', { className: 'bg-btn secondary', 'aria-label': t('table.refresh'), title: t('table.refresh'), disabled: state.busy, onclick: () => refreshCardSession(s) }, '↻'),
-        h('details', { className: 'ah-session-menu' }, h('summary', { 'aria-label': t('table.menu') }, '•••'),
-        h('div', { className: 'ah-session-menu-items' },
-        h('button', { className: 'bg-btn secondary', 'aria-pressed': String(presentation.preferences.sound), onclick: () => { presentation.toggleSound(); render() } }, presentation.preferences.sound ? t('table.sound.on') : t('table.sound.off')),
-        h('button', { className: 'bg-btn secondary', 'aria-pressed': String(presentation.preferences.fast), onclick: () => { presentation.toggleFast(); render() } }, presentation.preferences.fast ? t('table.animation.fast') : t('table.animation.standard')),
-        !st.hubFlow ? h('button', { className: 'bg-btn secondary', disabled: state.busy, onclick: reset }, t('table.restart')) : null,
-        h('button', { className: 'bg-btn secondary', disabled: state.busy, onclick: leave }, t('table.leave')),
-        debugConsole.canUse(s) ? h('p', { className: 'ah-debug-shortcut-hint' }, t('debug.shortcutHint')) : null,
-        )),
-        feedbackEntry()
+      h('div', { className: 'ah-header-status' },
+        h('div', { className: 'bg-game-title', title: st.scenario?.name || s.modName }, st.scenario?.name?.split('：').at(-1) || s.modName),
+        h('div', { className: 'bg-game-status' + (over ? ' bg-over' : ''), title: statusText }, statusText)),
+      h('div', { className: 'bg-game-actions ah-header-actions' },
+        h('div', { className: 'ah-header-action-group ah-header-zones' },
+          h('button', { className: 'bg-btn secondary ah-card-zone-launcher ah-victory-launcher',
+            'aria-label': t('table.victory.aria', { count: victoryCount }),
+            'aria-haspopup': 'dialog', 'aria-expanded': String(state.arkhamZoneOpen?.kind === 'victory'),
+            onclick: () => { state.arkhamZoneOpen = { sessionId: s.sessionId, kind: 'victory' }; render() } },
+          tableIcon('star'), h('span', {}, t('table.victory')), h('b', {}, victoryCount)),
+          h('button', { className: 'bg-btn secondary ah-card-zone-launcher ah-aside-launcher',
+            'aria-label': t('table.aside.aria', { count: asideCount }),
+            'aria-haspopup': 'dialog', 'aria-expanded': String(state.arkhamZoneOpen?.kind === 'aside'),
+            onclick: () => { state.arkhamZoneOpen = { sessionId: s.sessionId, kind: 'aside' }; render() } },
+          tableIcon('supply'), h('span', {}, t('table.aside')), h('b', {}, asideCount)),
+          st.sharedPlayCards?.length ? h('button', { className: 'bg-btn secondary ah-card-zone-launcher',
+            'aria-label': t('game.zone.sharedPlay'), 'aria-haspopup': 'dialog',
+            'aria-expanded': String(state.arkhamZoneOpen?.kind === 'sharedPlay'),
+            onclick: () => { state.arkhamZoneOpen = { sessionId: s.sessionId, kind: 'sharedPlay' }; render() } },
+          tableIcon('tarot'), h('span', {}, t('game.zone.sharedPlay')), h('b', {}, st.sharedPlayCards.length)) : null),
+        h('div', { className: 'ah-header-action-group ah-header-references' },
+          h('button', { className: 'bg-btn secondary', 'data-situation-toggle': 'true', 'aria-haspopup': 'dialog',
+            'aria-expanded': String(situationView.opened), title: t('table.situation.title'), onclick: () => situationView.open(s.sessionId) },
+          tableIcon('eye'), t('table.situation')),
+          h('button', { className: 'bg-btn secondary', onclick: () => arkhamCatalog.open() }, tableIcon('tarot'), t('table.catalog')),
+          h('button', { className: 'bg-btn secondary ah-header-rulebook', title: t('table.rulebook.title'), onclick: () => openRule() },
+          tableIcon('book'), t('table.rulebook'))),
+        h('div', { className: 'ah-header-action-group ah-header-utilities' },
+          h('button', { className: 'bg-btn secondary ah-header-refresh', 'aria-label': t('table.refresh'), title: t('table.refresh'),
+            disabled: state.busy, onclick: () => refreshCardSession(s) }, '↻'),
+          h('details', { className: 'ah-session-menu' }, h('summary', { 'aria-label': t('table.menu'), title: t('table.menu') }, '⋯'),
+            h('div', { className: 'ah-session-menu-items' },
+              h('button', { className: 'bg-btn secondary', 'aria-pressed': String(presentation.preferences.sound), onclick: () => { presentation.toggleSound(); render() } }, presentation.preferences.sound ? t('table.sound.on') : t('table.sound.off')),
+              h('button', { className: 'bg-btn secondary', 'aria-pressed': String(presentation.preferences.fast), onclick: () => { presentation.toggleFast(); render() } }, presentation.preferences.fast ? t('table.animation.fast') : t('table.animation.standard')),
+              !st.hubFlow ? h('button', { className: 'bg-btn secondary', disabled: state.busy, onclick: reset }, t('table.restart')) : null,
+              h('button', { className: 'bg-btn secondary', disabled: state.busy, onclick: leave }, t('table.leave')),
+              debugConsole.canUse(s) ? h('p', { className: 'ah-debug-shortcut-hint' }, t('debug.shortcutHint')) : null)),
+          feedbackEntry())
       )
     ),
     state.arkhamAcceptedFx?.sessionId === s.sessionId
@@ -1838,6 +1846,7 @@ function renderPlayerAvatar(player) {
 
 function renderPlayerDock(s, inv, humanTurn) {
   const hand = inv.hand || []
+  const threat = inv.threat || []
   const selected = currentSelection(s)
   const preview = selected ? entityDefinition(s, selected.key) : null
   // Match the engine's enemiesEngagedWith rule, including co-located massive enemies.
@@ -1847,15 +1856,15 @@ function renderPlayerDock(s, inv, humanTurn) {
   const beneath = Array.isArray(inv.beneath) ? inv.beneath : []
   const hunch = (s.state.hunch || []).find(entry => entry.seat === inv.seat) || null
   return h('div', { className: 'ah-player-board' },
+    threat.length ? h('section', { className: 'ah-threat-zone ah-dock-side-zone', 'aria-label': t('game.dock.threatAria', { count: threat.length }) },
+      h('div', { className: 'ah-dock-side-heading' }, tableIcon('doom'), h('span', {}, t('game.dock.threat')), h('b', {}, threat.length)),
+      h('div', { className: 'ah-dock-side-cards' }, threat.map(card => renderMiniCard(s, card, false, { asset: true })))) : null,
     !engaged.length ? h('div', { className: 'ah-engage-drop', 'data-interaction': 'zone:engage', role: 'region', 'aria-label': t('game.dock.engageAria') },
       tableIcon('combat'), h('strong', {}, t('game.dock.engage')), h('span', {}, t('game.dock.engageHint'))) : null,
     h('section', { className: 'ah-equipment-battlefield', 'aria-label': t('game.dock.equipmentAria') },
       h('div', { className: 'ah-play-surface' + (preview?.code ? ' has-card' : ''), 'data-interaction': 'zone:play', role: 'button', tabindex: 0, 'aria-label': t('game.dock.playArea') },
         preview?.code ? tableArt(h, preview.originalCode || preview.code, preview.name) : [slotBackdrop('star'), h('span', { className: 'ah-play-label' }, t('game.dock.playArea'))]),
       renderEquipmentSlots(s, inv, humanTurn),
-      inv.threat?.length ? h('div', { className: 'ah-threat-row', 'aria-label': t('game.dock.threatAria', { count: inv.threat.length }) },
-        h('span', { className: 'ah-threat-label' }, t('game.dock.threat')),
-        h('div', { className: 'ah-threat-cards' }, inv.threat.map(card => renderMiniCard(s, card, false, { asset: true })))) : null,
       beneath.length ? h('div', { className: 'ah-threat-row ah-beneath-row', 'data-beneath-count': beneath.length,
         'aria-label': t('game.beneath.aria', { count: beneath.length }) },
         h('span', { className: 'ah-threat-label' }, tableIcon('book'), t('game.beneath.label')),
@@ -1930,9 +1939,9 @@ function renderPlayerDock(s, inv, humanTurn) {
       h('button', { 'aria-label': t('game.dock.closeDiscard'), onclick: () => { state.arkhamDiscardOpen = false; render() } }, t('common.close')),
       (inv.discard || []).map((code, index) => h('div', { 'data-interaction': index === inv.discard.length - 1 ? 'discard:top' : null }, renderMiniCard(s, code, false, { unloadOffscreen: true }))),
       !inv.discard?.length ? h('span', {}, t('game.dock.emptyDiscard')) : null) : null),
-    engaged.length ? h('section', { className: 'ah-engagement-zone', 'aria-label': t('game.dock.engagementAria'), 'data-engaged-count': engaged.length, 'data-interaction': 'zone:engage' },
-      h('div', { className: 'ah-engagement-heading' }, tableIcon('combat'), h('span', {}, t('game.dock.engaged')), h('b', {}, t('game.dock.enemyCount', { count: engaged.length }))),
-      h('div', { className: 'ah-engagement-cards' }, engaged.map(enemy=>h('div',{className:'ah-engaged-enemy'},renderEnemyChip(s,enemy),
+    engaged.length ? h('section', { className: 'ah-engagement-zone ah-dock-side-zone', 'aria-label': t('game.dock.engagementAria'), 'data-engaged-count': engaged.length, 'data-interaction': 'zone:engage' },
+      h('div', { className: 'ah-dock-side-heading' }, tableIcon('combat'), h('span', {}, t('game.dock.engaged')), h('b', {}, t('game.dock.enemyCount', { count: engaged.length }))),
+      h('div', { className: 'ah-engagement-cards ah-dock-side-cards' }, engaged.map(enemy=>h('div',{className:'ah-engaged-enemy'},renderEnemyChip(s,enemy),
         h('div',{className:'ah-engaged-enemy-stats'},tableIcon('health'),`${Math.max(0,enemy.health-(enemy.damageTaken||0))}`,tableIcon('combat'),enemyFightDisplay(enemy),tableIcon('agility'),enemy.effectiveEvade ?? enemy.evade)))),
       h('small',{className:'ah-engagement-hint'},t('game.dock.engageHint2'))) : null)
 }

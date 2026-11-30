@@ -333,8 +333,11 @@ test('单卡条目：已注册 + 地点揭示/诡计显现/谈判规则按条目
   let horror = 0
   const inv = { seat: 0, name: '调查员1', hand: [], defeated: false, resigned: false }
   entries['50024'].encounterResolve({ investigators: [inv] }, inv, { code: '50024' }, {
-    damage: (seat, amount = 1) => { assert.equal(seat, 0); damage += amount },
-    horror: (seat, amount = 1) => { assert.equal(seat, 0); horror += amount },
+    harm: (seat, { damage: dealtDamage, horror: dealtHorror }) => {
+      assert.equal(seat, 0)
+      damage += dealtDamage
+      horror += dealtHorror
+    },
     test: (seat, skill, difficulty, resolve) => resolve?.({ success: true }), discardRandom: () => 0, info: () => {},
   })
   assert.equal(damage, 1)

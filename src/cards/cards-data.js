@@ -8,7 +8,7 @@ export const META = {
     "playerCards": 1683,
     "weaknesses": 147
   },
-  "resourceVersion": "6b408f2d9b5367cbf0502cb15857a4467a92797de54a3104e4c37cb5b90ac067",
+  "resourceVersion": "49bc76fbb6d057d380866e41616a14f246e0405abeeceb07b05d4c7f847db9b9",
   "schemaVersion": 2,
   "source": "参考资源/ArkhamHorror-main/frontend/public/cards_en.json",
   "sources": [
@@ -56111,6 +56111,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12195"
   },
   "50001": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56125,7 +56126,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Guardian",
@@ -56167,6 +56168,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "50002": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56181,7 +56183,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Guardian",
@@ -56223,6 +56225,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "50003": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56237,7 +56240,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Seeker",
@@ -56279,6 +56282,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "50004": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56293,7 +56297,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Seeker",
@@ -56338,6 +56342,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "50005": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56352,7 +56357,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Rogue",
@@ -56451,6 +56456,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "50007": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56465,7 +56471,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Mystic",
@@ -56507,6 +56513,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "50008": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56521,7 +56528,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Mystic",
@@ -56563,6 +56570,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "50009": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56577,7 +56585,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Survivor",
@@ -56619,6 +56627,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "50010": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56633,7 +56642,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Survivor",
@@ -56681,6 +56690,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "50011": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56694,7 +56704,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 1,
@@ -56730,6 +56740,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50011"
   },
   "50012": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The layout of your home is vastly different from its usual structure. Somehow, your guest hall seems to have looped around on itself, and you are stuck with no way to enter the main hallway near the front of the house.<br/>You notice that the wall between the guest bedroom and the bathroom is rotted and stained with what appears to be old blood. With no other way to proceed, you have no choice but to bust through the weak, rotted wall.",
     "backFlavorZh": "房屋布局与平时截然不同。会客厅不知为何仿佛环绕自身，令你无法进入房屋前部附近的主走廊。\n你发现客房与浴室之间的墙壁腐朽不堪，沾着像旧血的污渍。别无去路，只能撞穿这堵脆弱腐墙。",
@@ -56746,7 +56757,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 2,
@@ -56785,6 +56796,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50012"
   },
   "50013": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "You’ve been investigating the strange events occurring in Arkham for several months now. Your desk is covered in newspaper articles, police reports, and witness accounts.",
     "backFlavorZh": "你已调查阿卡姆的怪异事件数月。书桌上堆满新闻报道、警方报告和目击者证词。",
@@ -56800,7 +56812,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 3,
@@ -56840,6 +56852,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50013"
   },
   "50014": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Somehow you’ve ended up in a completely different part of your house.",
     "backFlavorZh": "不知怎的，你最终来到了家里一个截然不同的区域。",
@@ -56855,7 +56868,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 4,
@@ -56894,6 +56907,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50014"
   },
   "50015": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A shadow dances across the floor beneath the bedroom door as you approach.",
     "backFlavorZh": "你靠近时，一道影子从卧室门下的缝隙掠过。",
@@ -56909,7 +56923,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 5,
@@ -56948,6 +56962,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50015"
   },
   "50016": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "As you approach the bathroom door, the weight of the putrid, unnatural air causes you to gag.",
     "backFlavorZh": "你靠近浴室门时，腐臭而诡异的空气扑面而来，呛得你阵阵作呕。",
@@ -56963,7 +56978,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 6,
@@ -57002,6 +57017,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50016"
   },
   "50017": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "I need this like I need a hole in my wall.",
     "backFlavorZh": "我“需要”这个，就像“需要”墙上有个洞一样。",
@@ -57018,7 +57034,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 7,
@@ -57057,6 +57073,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50017"
   },
   "50018": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The smell of rotten meat assaults your nostrils as you approach the attic stairs.",
     "backFlavorZh": "当你走近阁楼的阶梯时，一股腐肉的气味扑鼻而来。",
@@ -57072,7 +57089,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 8,
@@ -57111,6 +57128,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50018"
   },
   "50019": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "You struggle to believe this is even possible, considering the attic is the highest point in your home. Or at least…was.",
     "backFlavorZh": "你难以相信眼前的景象，阁楼本该是你房子的最高处才对。至少……之前是的。",
@@ -57127,7 +57145,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 9,
@@ -57167,6 +57185,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "50020": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The stairs leading down to your cellar are slick, and glisten with a thin layer of ice…",
     "backFlavorZh": "通往地窖的阶梯格外滑溜，结上了一层泛光的薄冰……",
@@ -57182,7 +57201,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 10,
@@ -57221,6 +57240,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50020"
   },
   "50021": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The tunnels extend for miles in every direction. Everywhere you look, strange canine creatures skitter on all fours in the distance, scrambling from one shadow to the next.",
     "backFlavorZh": "隧道向四面八方延伸，长达数英里。无论你看向哪里，都能看到远处有怪异的犬形生物四肢着地快速移动，在阴影间窜来窜去。",
@@ -57237,7 +57257,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 11,
@@ -57407,6 +57427,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "50024": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -57419,7 +57440,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_gathering",
     "encounterName": "Return to the Gathering",
     "encounterPosition": 14,
@@ -57510,6 +57531,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50025"
   },
   "50027": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The Easttown neighborhood, situated on the northern banks of the Miskatonic River, contains lower-class housing, the Arkham Police Station, and popular eateries like Velma’s Diner.",
     "backFlavorZh": "东城区位于米斯卡塔尼克河的北岸，这里是底层人民的居所，还坐落着阿卡姆警察局以及维尔玛小餐馆这样的人气食肆。",
@@ -57525,7 +57547,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_midnight_masks",
     "encounterName": "Return to the Midnight Masks",
     "encounterPosition": 3,
@@ -57688,6 +57710,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50029"
   },
   "50030": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The banks of the Miskatonic River are lined with docks, warehouses and small shops in a district aptly named Rivertown.",
     "backFlavorZh": "米斯卡塔尼克河的两岸排列着诸多码头、仓库，和小店，这片地方叫河岸城真是名副其实。",
@@ -57703,7 +57726,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_midnight_masks",
     "encounterName": "Return to the Midnight Masks",
     "encounterPosition": 6,
@@ -57749,6 +57772,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50030"
   },
   "50031": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -57761,7 +57785,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_midnight_masks",
     "encounterName": "Return to the Midnight Masks",
     "encounterPosition": 7,
@@ -57805,6 +57829,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50031"
   },
   "50033": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why.",
     "backFlavorZh": "你从小就被告诫在夜间远离这座树林。现在你明白了原因。",
@@ -57820,7 +57845,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_devourer_below",
     "encounterName": "Return to the Devourer Below",
     "encounterPosition": 2,
@@ -57864,6 +57889,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50033"
   },
   "50034": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why.",
     "backFlavorZh": "你从小就被告诫在夜间远离这座树林。现在你明白了原因。",
@@ -57879,7 +57905,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_devourer_below",
     "encounterName": "Return to the Devourer Below",
     "encounterPosition": 3,
@@ -57923,6 +57949,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50034"
   },
   "50035": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why.",
     "backFlavorZh": "你从小就被告诫在夜间远离这座树林。现在你明白了原因。",
@@ -57938,7 +57965,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_devourer_below",
     "encounterName": "Return to the Devourer Below",
     "encounterPosition": 4,
@@ -57982,6 +58009,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50035"
   },
   "50036": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Growing up, you were always warned to stay out of the woods at night. Now you know why.",
     "backFlavorZh": "你从小就被告诫在夜间远离这座树林。现在你明白了原因。",
@@ -57997,7 +58025,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_devourer_below",
     "encounterName": "Return to the Devourer Below",
     "encounterPosition": 5,
@@ -58041,6 +58069,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50036"
   },
   "50037": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58053,7 +58082,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_devourer_below",
     "encounterName": "Return to the Devourer Below",
     "encounterPosition": 6,
@@ -58095,6 +58124,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50037"
   },
   "50038": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58108,7 +58138,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "ghouls_of_umôrdhoth",
     "encounterName": "Ghouls of Umôrdhoth",
     "encounterPosition": 1,
@@ -58221,6 +58251,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50039"
   },
   "50040": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58233,7 +58264,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "ghouls_of_umôrdhoth",
     "encounterName": "Ghouls of Umôrdhoth",
     "encounterPosition": 5,
@@ -58453,6 +58484,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/50043"
   },
   "50044": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58466,7 +58498,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_cult",
     "encounterName": "Return Cult of Umôrdhoth",
     "encounterPosition": 1,
@@ -58516,6 +58548,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "50045": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58529,7 +58562,7 @@ export const ALL_CARDS = {
     "damage": 2,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_cult",
     "encounterName": "Return Cult of Umôrdhoth",
     "encounterPosition": 2,
@@ -58579,6 +58612,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "50046": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58592,7 +58626,7 @@ export const ALL_CARDS = {
     "damage": 0,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_cult",
     "encounterName": "Return Cult of Umôrdhoth",
     "encounterPosition": 3,
@@ -58642,6 +58676,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "51001": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58656,7 +58691,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Guardian",
@@ -58703,6 +58738,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "51002": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58717,7 +58753,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Guardian",
@@ -58824,6 +58860,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "51004": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58838,7 +58875,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Seeker",
@@ -58882,6 +58919,7 @@ export const ALL_CARDS = {
     "xp": 4
   },
   "51005": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58896,7 +58934,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Rogue",
@@ -58941,6 +58979,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "51006": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -58955,7 +58994,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Rogue",
@@ -59060,6 +59099,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "51008": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -59074,7 +59114,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Mystic",
@@ -59120,6 +59160,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "51009": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -59134,7 +59175,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Survivor",
@@ -59176,6 +59217,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "51010": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -59189,7 +59231,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Survivor",
@@ -59230,6 +59272,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "51011": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -59243,7 +59286,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Neutral",
@@ -59391,6 +59434,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51013"
   },
   "51014": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -59404,7 +59448,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_extracurricular_activities",
     "encounterName": "Return to Extracurricular Activity",
     "encounterPosition": 3,
@@ -60156,6 +60200,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51027"
   },
   "51028": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "车头",
@@ -60170,7 +60215,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_essex_county_express",
     "encounterName": "Return to The Essex County Express",
     "encounterPosition": 4,
@@ -60270,6 +60315,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51029"
   },
   "51030": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backName": "Train Car",
@@ -60286,7 +60332,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_the_essex_county_express",
     "encounterName": "Return to The Essex County Express",
     "encounterPosition": 6,
@@ -61013,6 +61059,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "51043": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -61026,7 +61073,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_undimensioned_and_unseen",
     "encounterName": "Return to Undimensioned and Unseen",
     "encounterPosition": 3,
@@ -61075,6 +61122,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "51044": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -61088,7 +61136,7 @@ export const ALL_CARDS = {
     "damage": 2,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "return_to_undimensioned_and_unseen",
     "encounterName": "Return to Undimensioned and Unseen",
     "encounterPosition": 4,
@@ -62068,6 +62116,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51060"
   },
   "51061": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62080,7 +62129,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "beyond_the_threshold",
     "encounterName": "Beyond the Threshold",
     "encounterPosition": 1,
@@ -62227,6 +62276,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51063"
   },
   "51064": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62239,7 +62289,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "resurgent_evils",
     "encounterName": "Resurgent Evils",
     "encounterPosition": 1,
@@ -62333,6 +62383,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51065"
   },
   "51066": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62345,7 +62396,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "creeping_cold",
     "encounterName": "Creeping Cold",
     "encounterPosition": 1,
@@ -62439,6 +62490,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51067"
   },
   "51068": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62451,7 +62503,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "erratic_fear",
     "encounterName": "Erratic Fear",
     "encounterPosition": 1,
@@ -62598,6 +62650,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51070"
   },
   "51071": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62611,7 +62664,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "yog_sothoths_emissaries",
     "encounterName": "Yog-Sothoth's Emissaries",
     "encounterPosition": 1,
@@ -62712,6 +62765,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/51072"
   },
   "52001": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62726,7 +62780,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Guardian",
@@ -62775,6 +62829,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "52002": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62789,7 +62844,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Guardian",
@@ -62831,6 +62886,7 @@ export const ALL_CARDS = {
     "xp": 0
   },
   "52003": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62845,7 +62901,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Seeker",
@@ -62887,6 +62943,7 @@ export const ALL_CARDS = {
     "xp": 4
   },
   "52004": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62901,7 +62958,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Seeker",
@@ -62948,6 +63005,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "52005": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -62962,7 +63020,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Rogue",
@@ -63003,6 +63061,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "52006": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -63017,7 +63076,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Rogue",
@@ -63062,6 +63121,7 @@ export const ALL_CARDS = {
     "xp": 1
   },
   "52007": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -63076,7 +63136,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Mystic",
@@ -63122,6 +63182,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "52008": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -63136,7 +63197,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Mystic",
@@ -63178,6 +63239,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "52009": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -63192,7 +63254,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Survivor",
@@ -63239,6 +63301,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "52010": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -63253,7 +63316,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 2,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Survivor",
@@ -63305,6 +63368,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "52011": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -63318,7 +63382,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 1,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Neutral",
@@ -63360,6 +63424,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/52011"
   },
   "52012": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -63373,7 +63438,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 1,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Neutral",
@@ -63415,6 +63480,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/52012"
   },
   "52013": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -63428,7 +63494,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 1,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "exceptional": false,
     "exile": false,
     "factionName": "Neutral",
@@ -66391,6 +66457,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/52065"
   },
   "52066": {
+    "acceptanceProfile": "return-series-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -66403,7 +66470,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "decaying_reality",
     "encounterName": "Decaying Reality",
     "encounterPosition": 1,

@@ -744,7 +744,7 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
   async function useRecommendedDeck(s, g, inv) {
     const key = deckDraftKey(s, inv)
     if (state.arkhamRecommendation?.loading || locked(s)) return
-    const recommendation = state.arkhamRecommendation = { key, sessionId: s.sessionId, code: inv.code, loading: true }
+    const recommendation = state.arkhamRecommendation = { key, loading: true }
     render()
     try {
       const deck = await loadRecommendedDeck(inv.code).catch(async error => {
@@ -760,21 +760,8 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
       const plan = importPlan(deck, s, g)
       if (!plan.ready || plan.mismatch || plan.errors.length) throw new Error(t('hub.deck.recommendedUnavailable'))
 
-      const decks = await listLocalDecks(api)
-      const known = decks.find(item => item.arkhamdbKind === 'decklist' && item.arkhamdbId === deck.id
-        && item.investigator_code === inv.code && sameCards(slotsToCodes(item.slots), plan.codes))
-      if (!known) {
-        const saved = await saveLocalDeck(api, {
-          name: deck.name, investigatorCode: inv.code, codes: plan.codes,
-          arkhamdbId: deck.id, arkhamdbKind: deck.kind,
-        })
-        const lib = deckLibrary()
-        if (lib.decks) lib.decks = [saved, ...lib.decks.filter(item => item.id !== saved.id)]
-      }
-
       const current = state.session
       if (key !== deckDraftKey(current, deckInvestigator(current, g)) || !legal(current, 'hubSetDeck').length || locked(current)) return
-      recommendation.savedName = deck.name
       await submitMove({ action: 'hubSetDeck', codes: plan.codes }, current)
     } catch (error) {
       recommendation.error = String(error?.message || error)
@@ -1580,9 +1567,7 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
     const inv = deckInvestigator(s, g)
     const draft = state.arkhamDeckDraftKey === deckDraftKey(s, inv) ? state.arkhamDeckDraft || [] : null
     const unsavedDraft = canEdit && draft && !sameCards(draft, savedDraft(s, inv))
-    const recommendation = state.arkhamRecommendation
-    const recommendedName = recommendation && recommendation.sessionId === s.sessionId && recommendation.code === inv?.code && recommendation.savedName
-    const libraryNotice = recommendedName ? t('hub.deck.recommendedSaved', { name: recommendedName }) : state.arkhamDeckLibrary?.notice
+    const libraryNotice = state.arkhamDeckLibrary?.notice
     const editButton = () => canEdit ? h('button', { className: 'bg-btn', 'data-hub-action': 'edit-deck', disabled: locked(s), onclick: () => openDeck(s, g) },
       unsavedDraft ? t('hub.deck.manualDraft', { count: draft.length }) : saved ? t('hub.deck.manualSaved') : t('hub.deck.manualNew', { count: inv?.deckSize || 30 })) : null
     const importButton = () => canEdit ? h('button', { className: 'bg-btn secondary', 'data-hub-action': 'import-deck', disabled: locked(s),

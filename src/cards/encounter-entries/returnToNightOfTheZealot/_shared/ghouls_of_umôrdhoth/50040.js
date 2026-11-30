@@ -13,14 +13,12 @@ export default {
     api.test(inv.seat, 'willpower', difficulty, result => {
       if (result?.success) return
       const amount = Math.max(0, difficulty - Number(result?.value ?? 0))
-      const hand = (inv.hand || []).length
-      const canDiscard = Math.min(amount, hand)
-      if (canDiscard > 0) api.discardRandom(inv.seat, canDiscard)
-      const shortfall = Math.max(0, amount - canDiscard)
+      const discarded = api.discardRandom(inv.seat, amount)?.length || 0
+      const shortfall = amount - discarded
       if (shortfall > 0) api.damage(inv.seat, shortfall)
-      api.info(`地底深寒：${inv.name} 意志检定失败 ${amount} 点，弃 ${canDiscard} 张手牌`
+      api.info(`地底深寒：${inv.name} 意志检定失败 ${amount} 点，弃 ${discarded} 张手牌`
         + `${shortfall ? `，未能弃的 ${shortfall} 张改为伤害` : ''}。`)
     })
-    return true
+    return { placed: false }
   },
 }

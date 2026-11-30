@@ -14,8 +14,7 @@ export default {
       if (other.defeated || other.resigned) continue
       const hand = (other.hand || []).length
       if (hand <= 3) {
-        api.damage(other.seat, 1)
-        api.horror(other.seat, 1)
+        api.harm(other.seat, { damage: 1, horror: 1 })
         continue
       }
       api.test(other.seat, 'willpower', 2, result => {
@@ -24,6 +23,6 @@ export default {
         api.info(`狂信徒之印：${other.name} 意志检定失败，随机弃掉 2 张手牌。`)
       })
     }
-    return true
+    return { placed: false }
   },
 }

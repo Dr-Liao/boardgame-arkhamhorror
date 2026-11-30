@@ -17,7 +17,7 @@ import { consumeHarmBonus } from './effect-state.js'
 import { enemyHasAttackKeyword, enemyIsMassive, resolveElusiveAfterAttack } from './enemy-keyword-movement.js'
 import { enemyProtectionBlocks } from './enemy-entry.js'
 import { enemyCannotBeDamaged, enemyCannotBeExhausted } from './enemy-restrictions.js'
-import { adjustEnemyDamage, enemyDamagePlaced, enemyDamageRedirectTarget } from './enemy-damage.js'
+import { adjustEnemyDamage, enemyAttackDamageCap, enemyDamagePlaced, enemyDamageRedirectTarget } from './enemy-damage.js'
 // 战斗与躲避（进战斗 / 躲敌人）从 engine.js 拆出的第三个模块（Phase 6 · 6d-3）。
 //
 // 这一对动作是「按域拆分」的第一个示例：roadmap 里规划的 combat/ 域。
@@ -442,7 +442,8 @@ function doFight(state, seat, opts, events, noSpend) {
       if (areaDamage) {
         const source = opts.assetId || opts.sourceCode || null
         for (const other of state.enemies.filter(item => item !== enemy && item.location === enemy.location)) {
-          damageEnemy(state, other, areaDamage.enemyAmount, seat, events, source)
+          damageEnemy(state, other, areaDamage.enemyAmount, seat, events, source,
+            { attackDamageCap: enemyAttackDamageCap(state, other) })
         }
       }
       const protection = enemyProtectionBlocks(state, inv, enemy, 'damage')
@@ -517,7 +518,8 @@ function doFight(state, seat, opts, events, noSpend) {
       if (storyTarget) {
         const damage = opts.stormOfSpirits ? Math.max(2, dmg) : dmg
         if (opts.stormOfSpirits) for (const other of state.enemies.filter(item => item.location === enemy.location)) {
-          damageEnemy(state, other, 2, seat, events, opts.assetId || opts.sourceCode || null)
+          damageEnemy(state, other, 2, seat, events, opts.assetId || opts.sourceCode || null,
+            { attackDamageCap: enemyAttackDamageCap(state, other) })
         }
         const result = scenarioBehavior(state).damageStoryFightTarget?.(state, enemy, damage, scenarioRuntime(state, events))
         r.attackResult = { enemyId: enemy.id, enemyCode: enemy.originalCode || enemy.code,
@@ -572,6 +574,7 @@ function doFight(state, seat, opts, events, noSpend) {
       const placeAttackDamage = () => {
         dmg = adjustEnemyDamage(state, enemy, dmg, seat, damageSource, events, deps)
         if (dmg > 0) dmg += consumeHarmBonus(state, enemy, 'damage')
+        dmg = Math.min(dmg, enemyAttackDamageCap(state, enemy))
         const redirect = dmg > 0 && enemyDamageRedirectTarget(state, enemy)
         if (redirect && damageEnemy(state, redirect, dmg, seat, events, damageSource, { redirected: true })) {
           dmg = 0
@@ -582,7 +585,8 @@ function doFight(state, seat, opts, events, noSpend) {
       }
       if (opts.stormOfSpirits) {
         for (const other of state.enemies.filter(item => item.location === enemy.location)) {
-          damageEnemy(state, other, other.id === enemy.id ? Math.max(2, dmg) : 2, seat, events, opts.assetId || null)
+          damageEnemy(state, other, other.id === enemy.id ? Math.max(2, dmg) : 2, seat, events, opts.assetId || null,
+            { attackDamageCap: enemyAttackDamageCap(state, other) })
         }
       } else if (opts.flamethrowerSpread) {
         // 火焰喷射器：可选择把 4 点伤害分配给所有交战敌人（简化：轮流分配）。
@@ -595,8 +599,10 @@ function doFight(state, seat, opts, events, noSpend) {
             { id: 'spread', label: `向所有交战敌人分配最多 ${opts.flamethrowerSpread} 点伤害` }] }) === 'spread'
         if (spread) {
           let remaining = opts.flamethrowerSpread + Math.max(0, dmg - 1)
+          const assigned = new Map()
           while (remaining > 0) {
-            const living = engaged.filter(target => state.enemies.includes(target) && !target.defeated)
+            const living = engaged.filter(target => state.enemies.includes(target) && !target.defeated
+              && (assigned.get(target) || 0) < enemyAttackDamageCap(state, target))
             if (!living.length) break
             const chosen = requestChoice(state, {
               kind: 'assign-damage', source: opts.sourceCode || weaponCode, seat, canSkip: true,
@@ -606,8 +612,11 @@ function doFight(state, seat, opts, events, noSpend) {
             })
             if (chosen === 'done') break
             const target = living.find(item => item.id === chosen) || living[0]
+            const damageTaken = target.damageTaken
             damageEnemy(state, target, 1, seat, events, opts.assetId || null,
-              deferredFlame ? { code: weaponCode, assetId: opts.assetId, style: attackFx.attackStyle } : {})
+              { ...(deferredFlame ? { code: weaponCode, assetId: opts.assetId, style: attackFx.attackStyle } : {}),
+                attackDamageCap: enemyAttackDamageCap(state, target) - (assigned.get(target) || 0) })
+            assigned.set(target, (assigned.get(target) || 0) + Math.max(0, target.damageTaken - damageTaken))
             remaining -= 1
           }
         } else if (state.enemies.includes(enemy)) {

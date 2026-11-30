@@ -224,7 +224,7 @@ export function createTableRegions(h, { openDetail, openChaosBag, openAgendaAsid
       ['enemy', 'table.phase.enemy', 'table.phase.enemy.detail', 'combat'], ['upkeep', 'table.phase.upkeep', 'table.phase.upkeep.detail', 'resource'],
     ].map(([id, labelKey, detailKey, icon]) => h('div', { className: `ah-header-phase ah-phase-${id}` + (state.status === 'playing' && state.phase === id ? ' is-current' : ''),
       'aria-current': state.status === 'playing' && state.phase === id ? 'step' : 'false', title: t(detailKey) },
-      tableIcon(icon), h('span', {}, h('strong', {}, t(labelKey)), h('small', {}, t(detailKey)))))),
+      tableIcon(icon), h('strong', {}, t(labelKey))))),
     map: (map, enemies, story) => section('ah-table-map', t('table.region.map'), map, enemies, story),
     player: card => section('ah-table-player', t('table.region.player'), card),
     actions: (controls, choice = false) => section('ah-table-actions' + (choice ? ' has-choice' : ''), t('table.region.actions'), controls),

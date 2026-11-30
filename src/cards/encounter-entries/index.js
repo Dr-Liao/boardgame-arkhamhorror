@@ -2780,6 +2780,14 @@ import e04299 from './theForgottenAge/theDepthsOfYoth/04299.js'
 import e10704 from './theFeastOfHemlockVale/_shared/the_vale/10704.js'
 import e10569 from './theFeastOfHemlockVale/theLostSister/10569.js'
 import e10549 from './theFeastOfHemlockVale/theSilentHeath/10549.js'
+import e50014 from './returnToNightOfTheZealot/returnToTheGathering/50014.js'
+import e50016 from './returnToNightOfTheZealot/returnToTheGathering/50016.js'
+import e50035 from './returnToNightOfTheZealot/returnToTheDevourerBelow/50035.js'
+import e50015 from './returnToNightOfTheZealot/returnToTheGathering/50015.js'
+import e50027 from './returnToNightOfTheZealot/returnToTheMidnightMasks/50027.js'
+import e50030 from './returnToNightOfTheZealot/returnToTheMidnightMasks/50030.js'
+import e51043 from './returnToTheDunwichLegacy/returnToUndimensionedAndUnseen/51043.js'
+import e51044 from './returnToTheDunwichLegacy/returnToUndimensionedAndUnseen/51044.js'
 
 export const NON_PLAYER_ENTRY_LIST = [
   ewolfManDrew,
@@ -5559,6 +5567,14 @@ export const NON_PLAYER_ENTRY_LIST = [
   e10704,
   e10569,
   e10549,
+  e50014,
+  e50016,
+  e50035,
+  e50015,
+  e50027,
+  e50030,
+  e51043,
+  e51044,
 ]
 
 registerNonPlayerEntries(NON_PLAYER_ENTRY_LIST)

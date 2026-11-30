@@ -323,7 +323,6 @@ export default {
   'hub.deck.recommended': '使用推荐卡组',
   'hub.deck.recommendedLoading': '正在读取推荐卡组…',
   'hub.deck.recommendedUnavailable': '当前卡池无法使用这副推荐卡组。',
-  'hub.deck.recommendedSaved': '已将「{name}」存入本地卡组库。',
   'hub.deck.hintCanBuild': '可使用推荐卡组、手动构筑、从本地卡组库载入，或从 ArkhamDB 导入。',
   'hub.deck.hintSelectFirst': '先选择调查员，再自动或手动构筑牌组。',
   'hub.deck.savedPreviewAria': '已保存牌组预览',

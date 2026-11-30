@@ -50,11 +50,30 @@
 .ah-pool-tokens i { display: grid; place-items: center; position: absolute; left: calc(mod(var(--token-index),3) * 5px); bottom: calc(var(--token-index) * 2px); width: 24px; height: 24px; border: 1px solid #af9760; border-radius: 50%; background: #433e26; box-shadow: 0 2px 3px #0009; }
 .ah-pool-tokens .ah-icon { width: 13px; height: 13px; }.ah-pool-clue .ah-pool-tokens i { background: #244434; border-color: #9db885; }
 .ah-token-pool.is-cost-preview { border-color: #ffe09a; box-shadow: inset 0 0 18px #e7bd5140,0 0 22px #e7bd515a; background: #60512a99; }.ah-token-pool.is-cost-preview .ah-pool-hint { color: #ffe4a0; }
-.ah-table.ah-calm.ah-noir .ah-engagement-zone { position: absolute; right: 0; bottom: calc(100% + 18px); z-index: 6; width: 268px; height: auto; padding: 12px; border: 1px solid #a97056; border-top: 3px solid #cc7e60; border-radius: 5px; background: linear-gradient(145deg,#30231def,#101e18f5); box-shadow: 0 12px 28px #0009,inset 0 0 35px #9a392015; overflow: visible; }
-.ah-table.ah-calm.ah-noir .ah-engagement-heading { font-size: 14px; height: auto; margin-bottom: 12px; gap: 8px; color: #e2b79a; }.ah-table.ah-calm.ah-noir .ah-engagement-heading .ah-icon { width: 19px; height: 19px; }.ah-engagement-heading b { font-size: 10px; font-weight: normal; }
-.ah-table.ah-calm.ah-noir .ah-engagement-cards { height: auto; max-height: 220px; gap: 10px; padding-bottom: 5px; overflow: auto; }
-.ah-engaged-enemy { flex: 0 0 111px; min-width: 0; }
-.ah-table.ah-calm.ah-noir .ah-engagement-cards .ah-enemy { display: block; width: 111px; height: 155px; }
+.ah-table.ah-calm.ah-noir .ah-dock-side-zone {
+  --side-card-w: 111px;
+  --side-card-h: 155px;
+  position: absolute;
+  bottom: calc(100% + 18px);
+  z-index: 6;
+  width: 268px;
+  max-width: calc(50% - 4px);
+  height: auto;
+  padding: 12px;
+  border: 1px solid #a97056;
+  border-top: 3px solid #cc7e60;
+  border-radius: 5px;
+  background: linear-gradient(145deg,#30231def,#101e18f5);
+  box-shadow: 0 12px 28px #0009,inset 0 0 35px #9a392015;
+  overflow: visible;
+}
+.ah-threat-zone { left: 0; }
+.ah-engagement-zone { right: 0; }
+.ah-table.ah-calm.ah-noir .ah-dock-side-heading { font-size: 14px; height: auto; margin-bottom: 12px; gap: 8px; color: #e2b79a; }.ah-table.ah-calm.ah-noir .ah-dock-side-heading .ah-icon { width: 19px; height: 19px; }.ah-dock-side-heading b { font-size: 10px; font-weight: normal; }
+.ah-table.ah-calm.ah-noir .ah-dock-side-cards { height: auto; max-height: 220px; gap: 10px; padding-bottom: 5px; overflow: auto; }
+.ah-engaged-enemy { flex: 0 0 var(--side-card-w); min-width: 0; }
+.ah-table.ah-calm.ah-noir :is(.ah-engagement-cards .ah-enemy, .ah-threat-zone .ah-minicard) { display: block; flex: none; width: var(--side-card-w); min-width: 0; height: var(--side-card-h); }
+.ah-threat-zone .ah-minicard-name, .ah-threat-zone .ah-minicard-cost { display: none; }
 .ah-engaged-enemy-stats { display: flex; justify-content: center; align-items: center; gap: 5px; padding-top: 7px; color: #e0bf9b; font-size: 12px; }.ah-engaged-enemy-stats .ah-icon { width: 12px; height: 12px; }.ah-engaged-enemy-stats .ah-icon:first-child { color: #df9b85; }
 .ah-engagement-hint { display: block; margin-top: 8px; color: #b09e88; font-size: 9px; line-height: 1.5; }
 .ah-engagement-alert { position: fixed; top: 27%; left: 50%; transform: translateX(-50%); display: grid; gap: 8px; min-width: 260px; max-width: calc(100vw - 30px); padding: 18px 26px; border: 1px solid #cb8966; border-top: 3px solid #df9c6e; color: #efd0a7; background: linear-gradient(135deg,#42271ff5,#15251df5); box-shadow: 0 12px 40px #000a; text-align: center; }.ah-engagement-alert strong { font: 25px SimSun,serif; letter-spacing: 4px; }.ah-engagement-alert span { font-size: 12px; }
@@ -62,7 +81,7 @@
   .ah-table.ah-calm.ah-noir.ah-direct-table .ah-player-dock { grid-template-columns: 198px 80px minmax(0,1fr) 58px; gap: 8px; }
   /* 窄屏不显示调查员头像（noir.css），名字行不再预留头像位。 */
   .ah-table.ah-calm.ah-noir .ah-dock-investigator .ah-dock-name-row { padding-right: 0; }
-  .ah-table.ah-calm.ah-noir .ah-engagement-zone { width: 232px; padding: 9px; }.ah-engaged-enemy { flex-basis: 99px; }.ah-table.ah-calm.ah-noir .ah-engagement-cards .ah-enemy { width: 99px; height: 139px; }
+  .ah-table.ah-calm.ah-noir .ah-dock-side-zone { --side-card-w: 99px; --side-card-h: 139px; width: 232px; padding: 9px; }
 }
 @media(max-width:700px) {
   .ah-table.ah-calm.ah-noir.ah-direct-table .ah-table-shell { grid-template-rows: 264px minmax(0,1fr) 290px 84px; }
@@ -72,14 +91,15 @@
   .ah-table.ah-calm.ah-noir .ah-dock-investigator .ah-dock-name { margin-right: 0; }.ah-dock-vitals { gap: 4px; margin-top: 5px; }.ah-vital { grid-template-columns: 13px 1fr; gap: 2px; padding: 4px; }.ah-vital .ah-icon { width: 12px; height: 12px; }.ah-vital-label { font-size: 8px; }.ah-vital-value { grid-column: 1 / -1; justify-self: start; gap: 2px; }.ah-vital-value strong { font-size: 16px; }.ah-vital-value small { font-size: 10px; }
   .ah-table.ah-calm.ah-noir .ah-action-points { display: grid; grid-template-columns: auto 1fr; gap: 3px; padding: 4px; margin-top: 5px; }.ah-action-count { font-size: 20px; }.ah-table.ah-calm.ah-noir .ah-action-points > small { font-size: 10px; }.ah-action-pips { grid-column: 1 / -1; margin: 0; gap: 4px; }.ah-action-pips > span { width: 18px; height: 18px; }.ah-table.ah-calm.ah-noir .ah-action-pips .ah-icon { width: 13px; height: 13px; }
   .ah-token-pool { grid-template-columns: 1fr; min-height: 68px; padding: 4px 2px; border-radius: 6px; }.ah-pool-tokens { position: absolute; left: 2px; bottom: 22px; opacity: .4; }.ah-token-pool > strong { font-size: 23px; }.ah-pool-hint { font-size: 7px; }.ah-personal-pools { gap: 6px; }
-  .ah-table.ah-calm.ah-noir .ah-engagement-zone { width: 172px; bottom: calc(100% + 8px); padding: 6px; }.ah-table.ah-calm.ah-noir .ah-engagement-heading { font-size: 10px; margin-bottom: 5px; gap: 4px; }.ah-table.ah-calm.ah-noir .ah-engagement-cards { gap: 6px; max-height: 132px; }.ah-engaged-enemy { flex-basis: 74px; }.ah-table.ah-calm.ah-noir .ah-engagement-cards .ah-enemy { width: 74px; height: 104px; }.ah-engaged-enemy-stats { font-size: 9px; gap: 3px; padding-top: 3px; }.ah-engaged-enemy-stats .ah-icon { width: 9px; height: 9px; }.ah-engagement-hint { display: none; }
+  .ah-table.ah-calm.ah-noir .ah-dock-side-zone { --side-card-w: 74px; --side-card-h: 104px; width: 172px; bottom: calc(100% + 8px); padding: 6px; }
+  .ah-table.ah-calm.ah-noir .ah-dock-side-heading { font-size: 10px; margin-bottom: 5px; gap: 4px; }.ah-table.ah-calm.ah-noir .ah-dock-side-cards { gap: 6px; max-height: 132px; }.ah-engaged-enemy-stats { font-size: 9px; gap: 3px; padding-top: 3px; }.ah-engaged-enemy-stats .ah-icon { width: 9px; height: 9px; }.ah-engagement-hint { display: none; }
 }
 @media(prefers-reduced-motion:reduce) { .ah-token-pool { transition: none; } }
 .ah-engage-drop { display: none; }
-/* 「压在调查员底下」与「直觉牌库」：沿用威胁栏的横向卡槽，换成各自的配色与小尺寸卡。 */
+/* 装备栏里的下方牌与直觉牌库使用横向小卡槽。 */
 .ah-threat-row.ah-beneath-row, .ah-threat-row.ah-hunch-row { --surface-card-w: 48px; --surface-card-h: 68px; max-width: none; }
 .ah-threat-row.ah-hunch-row { flex: 0 1 auto; }
-/* 下方牌整排摊开。威胁栏默认最多露出约两张再在内部滚动，滚动条会盖住卡面下沿。 */
+/* 下方牌在装备栏里整排摊开。 */
 .ah-threat-row.ah-beneath-row { flex: 0 0 auto; width: max-content; min-width: max-content; height: auto; overflow: visible; border-color: #8f7fc0aa; background: #1d234052; }
 .ah-threat-row.ah-beneath-row .ah-threat-cards { height: auto; overflow: visible; }
 .ah-threat-row.ah-beneath-row .ah-threat-label { color: #cfc2f0; }

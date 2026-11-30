@@ -16,11 +16,11 @@ import { behavior, scenarioSummary, implementedEntryFlags, currentActCode, curre
 import { scenarioManifest } from '../../../../scenario-manifest.js'
 import { sharedEncounterIdentities } from '../../../../packs/shared-identities.js'
 
-// 本章有规则读点的 50xxx 单卡条目：50037（显现，entryRevelation）。
-// 其余 50xxx 规则在 behavior.js 钩子里（50032b/50033–50036/50038/50039/50041–50043），
+// 本章有规则读点的 50xxx 单卡条目：50035（攻击伤害）及 50037（显现）。
+// 其余 50xxx 规则在 behavior.js 钩子里（50032b/50033/50034/50036/50038/50039/50041–50043），
 // 50040 复用战役共用条目 returnToNightOfTheZealot/_shared/ghouls_of_umôrdhoth/50040.js；
 // 读点见 definition.js 文件头。
-export const implementedEncounterCodes = Object.freeze(['50037'])
+export const implementedEncounterCodes = Object.freeze(['50035', '50037'])
 
 export const manifest = scenarioManifest(scenario, identities, {
   campaignId: 'returnToNightOfTheZealot',

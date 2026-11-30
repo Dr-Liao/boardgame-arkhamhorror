@@ -102,8 +102,8 @@ export const SET_ASIDE_LOCATION_IDS = ([
   'holeInTheWall', 'parlor', 'attic', 'atticReturn', 'cellar', 'cellarReturn',
   'farAboveYourHouse', 'deepBelowYourHouse',
 ])
-// 原版书房 01111 与原版走廊 01112 移出游戏（印刷 50011 背面）。
-export const REMOVED_CARD_CODES = (['01111', '01112'])
+// 被替换的原版幕、书房与走廊在布置时移出游戏。
+export const REMOVED_CARD_CODES = (['01108', '01111', '01112'])
 
 export const LOCATION_COORDINATES = ({
   farAboveYourHouse: { x: 2, y: 0 },

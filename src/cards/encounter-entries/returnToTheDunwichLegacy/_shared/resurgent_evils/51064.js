@@ -13,13 +13,11 @@ export default {
         { id: 'doom', label: '在当前密谋上放置 1 个毁灭标记' },
       ],
     })
-    if (answer === 'doom') {
-      const agenda = state.agendas?.[state.agendaIndex]
-      if (agenda) api.placeDoomOnCard?.(agenda, 1)
-    } else {
+    if (answer === 'doom') api.addDoom(1)
+    else {
       api.drawEncounter(inv.seat)
       api.drawEncounter(inv.seat)
     }
-    return true
+    return false
   },
 }

@@ -11,6 +11,7 @@
 //
 // 依赖方向：本文件 → 基础战役内容 / 卡片目录 / content 通用工具；不得 import 引擎。
 import { ALL_CARDS } from '../../../src/cards/cards-data.js'
+import { nonPlayerEntryFor } from '../../../src/cards/encounter-abilities.js'
 import { bindScenarioIdentities } from '../../identities.js'
 import {
   printed, location, stages, encounterCards, encounterDefinitions, encounterDeck,
@@ -76,6 +77,15 @@ export function deriveScenario(baseScenario, overrides = {}, cards = []) {
 
 // 绑定规则 id ↔ 印刷卡号，返回 { scenario, identities }。
 export function finishScenario(scenario) {
+  const missingTreacheryCards = [...new Set(scenario.encounterDeck)].flatMap(code => {
+    if (scenario.treacheries[code] || ALL_CARDS[code]?.type !== 'treachery') return []
+    const entry = nonPlayerEntryFor(code)
+    return entry?.encounterResolve || entry?.treacheryRule?.test ? [ALL_CARDS[code]] : []
+  })
+  const { treacheries } = encounterDefinitions(missingTreacheryCards)
+  for (const [code, definition] of Object.entries(treacheries)) {
+    scenario.treacheries[code] = { ...definition, entryRevelation: true }
+  }
   const identities = identitiesFor(scenario)
   bindScenarioIdentities(scenario, identities)
   return { scenario, identities }
