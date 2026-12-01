@@ -12,7 +12,7 @@ import { endAirTurn } from './flood.js'
 import { withDirectDamageHint } from '../integration/direct-damage.js'
 import { investigatorRule } from '../cards/card-rules.js'
 import { weaknessOwnerSeat } from './card-lookup.js'
-import { leaveLocationActionCost, locationAttachmentTotal } from './location-attachments.js'
+import { attachmentMovementActionCost, leaveLocationActionCost, locationAttachmentTotal } from './location-attachments.js'
 import { locationExploreExtraActions } from './location-action-cost.js'
 import { noteChaosTokenChange } from './chaos-bag.js'
 import { afterHandDiscard } from './hand-discard-window.js'
@@ -20,6 +20,7 @@ import { vehicleOf } from './vehicles.js'
 import { reactionSource } from './reaction-source.js'
 import { hasWindowListener } from './window-listeners.js'
 import { nextPlayDiscount } from './effect-state.js'
+import { typedCardActionBlocked } from './modifiers.js'
 import { normalizeCostValues } from './cost.js'
 // 2026-11-16 P2-3/P2-5：《绯红密钥》定制卡的 `customizationEffects.playCost`（-1 费用类）真实读点。
 // 此前只注册不读（费用修正实际未生效）；与条目的 `playCostModifier` 二选一，避免同一效果双重减费。
@@ -323,6 +324,9 @@ export function createTurnFlow(deps) {
       const th = getThreatEffect(t, state)
       if (th && th.cannotPlay) for (const k of th.cannotPlay) set.add(k)
     }
+    if (state) for (const type of ['asset', 'event', 'skill']) {
+      if (typedCardActionBlocked(state, inv, 'play', type)) set.add(type)
+    }
     return set
   }
 
@@ -606,6 +610,7 @@ export function createTurnFlow(deps) {
     const destination = state.locations.find(location => location.id === (move.locationId || inv.location))
     const origin = state.locations.find(location => location.id === inv.location)
     let total = leaveLocationActionCost(state, inv, origin)
+      + attachmentMovementActionCost(state, inv.location, move.locationId)
     for (const enemy of state.enemies) {
       if (enemyTextBlanked(state, enemy) || ![origin?.id, destination?.id].includes(enemy.location)) continue
       total += Number(registeredEntry(enemy.originalCode || enemy.code)?.flags?.moveSurchargeAtEnemyLocation) || 0

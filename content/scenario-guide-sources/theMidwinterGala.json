@@ -1,0 +1,364 @@
+{
+  "id": "theMidwinterGala",
+  "campaignId": "theMidwinterGala",
+  "locales": {
+    "en": {
+      "intro": [
+        {
+          "id": "epigraph",
+          "title": "The Midwinter Gala",
+          "text": "It was the Yuletide, that men call Christmas though they know in their hearts it is older than Bethlehem and Babylon, older than Memphis and mankind. It was the Yuletide, and I had come at last to the ancient sea town where my people had dwelt and kept festival in the elder time when festival was forbidden; where also they had commanded their sons to keep festival once every century, that the memory of primal secrets might not be forgotten. — H.P. Lovecraft, The Festival."
+        },
+        {
+          "id": "arrival",
+          "title": "The Lantern Club Manor",
+          "text": "A light snow falls as you step out of your taxi in front of the cracked and weathered facade of the old Kingsport manor. An attendant hands you a bone-white mask before Declan Pearce, nomarch of the Lantern Club, unveils the gleaming Jewel of Sarnath behind thick glass in the ballroom. Rumored to grant its bearer's wishes, the gem will be entrusted by evening's end to the most distinguished or generous guest. From the back of the crowd, a tall masked figure cocks his head just a little too far to the right. Your unmarked invitation promised generous compensation for helping procure the Jewel, and at last you spot your mysterious contact among the guests."
+        },
+        {
+          "id": "guestChoice",
+          "title": "Choosing Your Faction Contact",
+          "text": "The investigators must choose which of the five factions requested their assistance. Your chosen faction determines your starting Leader, allied Guests, Act 2 objectives, and final resolution.",
+          "children": [
+            {
+              "id": "theFoundation",
+              "title": "The Foundation (Guardian)",
+              "text": "Agent Valeriya Antonova leans against the wall in a tailored suit, investigating strange disappearances tied to the Lantern Club and Declan Pearce. She warns that the Jewel may be the source of unusual paracausal phenomena."
+            },
+            {
+              "id": "miskatonicUniversity",
+              "title": "Miskatonic University (Seeker)",
+              "text": "Dean Caldwell Phillips studies an eerie painting of a multi-armed furred creature. He explains that the university is eager to examine the ancient gem, rumored to have vanished from a Tibetan monastery in the twelfth century."
+            },
+            {
+              "id": "theSyndicate",
+              "title": "The Syndicate (Rogue)",
+              "text": "Johnny Valone leads you to a deserted study with a mock toast. Because nobody will suspect your involvement, he hired you to pull off a big score and procure the Jewel of Sarnath for a hefty payout."
+            },
+            {
+              "id": "theSilverTwilightLodge",
+              "title": "The Silver Twilight Lodge (Mystic)",
+              "text": "Carl Sanford waves his masked companions away and promises knowledge and riches beyond your wildest dreams if you acquire the Jewel for the Lodge, insisting only they can keep its power safe."
+            },
+            {
+              "id": "localsOfKingsport",
+              "title": "Locals of Kingsport (Survivor)",
+              "text": "Captain William Bain from The Rope and Anchor tavern points out the silent masked figure known as The Bloodless Man. Convinced that only ruin can come while the Lantern Club holds the Jewel, he asks you to help recover it."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "Gather all cards from The Midwinter Gala encounter set."
+        },
+        {
+          "id": "placeLocations",
+          "text": "Set aside the 3 Second-Floor Room locations (Bedroom, Library, Parlor), out of play. Put the Lobby and Lantern Chamber into play. Put the 3 Ground-Floor Room locations (Art Gallery, Ballroom, Barroom) into play in a row to the right of the Lobby, at random. Each investigator begins play at the Lobby."
+        },
+        {
+          "id": "allied",
+          "text": "The chosen faction is your allied faction. Set aside that faction's story card, put that faction's Leader card (story asset side faceup) into play under any investigator's control, place one of its 3 remaining Guest assets at each Ground-Floor Room at random, and remove its Rival encounter card from the game."
+        },
+        {
+          "id": "rival",
+          "text": "Set aside one of the other 4 faction story cards at random along with its Leader card and its Rival encounter card as your rival faction. Remove your rival faction's 3 Guest assets from the game."
+        },
+        {
+          "id": "otherFactions",
+          "text": "For each of the remaining 3 factions, remove its faction story card, its Leader card, and its Rival encounter card from the game. Shuffle the remaining 9 Guest assets facedown to form the Guest deck, then put the top 3 cards into play faceup, one at each Ground-Floor Room."
+        },
+        {
+          "id": "theBloodlessMan",
+          "text": "Put The Bloodless Man (Silent Lurker) into play exhausted at the Lantern Chamber, and attach The Pale Lantern (Hypnotic Glow side faceup) to him."
+        },
+        {
+          "id": "setAsideAndDeck",
+          "text": "Set aside all Monster enemies (Enraged Gug, Abhorrent Moon-Beast, Savage Shantak), both copies of Vicious Ambush, Declan Pearce, and the Jewel of Sarnath. Shuffle the remaining 23 encounter cards to form the encounter deck."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "storyCards",
+          "title": "Story Cards and Guest Story Assets",
+          "text": "Story cards provide additional narrative and game text; abilities on story cards in play can be triggered by any investigator. Guest assets do not take up ally slots. Investigators may parley with uncontrolled Guest assets (test any icon at difficulty 3) to take control of them, and cannot trigger abilities on Guest assets they do not control."
+        },
+        {
+          "id": "spellbound",
+          "title": "Spellbound",
+          "text": "When a single-sided Guest asset becomes spellbound, investigators lose control of it, flip it facedown at its location, and remove all damage and horror from it (leaving other tokens). When a Leader asset would become spellbound, remove it from the game instead. Flipping a spellbound card faceup readies it and ends the condition."
+        },
+        {
+          "id": "alertAndPatrol",
+          "title": "Alert and Patrol",
+          "text": "Alert enemies attack whenever an investigator fails a skill test to evade them without exhausting. During the enemy phase, ready unengaged Patrol enemies move along the shortest path toward their designated location."
+        },
+        {
+          "id": "chaosTokens",
+          "title": "Chaos Token Modifiers",
+          "text": "Standard: Skull is minus current agenda number; Cultist is minus Guest assets at your location (maximum 5); Tablet is minus 2 (minus 4 at a Private location); Elder Thing is minus 3, taking 1 horror on failure or if The Bloodless Man is at your location. Hard and Expert: Skull is minus 1 plus current agenda number; Cultist is minus story assets at your location; Tablet is minus 3 (minus 5 at a Private location); Elder Thing is minus 4 with the same horror effect."
+        },
+        {
+          "id": "scoring",
+          "title": "End of Game Scoring",
+          "text": "Score points across 13 gala tasks: 1 per revealed clue-free Manor location, 1 per controlled Guest asset, 4 if no spellbound cards are in play, 5 if Agenda 1a or 2a is in play, 4 for The Bloodless Man in victory display, 3 for The Pale Lantern in victory display, 3 for Declan Pearce in victory display, 4 for the Rival story card in victory display, 3 for low total damage without defeats, 3 for low total horror without defeats, 3 for Hard or 6 for Expert difficulty, and up to 4 for your allied faction's unique bonus task. Earn 1 bonus experience per 10 points scored (up to 5 bonus experience)."
+        }
+      ],
+      "story": [
+        {
+          "id": "theFabledJewel",
+          "title": "Interlude: The Fabled Jewel",
+          "text": "When Act 1b directs you to read this interlude, put your set-aside allied faction story card into play next to the act deck (Allied side faceup) and follow your faction's instructions.",
+          "children": [
+            {
+              "id": "interludeFoundation",
+              "title": "The Foundation",
+              "text": "Put Declan Pearce into play exhausted at the Lantern Chamber. Attach the Jewel of Sarnath to The Bloodless Man (or to the Lantern Chamber if The Bloodless Man is not in play)."
+            },
+            {
+              "id": "interludeMiskatonic",
+              "title": "Miskatonic University",
+              "text": "Put Declan Pearce into play at the rightmost Second Floor location and attach the Jewel of Sarnath to him."
+            },
+            {
+              "id": "interludeSyndicate",
+              "title": "The Syndicate",
+              "text": "Shuffle the top card of the encounter deck, the Jewel of Sarnath, and Declan Pearce together, then place 1 facedown beneath each Second Floor location as mysteries."
+            },
+            {
+              "id": "interludeLodge",
+              "title": "The Silver Twilight Lodge",
+              "text": "Shuffle the encounter discard pile into the encounter deck, shuffle the Jewel of Sarnath and Declan Pearce into the top 7 cards and place those 9 cards on the bottom of the encounter deck; discard 6 top cards with 2 investigators or 12 top cards with 1 investigator."
+            },
+            {
+              "id": "interludeKingsport",
+              "title": "Locals of Kingsport",
+              "text": "Put Declan Pearce into play at the Lantern Chamber, attach the Jewel of Sarnath to him with 1 damage per investigator and 1 doom on it, and put the top card of the Guest deck into play at the Lobby."
+            }
+          ]
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "You wake up, freezing cold, facedown in the snow outside the Lantern Club's stately manor. The house is deserted, its dark windows like the empty eye sockets of a grinning skull. You cannot remember how you escaped the mayhem, but you will never forget Kingsport's Midwinter Gala. Record that the investigators were defeated at the Midwinter Gala, then proceed to Resolution 7."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "You look up from the Jewel to see your contact silhouetted in the moonlight outside the manor. Record that the investigators survived the Midwinter Gala. Each investigator may choose one single-sided Guest asset under any investigator's control to add to their deck (ignoring deckbuilding restrictions and deck size). If playing as a side-story, during setup of subsequent scenarios you may shuffle the Jewel of Sarnath into the encounter deck. Proceed to Resolution 2 for The Foundation, Resolution 3 for Miskatonic University, Resolution 4 for The Syndicate, Resolution 5 for The Silver Twilight Lodge, or Resolution 6 for Locals of Kingsport."
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2 — The Foundation",
+          "text": "Agent Antonova strides toward you, her cheek spattered with viscous ichor, grinning at how lively the party became once the doors locked. Her superiors want the Jewel brought in for safekeeping, yet she has other obligations first and leaves it in your custody for now—making you wonder whether you are being watched as a case study. Proceed to Resolution 7."
+        },
+        {
+          "id": "resolution3",
+          "title": "Resolution 3 — Miskatonic University",
+          "text": "After calming down, Dean Caldwell Phillips holds the Jewel to the moonlight in awe. Given the night's havoc and the freshly rebuilt dormitories, he asks you to hold onto the gem rather than store it on campus, inviting you to bring it by his office next week for thorough study. Proceed to Resolution 7."
+        },
+        {
+          "id": "resolution4",
+          "title": "Resolution 4 — The Syndicate",
+          "text": "Johnny Valone blows cigar smoke and praises your light hands, admitting that after seeing the monstrous horrors inside he has no intention of hauling that rock back to Arkham. He leaves the Jewel to you as a party favor, hands you a wad of bills for saving his neck, and melts into the shadows. Proceed to Resolution 7."
+        },
+        {
+          "id": "resolution5",
+          "title": "Resolution 5 — The Silver Twilight Lodge",
+          "text": "Listening to Carl Sanford seethe at his lackeys as he demands the Jewel, you question whether the world would truly be safer with the gem in the Lodge's hands. Rather than surrender it, you pocket the Jewel and slip away into the night, convinced only you can temper its power. Proceed to Resolution 7."
+        },
+        {
+          "id": "resolution6",
+          "title": "Resolution 6 — Locals of Kingsport",
+          "text": "Captain William Bain claps you on the back, reflecting on tales that the Jewel brings its bearer's greatest dreams and worst nightmares to life. Pressing the gem back into your hand, he says he believes it may do some good with you as its bearer; when you look up from its smoky heart, the Captain has vanished. Proceed to Resolution 7."
+        },
+        {
+          "id": "resolution7",
+          "title": "Resolution 7 — Final Tally",
+          "text": "Sitting in the back seat of your cab, your skin prickles and you glance back to see the nightmarish mask of The Bloodless Man staring down from the manor window. As Kingsport fades behind you, you finally understand the town's ancient, haunting legends. Each investigator earns experience equal to the Victory X value in the victory display, plus bonus experience based on your total score: 1 for 10 to 19, 2 for 20 to 29, 3 for 30 to 39, 4 for 40 to 49, or 5 for 50 or more."
+        }
+      ]
+    },
+    "zh": {
+      "intro": [
+        {
+          "id": "epigraph",
+          "title": "仲冬晚会",
+          "text": "「那是人们称为圣诞节的仲冬时节，但他们心里明白，它比伯利恒与巴比伦更古老，比孟菲斯与人类本身更古老。正是在这仲冬时节，我终于来到这座古老的海滨小镇；在节庆尚被禁止的远古时代，我的族人便栖居于此并守节行礼，更嘱咐子孙每逢百年重开盛会，以免太古秘辛的记忆湮灭。」——洛夫克拉夫特，《节庆》。"
+        },
+        {
+          "id": "arrival",
+          "title": "灯笼会庄园",
+          "text": "细雪纷飞中，你们走下出租车，立于金斯波特老庄园斑驳龟裂的立面之前。侍者递上一副骨白色面具，随后灯笼会总督德克兰·皮尔斯引领宾客步入舞厅，揭开厚玻璃后的「萨纳斯之宝」。传说这颗流光溢彩的奇石能实现持有者的愿望，今晚最尊贵或最慷慨的宾客将有机会亲手捧起它。人群尽头，一名戴着骨白面具的高大男子微微歪头凝视着你们。你们怀揣匿名包裹中的请柬与丰厚报酬的承诺，终于在人群中找到了那位神秘联络人。"
+        },
+        {
+          "id": "guestChoice",
+          "title": "选择结盟阵营",
+          "text": "调查员必须从五大阵营中选择委托你们前来的神秘联络人。所选阵营将决定你们的起始领袖、一楼友军宾客、第二幕夺宝规则以及最终结局分支。",
+          "children": [
+            {
+              "id": "theFoundation",
+              "title": "基金会（守护者）",
+              "text": "身着剪裁利落西装的瓦莱里娅·安东诺娃探员双臂环胸靠在墙边。她代表当局追查多起离奇失踪案，怀疑灯笼会与德克兰·皮尔斯正是幕后黑手，并警告这枚宝石可能引发罕见的超常现象。"
+            },
+            {
+              "id": "miskatonicUniversity",
+              "title": "密斯卡托尼克大学（探求者）",
+              "text": "密斯卡托尼克大学院长考德威尔·菲利普斯正凝视一幅诡异的多臂毛兽画作。他表示校方极度渴望研究这颗传闻十二世纪自西藏修道院失踪的古宝石，希望你们协助取得宝石供学界深究。"
+            },
+            {
+              "id": "theSyndicate",
+              "title": "辛迪加（流浪者）",
+              "text": "油滑的约翰尼·瓦隆举杯致意，顺手将你们带进僻静书房。正因为没人会怀疑你们的背景，他才雇佣你们干一票大买卖，把萨纳斯之宝弄到手，并承诺给予丰厚分成。"
+            },
+            {
+              "id": "theSilverTwilightLodge",
+              "title": "银暮秘社（潜修者）",
+              "text": "银暮秘社领袖卡尔·桑福德挥退戴面具的随从，居高临下地承诺，只要替秘社夺得萨纳斯之宝，你们便能得到超乎想象的知识与财富；他冷笑着宣称只有秘社才能妥善看管其力量。"
+            },
+            {
+              "id": "localsOfKingsport",
+              "title": "金斯波特居民（求生者）",
+              "text": "你在绳索与铁锚酒馆见过的威廉·班恩船长指向角落里沉默的骨白面具人——「无血者」。他确信只要宝石留在灯笼会手中就只会带来毁灭，于是请你帮忙夺回萨纳斯之宝。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "收集《仲冬晚会》遭遇组的全部卡牌。"
+        },
+        {
+          "id": "placeLocations",
+          "text": "将三张二楼房间地点（卧室、图书馆、客厅）放到一边。将门厅与灯笼密室放入场，并将三张一楼房间地点（美术馆、舞厅、酒吧）随机排成一排放在门厅右侧。每位调查员从门厅开始游戏。"
+        },
+        {
+          "id": "allied",
+          "text": "所选阵营成为你们的结盟阵营。将该阵营的剧情卡放到一边，将阵营领袖以剧情支援面朝上放入任一调查员控制下，将其余三名同阵营宾客随机分别放至三间一楼房间，并将该阵营的对手遭遇卡移出游戏。"
+        },
+        {
+          "id": "rival",
+          "text": "从其余四个阵营中随机挑选一个作为对手阵营，将其阵营剧情卡、领袖卡与对手遭遇卡放到一边，并将其三名宾客支援移出游戏。"
+        },
+        {
+          "id": "otherFactions",
+          "text": "将剩下三个中立阵营的阵营剧情卡、领袖卡与对手遭遇卡移出游戏。将余下的九张宾客支援面朝下洗混组成宾客牌库，再翻出牌库顶三张，分别正面朝上放至三间一楼房间。"
+        },
+        {
+          "id": "theBloodlessMan",
+          "text": "将无血者（无声潜伏者）以横置状态放入灯笼密室，并将苍白灯笼（催眠微光面朝上）附属在其上。"
+        },
+        {
+          "id": "setAsideAndDeck",
+          "text": "将所有怪物敌人（狂怒的古革、可憎的月兽、野蛮的夏塔克）、两张恶毒伏击、德克兰·皮尔斯与萨纳斯之宝放到一边。将其余二十三张遭遇卡洗混组成遭遇牌库。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "storyCards",
+          "title": "剧情卡牌与宾客支援",
+          "text": "剧情卡牌提供额外叙事与规则效果，场上剧情卡的能力可由任意调查员触发。宾客剧情支援不占用盟友槽位；调查员可通过谈判（选定图标进行难度三检定）控制同地点无人控制的宾客，但不能触发未控制宾客上的能力。"
+        },
+        {
+          "id": "spellbound",
+          "title": "咒缚状态",
+          "text": "当单面宾客支援被咒缚时，调查员失去对其的控制，将其翻至背面置于当前地点，并治愈其上所有伤害与恐惧（保留其余标记）。若领袖支援将被咒缚，则改为将其移出游戏。被咒缚的卡牌翻回正面时重整并解除咒缚。"
+        },
+        {
+          "id": "alertAndPatrol",
+          "title": "警戒与巡逻",
+          "text": "当调查员躲避带有警戒关键词的敌人检定失败时，该敌人立刻发动一次不横置的攻击。敌军阶段期间，重整且未交战的巡逻敌人会沿最短路径向指定地点移动一格。"
+        },
+        {
+          "id": "chaosTokens",
+          "title": "混乱标记修正",
+          "text": "普通难度：骷髅为负当前密谋编号；异教徒为负所在地点宾客支援数（最多五）；石板为负二（私人地点改为负四）；古神为负三，检定失败或无血者在场同地点时受一点恐惧。困难与专家难度：骷髅为负密谋编号加一；异教徒为负所在地点剧情支援数；石板为负三（私人地点改为负五）；古神为负四并附带相同恐惧效果。"
+        },
+        {
+          "id": "scoring",
+          "title": "结局任务计分",
+          "text": "冒险结束时按十三项晚会任务计分：每处已揭示且无线索的庄园地点一分、每名受控宾客一分、场上无被咒缚卡四分、仍处密谋一或密谋二五分、无血者在胜利区四分、苍白灯笼在胜利区三分、德克兰·皮尔斯在胜利区三分、对手剧情卡在胜利区四分、全员未败退且总伤害或总恐惧不超两倍人数各三分、困难三分或专家六分，以及结盟阵营专属加分最多四分。每满十分额外获得一点经验（最高五点）。"
+        }
+      ],
+      "story": [
+        {
+          "id": "theFabledJewel",
+          "title": "幕间故事：传说中的宝石",
+          "text": "当幕一背面指示阅读本幕间时，将放到一边的结盟阵营剧情卡以结盟面朝上置于场景牌库旁，并按所选阵营结算下列布置。",
+          "children": [
+            {
+              "id": "interludeFoundation",
+              "title": "基金会",
+              "text": "将放到一边的德克兰·皮尔斯以横置状态放入灯笼密室。将萨纳斯之宝附属到无血者上（若无血者不在场，改为附属到灯笼密室）。"
+            },
+            {
+              "id": "interludeMiskatonic",
+              "title": "密斯卡托尼克大学",
+              "text": "将放到一边的德克兰·皮尔斯放入最右侧二楼地点，并将萨纳斯之宝附属在其上。"
+            },
+            {
+              "id": "interludeSyndicate",
+              "title": "辛迪加",
+              "text": "将遭遇牌库顶一张牌、萨纳斯之宝与德克兰·皮尔斯三张卡洗混，随机各面朝下置入三间二楼地点下方作为「谜团」。"
+            },
+            {
+              "id": "interludeLodge",
+              "title": "银暮秘社",
+              "text": "将遭遇弃牌堆洗回遭遇牌库，取牌库顶七张牌与萨纳斯之宝、德克兰·皮尔斯洗混后置于遭遇牌库底；若有两名未败退调查员则弃掉牌库顶六张，若仅有一名则弃掉牌库顶十二张。"
+            },
+            {
+              "id": "interludeKingsport",
+              "title": "金斯波特居民",
+              "text": "将德克兰·皮尔斯放入灯笼密室并将萨纳斯之宝附属在其上，在宝石上放置每人一点伤害与一点毁灭，并翻开宾客牌库顶一张牌置入门厅。"
+            }
+          ]
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "无结局",
+          "text": "你们冻得浑身发僵，脸朝下醒在灯笼会庄园外的积雪之中。整座宅邸空无一人，漆黑的窗洞宛如狞笑骷髅的眼窝。你们记不起自己如何逃出混乱，却永远不会忘却金斯波特的这场仲冬晚会。在战役日志记录「调查员在仲冬晚会中被击败」，随后前往结局七。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局一",
+          "text": "你们从萨纳斯之宝上抬起头，只见月光下联络人正站在庄园门前。在战役日志记录「调查员在仲冬晚会中生还」。每位调查员可从场上受控的单面宾客支援中选择一张加入自己牌组（无视构筑限制与牌组张数）。若作为独立支线插入主战役，后续冒险设置时可将萨纳斯之宝洗入遭遇牌库。随后按结盟阵营分别前往结局二（基金会）、结局三（密斯卡托尼克大学）、结局四（辛迪加）、结局五（银暮秘社）或结局六（金斯波特居民）。"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局二（基金会）",
+          "text": "瓦莱里娅·安东诺娃探员快步走来，脸颊还沾着粘稠的异液。她笑道，大门反锁之后这场派对才算真正有趣起来。上级要求把宝石送去封存，但她手头还有要务处理，便先交由你们保管。见识过宝石引发的骚乱后，你们暗自怀疑自己究竟是受托人还是被观察的案例。前往结局七。"
+        },
+        {
+          "id": "resolution3",
+          "title": "结局三（密斯卡托尼克大学）",
+          "text": "好不容易平复惊魂的考德威尔·菲利普斯院长接过宝石举向月光，赞叹传说远不及实物奇异。鉴于今晚的灾变以及校舍才刚刚重建，他不愿把宝石留在校园里，请你们暂时妥善保管，下周带到他的办公室以便进一步研究。前往结局七。"
+        },
+        {
+          "id": "resolution4",
+          "title": "结局四（辛迪加）",
+          "text": "约翰尼·瓦隆叼着雪茄称赞你们身手利落，随即收敛笑容坦言，见过屋里那些怪物后他绝不想把这块石头带回阿卡姆。他把萨纳斯之宝当作派对纪念品留给你们，又塞给你们一沓钞票酬谢救命之恩，随后带着狡黠笑容消失在夜影里。前往结局七。"
+        },
+        {
+          "id": "resolution5",
+          "title": "结局五（银暮秘社）",
+          "text": "听着卡尔·桑福德对手下怒吼着索要宝石，你们回想今晚的种种异象，不禁怀疑把宝石交给秘社是否真的会让世界更安全。你们没有把宝石交出去，而是悄悄将萨纳斯之宝收入囊中溜入夜色，确信只有你们能克制它的力量。前往结局七。"
+        },
+        {
+          "id": "resolution6",
+          "title": "结局六（金斯波特居民）",
+          "text": "威廉·班恩船长拍着你们的肩膀感叹，传说这颗宝石会让持有者最美好的梦境与最可怕的梦魇成真，灯笼会落得如此下场或许正是咎由自取。他把宝石按回你们掌心，相信它在你们手中能行善事；当你们从宝石烟雾般的核心抬头时，船长已然无影无踪。前往结局七。"
+        },
+        {
+          "id": "resolution7",
+          "title": "结局七（计分与尾声）",
+          "text": "坐在出租车后座，你们忽然感到脊背发凉，回头望向庄园立面，只见无血者那张梦魇般的骨白面具正从窗口俯视着你们。随着老宅远去，你们终于明白了金斯波特流传数代的迷雾传说与诡梦秘辛。每位调查员获得等同胜利区胜利点数的经验，再按总得分领取额外经验：十至十九分得一点、二十至二十九分得两点、三十至三十九分得三点、四十至四十九分得四点、五十分及以上得五点。"
+        }
+      ]
+    }
+  }
+}

@@ -7,10 +7,8 @@
 // 参考实现：Asset/Assets/MysteriousGrimoire2.hs
 //   （freeTrigger (exhaust a <> UseCostUpTo Secret 1 2)；search fromTopOfDeck (1→3 / 2→6)，
 //    SearchFound 后弱点全部抽走、其余再选 1 张抽走）。
-// 读点：两条 action 描述子（[fast] = cost.action:false）分别花 1/2 秘密，走 api.searchTop
-//   （与 05153 同一原语；drawWeakness 负责「查找的牌中有弱点也抽」）。
-// 近似：参考实现会抽走查找牌中**全部**弱点；api.searchTop 的 drawWeakness 只额外抽 1 张弱点
-//   （多张弱点时少抽），已在报告中列为近似。
+import { ownTurn } from '../../engine/matcher.js'
+
 export default {
   code: '12040',
   uses: 4,
@@ -20,9 +18,10 @@ export default {
       kind: 'action',
       label: '横置并花 1 秘密：查找牌库顶 3 张，找出 1 张并抽取（弱点也抽）',
       cost: { action: false, exhaust: true, uses: 1 },
+      criteria: [ownTurn()],
       resolve: ({ inv, api }) => {
         api.searchTop(inv.seat, {
-          amount: 3, choose: 1, drawWeakness: true, source: '12040',
+          amount: 3, choose: 1, drawWeakness: 'all', source: '12040',
           prompt: '神秘魔典：从牌库顶 3 张中找出任意 1 张并抽取。',
         })
       },
@@ -31,9 +30,10 @@ export default {
       kind: 'action',
       label: '横置并花 2 秘密：查找牌库顶 6 张，找出 1 张并抽取（弱点也抽）',
       cost: { action: false, exhaust: true, uses: 2 },
+      criteria: [ownTurn()],
       resolve: ({ inv, api }) => {
         api.searchTop(inv.seat, {
-          amount: 6, choose: 1, drawWeakness: true, source: '12040',
+          amount: 6, choose: 1, drawWeakness: 'all', source: '12040',
           prompt: '神秘魔典：从牌库顶 6 张中找出任意 1 张并抽取。',
         })
       },

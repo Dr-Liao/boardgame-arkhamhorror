@@ -3573,7 +3573,7 @@
       "audit/eote-primitive-plan.json": "3d03ffcf7cdb25c64cbbb7a09afe81dc6b232a4aef0d5eb81aa332af13939f74",
       "audit/eote-primitive-requests.json": "8699aeb37738f0c0ed6c6e4bf786e7f3fd70a3ae0f9c947164e8c5c615a2b18b",
       "audit/eote-regression.json": "36a01fdd2b44bc72f8470e97df4844025e51e486addf8c6edb27ec9a3b1e557d",
-      "audit/eote-release-acceptance.json": "b8e8a69003a9d70c7c6e4d2b1d59eb79b3b7ed796dfbb164779346c62acbb510",
+      "audit/eote-release-acceptance.json": "8fae6fd07654e42d0617a4cba2044f1335be00590eb906db060f4d7bfe96c7a9",
       "audit/eote-release-browser.json": "ad85bfa1bc19e2bdc111941e815be8d3ed190fd021ef88f3707e389d63b259d3",
       "audit/eote-rules.json": "f5e37c79003f9f1bbaca78ec3379063d40451507411c763134fa03faa309085b",
       "audit/eote-scenario-acceptance.json": "f7341108405fa7144e8f4c6776e628f9bac2a81932e042b5de0b6f3166158de2",
@@ -3594,7 +3594,7 @@
   "sources": [
     {
       "path": "content/registered.js",
-      "sha256": "8eb2bcf2e753aec716974676d6c7758a323a8cdb6f6a45480c4794b613594b9f"
+      "sha256": "0760a2a1ce27b82d2e82f1e09dfe613c3d5fd589198de38b053f4f97c89a6c68"
     },
     {
       "path": "content/registry.js",
@@ -3674,7 +3674,7 @@
     },
     {
       "path": "audit/eote-release-acceptance.json",
-      "sha256": "b8e8a69003a9d70c7c6e4d2b1d59eb79b3b7ed796dfbb164779346c62acbb510"
+      "sha256": "8fae6fd07654e42d0617a4cba2044f1335be00590eb906db060f4d7bfe96c7a9"
     },
     {
       "path": "content/packs/eoteCampaign/manifest.js",
@@ -3690,7 +3690,7 @@
     },
     {
       "path": "src/cards/cards-data.js",
-      "sha256": "5c3c37e3e89c3c3bb18d3ed4b1118d7701707b9e73c126c817bea48c1b9d60ec"
+      "sha256": "882486824851bcf834f78f58e6d0983ffe1c8c29c8ad7664c03c46abaa2f8f9d"
     },
     {
       "path": "tools/audit-eote.mjs",

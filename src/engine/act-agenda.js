@@ -152,15 +152,18 @@ export function createActAgenda(deps) {
     return null
   }
 
+  function isRoundEndObjective(state, objective) {
+    return objective.timing === 'roundEnd' || scenarioBehavior(state).roundEndActIndex === state.actIndex
+  }
+
   function canAdvanceWithClues(state, roundEnd = false) {
     const obj = state.acts[state.actIndex]?.objective
     if (obj?.type !== 'clues') return false
-    const requiresRoundEnd = scenarioBehavior(state).roundEndActIndex === state.actIndex
+    const requiresRoundEnd = isRoundEndObjective(state, obj)
     if (requiresRoundEnd !== roundEnd) return false
     const active = aliveInvestigators(state)
     if (obj.allInvestigatorsAtLocation && active.some(inv => inv.location !== obj.atLocation)) return false
-    return active.filter(inv => !obj.atLocation || inv.location === obj.atLocation)
-      .reduce((sum, inv) => sum + inv.clues, 0) >= obj.perInvestigator * state.numInvestigators
+    return groupClues(state, obj.atLocation) >= obj.perInvestigator * state.numInvestigators
   }
 
   function actObjectiveContext(state) {
@@ -170,7 +173,7 @@ export function createActAgenda(deps) {
       const required = obj.perInvestigator * state.numInvestigators
       const available = groupClues(state)
       const atLocation = groupClues(state, obj.atLocation)
-      const roundEnd = scenarioBehavior(state).roundEndActIndex === state.actIndex
+      const roundEnd = isRoundEndObjective(state, obj)
       return { type: obj.type, perInvestigator: obj.perInvestigator, investigatorCount: state.numInvestigators,
         requiredClues: required, availableTeamClues: available, eligibleCluesAtLocation: atLocation,
         cluesStillToCollect: Math.max(0, required - available),

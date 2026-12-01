@@ -1,0 +1,171 @@
+{
+  "id": "returnToForTheGreaterGood",
+  "campaignId": "returnToTheCircleUndone",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "本关按重返剧本参考卡 54042 布置，新增新版休息室、遗物储藏室、隐秘档案室与溢出钥匙规则，并自动结算关前通用塔罗占卜。",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "冒险 V：重返崇高利益",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "银暮秘社的宏伟大宅表面平静，地下圣堂却暗流涌动。无论你是作为社员受邀赴会，还是孤身潜入寻找被封印的机关盒，秘社深处如今又多出了隐藏在书架后的储藏室与尘封档案室。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "重返设置差异",
+          "text": "遵循万象无终剧本手册布置本关，将罪恶之城替换为诅咒之城，远古恶魔替换为迫近之邪，并加入重返崇高利益遭遇组。随机从两张休息室地点（05210/54043）中选 1 张与其余起始地点一同放置入场，另一张移出游戏；把新版秘密通道（遗物储藏室 54044）与新版圣堂门廊（隐秘档案室 54045）放在一边。"
+        },
+        {
+          "id": "tarotSetup",
+          "title": "关前通用塔罗占卜",
+          "text": "本关在开局布置阶段自动结算通用塔罗占卜，优先读取战役命运牌阵中的本章大阿卡纳，否则按当前牌阵模式抽取并结算正逆位效果。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54042b",
+          "title": "场景 3a 可选目标与溢出钥匙（54042）",
+          "text": "本场冒险期间，场景 3a 的目标是可选的。在全部四把符号钥匙均已入场后，若再有效果将放在一边的钥匙放置入场，改为使用未使用的数值混乱标记替代；冒险结束时，调查员控制的每枚数值混乱标记钥匙计入胜利区并价值胜利 1。"
+        },
+        {
+          "id": "cards-54043-54045",
+          "title": "新版秘社地点（54043–54045）",
+          "text": "新版休息室（54043）可花费线索打开秘密通道进入遗物储藏室（54044，持有骷髅钥匙时可直通地下墓穴并附带 1 把随机钥匙）；隐秘档案室（54045）允许按场上银暮敌人数量降低检定难度，以交换场上或场外的符号钥匙。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "你未能带走机关盒也未能阻止圣堂深处的变故，按本关原版规则结算相应结局分支并统计胜利区经验。"
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "结局 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "你在秘社长老的注视下取得或交出了机关盒，并受邀参加核心圈的秘密会谈。获得胜利区经验（含溢出混乱标记钥匙），随后进入幕间故事三：核心圈。"
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "结局 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "你带着机关盒突围离开银暮秘社的宅邸。记录相关剧情状态，获得胜利区经验（含溢出混乱标记钥匙），跳过幕间故事三并前往重返聚合幻灭。"
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "结局 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "你未能从圣堂夺得机关盒，只能仓皇撤出秘社大宅。记录相应剧情状态，获得胜利区经验，跳过幕间故事三并前往重返聚合幻灭。"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "Scenario V: Return to For the Greater Good",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "Beneath the calm facade of the Silver Twilight Lodge, secret sanctums stir with danger. Whether invited as a member or infiltrating in search of the Puzzle Box, you now face hidden passages leading to a Relic Storage and a Shrouded Archive."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "Return to Setup Changes",
+          "text": "Perform setup as in The Circle Undone Campaign Guide, replacing City of Sins with City of the Damned and Ancient Evils with Impending Evils, plus Return to For the Greater Good. Randomly choose 1 of the 2 Lounge locations (05210/54043) to put into play and remove the other; set aside Relic Storage (54044, Hidden Passageway) and Shrouded Archive (54045, Sanctum Doorway)."
+        },
+        {
+          "id": "tarotSetup",
+          "title": "Universal Tarot Reading",
+          "text": "Before play begins, automatically perform the universal tarot reading, revealing this chapter's campaign destiny card if active or drawing according to the configured spread mode."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54042b",
+          "title": "Optional Act 3a and Overflow Keys (54042)",
+          "text": "The Objective on Act 3a is optional. Once all four symbol keys are in play, any effect placing a set-aside key uses an unused numeric chaos token instead; at scenario end, each numeric chaos token controlled by an investigator enters the victory display worth Victory 1."
+        },
+        {
+          "id": "cards-54043-54045",
+          "title": "New Lodge Locations (54043-54045)",
+          "text": "The new Lounge (54043) lets investigators spend clues to put Hidden Passageway into play; Relic Storage (54044) connects to Lodge Catacombs while an investigator holds the skull key and gains a random key on reveal. Shrouded Archive (54045) allows swapping a symbol key in play with another key."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "You fail to secure the Puzzle Box or stop the sanctum catastrophe; resolve the corresponding fallback outcome and count victory display experience."
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "Resolution 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "Under the watchful gaze of the Lodge elders, you conclude the affair with the Puzzle Box and are summoned to a private audience. Earn victory display experience (including overflow keys) and proceed to Interlude III: The Inner Circle."
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "Resolution 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "You break out of the Silver Twilight estate with the Puzzle Box in hand. Record campaign results, earn victory experience (including overflow keys), skip Interlude III, and proceed to Return to Union and Disillusion."
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "Resolution 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "You retreat from the Lodge without securing the Puzzle Box. Record campaign results, earn victory experience, skip Interlude III, and proceed to Return to Union and Disillusion."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

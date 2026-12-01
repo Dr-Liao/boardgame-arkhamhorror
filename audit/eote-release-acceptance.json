@@ -325,6 +325,8 @@
       "web"
     ],
     "mentionFiles": [
+      "content/campaigns/childrenOfBlood/card-data.js",
+      "content/campaigns/childrenOfBlood/shared.js",
       "content/campaigns/edgeOfTheEarth/card-text-fixes.js",
       "content/campaigns/edgeOfTheEarth/locale-supplement/README.md",
       "content/campaigns/edgeOfTheEarth/story-text.js",
@@ -569,6 +571,8 @@
       "web/scenario-guides/writtenInRock.json"
     ],
     "commentMentions": [
+      "content/campaigns/childrenOfBlood/card-data.js",
+      "content/campaigns/childrenOfBlood/shared.js",
       "content/campaigns/edgeOfTheEarth/card-text-fixes.js",
       "content/campaigns/edgeOfTheEarth/locale-supplement/README.md",
       "content/campaigns/theCircleUndone/interludes.js",

@@ -764,6 +764,7 @@ function executeHubMove(state, seat, move, events) {
         ? buildDeckFromList(ALL_INVESTIGATORS[inv.code], move.codes,
           { seat, seed, xpBudget, deferBasicWeakness, investigatorBuild: inv.investigatorBuild,
             cardCopyLimit: code => customizationEffect(state, seat, code, 'deckLimit'),
+            creationRewards: state.setup?.creationRewards?.[state.laneRuntime?.roomSeats?.[seat] ?? seat],
             playerPool: availablePlayerPool(state), basicWeaknessPool: basicWeaknessPool(state, inv.code) })
         : buildDeck(ALL_INVESTIGATORS[inv.code], {
           seat, seed, xpBudget, deferBasicWeakness, investigatorBuild: inv.investigatorBuild, playerPool: corePlayerPool(state, inv.code),
@@ -959,6 +960,24 @@ function executeHubMove(state, seat, move, events) {
     }
     case 'hubContinue': {
       delete campaign.pendingNextIndex
+      // 多章独立支线插入衔接：前一章结算后直接进入支线下一章（如 Fortune and Folly Part I → Part II）。
+      if (campaign.sideStoryReturn?.nextScenarioId && !campaign.failed && !campaign.finished) {
+        const nextScenarioId = campaign.sideStoryReturn.nextScenarioId
+        campaign.sideStoryReturn = {
+          ...campaign.sideStoryReturn,
+          scenarioId: nextScenarioId,
+          nextScenarioId: null,
+        }
+        state.hubReady = false
+        state.hubSeatDone = {}
+        state.hubUpgradedSeats = {}
+        state.currentSeat = 0
+        state.hubSelectedScenarioId = nextScenarioId
+        startScenario(state, campaign.scenarioIndex, events, nextScenarioId)
+        runMulligans(state, events)
+        info(state, events, `🃏 继续支线下一章：${nextScenarioId}。`)
+        break
+      }
       progressCampaign(state, events, false)
       if (state.status !== 'playing') break
       if (state.campaign.flowStage !== 'interlude' && state.campaign.flowStage !== 'checkpoint') break
@@ -1006,7 +1025,15 @@ function executeHubMove(state, seat, move, events) {
         campaign.records[key] = type === 'boolean' ? false : type === 'number' ? 0 : type === 'string[]' ? [] : ''
       }
       campaign.sideStoriesPlayed = [...(campaign.sideStoriesPlayed || []), side.campaignId]
-      campaign.sideStoryReturn = { scenarioId, campaignId: side.campaignId, nodeId: campaign.flow.nodeId }
+      const remainingScenarioIds = !side.scenarioId && sideCampaign.scenarioIds.length > 1
+        ? sideCampaign.scenarioIds.slice(1)
+        : []
+      campaign.sideStoryReturn = {
+        scenarioId,
+        campaignId: side.campaignId,
+        nodeId: campaign.flow.nodeId,
+        ...(remainingScenarioIds.length ? { remainingScenarioIds } : {}),
+      }
       state.hubReady = false
       state.hubSeatDone = {}
       state.hubUpgradedSeats = {}

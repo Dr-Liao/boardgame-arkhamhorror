@@ -1,0 +1,181 @@
+{
+  "id": "returnToInTheClutchesOfChaos",
+  "campaignId": "returnToTheCircleUndone",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "本关按重返剧本参考卡 54049 布置，阿卡姆六大街区全部扩展为三选一（新增 54050–54055），并自动结算关前通用塔罗占卜。",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "冒险 VII：重返混沌魔掌",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "暴雨倾盆而下，阿卡姆的街巷正被一道道发光的虚空裂口撕开。无论城中兴风作浪的是被附身的安妮特·梅森，还是窃取宇宙之秘的卡尔·桑福德，整座城市的六个街区都已化作危机四伏的新迷局。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "重返设置差异",
+          "text": "遵循万象无终剧本手册布置本关，加入重返混沌魔掌遭遇组；若处于「受诅咒的歌声」分支，将罪恶之城替换为诅咒之城，巫法替换为邪术。对于法兰西山（54050）、河岸城（54051）、南区（54052）、住宅区（54053）、南区教堂（54054）与商人区（54055）六个街区，每个街区均从三个版本中随机抽取 1 张入场、其余 2 张移出游戏。"
+        },
+        {
+          "id": "tarotSetup",
+          "title": "关前通用塔罗占卜",
+          "text": "本关在开局布置阶段自动结算通用塔罗占卜，优先读取战役命运牌阵中的本章大阿卡纳，否则按当前牌阵模式抽取并结算正逆位效果。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "cards-54050-54055",
+          "title": "六张重返街区地点（54050–54055）",
+          "text": "新版法兰西山、河岸城与住宅区可主动将任意数量裂口转移至当前场景，再分别进行意志、智力与敏捷检定承受差值伤恐；新版南区允许对场上或遭遇弃牌堆的敌人执行躲避以清空全部裂口；新版南区教堂耗费双行动直接搬移全部裂口；新版商人区可消耗支援使用标记批量转移裂口。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "裂口吞没了阿卡姆的街区：如果安妮特·梅森被邪恶附身，转至结局 3；如果卡尔·桑福德掌握了宇宙之秘，转至结局 4。"
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "结局 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "你们击败了安妮特·梅森并中断女巫集会的仪式。选择独自前行、向她求助、将她逮捕或向她学习旧日法术，获得胜利区经验后进入幕间故事四。"
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "结局 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "你们击败了卡尔·桑福德并挫败了银暮秘社的阴谋。选择独自前行、向他求助、将他逮捕或接管银暮秘社，获得胜利区经验后进入幕间故事四。"
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "结局 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "安妮特在裂口中央宣告原初混沌即将降临，刺耳的笛声回荡全城。记录「末日渐近」，获得胜利区经验后进入幕间故事四。"
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "title": "结局 4",
+          "children": [
+            {
+              "id": "r4-0",
+              "text": "卡尔·桑福德在秘社圣堂完成了仪式，巨大的裂口在阿卡姆上空张开。记录「末日渐近」，获得胜利区经验后进入幕间故事四。"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "Scenario VII: Return to In the Clutches of Chaos",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "Torrential rain lashes Arkham as glowing breaches tear open across its streets. Whether possessed Anette Mason or Carl Sanford drives the catastrophe, all six districts now present fresh hazards."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "Return to Setup Changes",
+          "text": "Perform setup as in The Circle Undone Campaign Guide and gather Return to In the Clutches of Chaos; on the Music of the Damned branch, replace City of Sins with City of the Damned and Witchcraft with Hexcraft. For French Hill (54050), Rivertown (54051), Southside (54052), Uptown (54053), South Church (54054), and Merchant District (54055), choose 1 of 3 copies at random to put into play and remove the other 2."
+        },
+        {
+          "id": "tarotSetup",
+          "title": "Universal Tarot Reading",
+          "text": "Before play begins, automatically perform the universal tarot reading, revealing this chapter's campaign destiny card if active or drawing under the selected spread mode."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "cards-54050-54055",
+          "title": "Six New Arkham District Variants (54050-54055)",
+          "text": "The new French Hill, Rivertown, and Uptown let you move any number of breaches to the act before testing Willpower, Intellect, or Agility. The new Southside evades an enemy in play or discard to clear all breaches, South Church spends two actions to clear all breaches, and Merchant District spends asset uses to move additional breaches."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "Breaches overwhelm Arkham: proceed to Resolution 3 if Anette Mason is possessed by evil, or Resolution 4 if Carl Sanford possesses the secrets of the universe."
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "Resolution 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "You defeat Anette Mason and interrupt the coven's rite. Choose whether to continue alone, seek her help, arrest her, or learn spells of old, earn victory experience, and proceed to Interlude IV."
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "Resolution 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "You defeat Carl Sanford and foil the Lodge's plot. Choose whether to continue alone, seek his aid, arrest him, or assume control of the Lodge, earn victory experience, and proceed to Interlude IV."
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "Resolution 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "Anette heralds the coming of primal chaos as discordant piping fills the night. Record that doom draws ever closer, earn victory experience, and proceed to Interlude IV."
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "title": "Resolution 4",
+          "children": [
+            {
+              "id": "r4-0",
+              "text": "Carl Sanford completes his ritual in the Lodge sanctum as the sky splits above Arkham. Record that doom draws ever closer, earn victory experience, and proceed to Interlude IV."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

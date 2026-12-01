@@ -154,3 +154,74 @@ test('经验不足时关间不出现插入支线选项', () => {
   state.campaign.investigators[0].xp = 0
   assert.deepEqual(legalMoves(state).filter(row => row.action === 'hubStartSideStory'), [])
 })
+
+test('多章节支线关间插入：逐章衔接并最终回到原定下一章', () => {
+  const template = contentRegistry.getCampaign('nightOfTheZealot')
+  const hostScenarios = [
+    chapter('multiInsertHost', 'multiHostOpen', '多章宿主首章', { reward: [{ xp: 4 }] }),
+    chapter('multiInsertHost', 'multiHostClose', '多章宿主次章'),
+  ]
+  const sideScenarios = [
+    chapter('multiInsertSide', 'multiSidePartI', '多章支线第一部分',
+      { recordWrites: ['partIDone'], reward: [{ xp: 1, record: { partIDone: true } }] }),
+    chapter('multiInsertSide', 'multiSidePartII', '多章支线第二部分',
+      { recordWrites: ['partIIDone'], reward: [{ xp: 2, record: { partIIDone: true } }] }),
+  ]
+  const base = {
+    schemaVersion: template.schemaVersion, contentVersion: '1.0.0', minRulesVersion: template.minRulesVersion,
+    status: 'playable', chaosBags: structuredClone(template.chaosBags), interludeHandlerId: 'coreInterlude',
+    opening: { experience: 0 }, recordLabels: {}, recordSchema: {}, resolutionIds: ['victory', 'defeat'],
+  }
+  registerContentBundle({
+    campaigns: [
+      {
+        ...base, id: 'multiInsertHost', name: '多章支线宿主',
+        requiredPackIds: ['core', 'notz'],
+        scenarioIds: hostScenarios.map(entry => entry.scenario.id),
+        unlock: { multiHostOpen: [], multiHostClose: ['multiHostOpen'] },
+        flow: { start: 'open', nodes: {
+          open: { type: 'scenario', scenarioId: 'multiHostOpen', next: 'restOne' },
+          restOne: { type: 'interlude', title: '关间准备', next: 'close' },
+          close: { type: 'scenario', scenarioId: 'multiHostClose', next: 'end' },
+          end: { type: 'end' },
+        } },
+        sideStories: [{ campaignId: 'multiInsertSide', cost: 3, multiChapter: true }],
+      },
+      {
+        ...base, id: 'multiInsertSide', name: '多章独立支线',
+        requiredPackIds: ['core', 'notz'],
+        scenarioIds: ['multiSidePartI', 'multiSidePartII'],
+        unlock: { multiSidePartI: [], multiSidePartII: ['multiSidePartI'] },
+        recordSchema: { partIDone: 'boolean', partIIDone: 'boolean' },
+        recordLabels: { partIDone: '第一部分完成', partIIDone: '第二部分完成' },
+        flow: { start: 'p1', nodes: {
+          p1: { type: 'scenario', scenarioId: 'multiSidePartI', next: 'p2' },
+          p2: { type: 'scenario', scenarioId: 'multiSidePartII', next: 'end' },
+          end: { type: 'end' },
+        } },
+      },
+    ],
+    scenarios: [...hostScenarios, ...sideScenarios],
+  })
+  const state = startHost({ host: 'multiInsertHost' })
+  move(state, { action: 'hubStartSideStory', campaignId: 'multiInsertSide', scenarioId: 'multiSidePartI', cost: 3 })
+  settle(state)
+  assert.equal(state.scenario.id, 'multiSidePartI', '应先进入第一部分')
+  send(state, 'resign')
+  assert.equal(state.campaign.records.partIDone, true)
+  assert.equal(state.uiState, 'scenarioResult')
+  // 结算后 hubContinue 应衔接到第二部分，而非直接回主战役
+  send(state, 'hubContinue')
+  assert.equal(state.uiState, 'inScenario')
+  assert.equal(state.scenario.id, 'multiSidePartII', '应无缝衔接到第二部分')
+  send(state, 'resign')
+  assert.equal(state.campaign.records.partIIDone, true)
+  assert.equal(state.uiState, 'scenarioResult')
+  // 第二部分结算后回到原定主战役关间
+  send(state, 'hubContinue')
+  assert.equal(state.uiState, 'interlude', '多章支线全部完成后回到原定关间')
+  assert.equal(state.campaign.sideStoryReturn, undefined)
+  send(state, 'hubDoneSeat')
+  send(state, 'hubBeginScenario')
+  assert.equal(state.scenario.id, 'multiHostClose', '最终推进至主战役下一章')
+})

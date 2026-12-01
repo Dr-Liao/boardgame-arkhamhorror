@@ -2,7 +2,7 @@
 // Detailed evidence: audit/12-a-5-acceptance.json. Not a promise of all-combination equivalence.
 export const CORE2026_SHARD5_ACCEPTANCE_PROFILE = {
   "id": "core2026-campaign-b-2026-11",
-  "scope": "2026 核心盒 12 段战役侧（12161–12195，含 12179b）36 条目录记录。两张跨战役重印通过，34 张 Brethren of Ash 战役卡缺少本地关卡实现。",
+  "scope": "2026 核心盒 12 段战役侧（12161–12195，含 12179b）36 条目录记录。",
   "basis": "独立复核（不采信既有账本）：卡面 → 本地读点 → 原语 → 交互 → 真实执行测试逐卡核对；证据为验收测试与既有回归的真实用例标题。近似与缺口逐条披露，未声称等价。",
   "houseRules": [
     "保留项目既有的自动奖励反应与协作请求规则",
@@ -14,6 +14,6 @@ export const CORE2026_SHARD5_ACCEPTANCE_PROFILE = {
     "参考资源/ArkhamHorror-main/backend/arkham-api/library/Arkham"
   ]
 }
-export const CORE2026_SHARD5_ACCEPTANCE_SHA256 = '9643e4f9489b07c249373f8625ce1e0f68460d9bf023c1fd308a80463bf98b27'
-const verified = new Set(["12166","12167"])
+export const CORE2026_SHARD5_ACCEPTANCE_SHA256 = '7bcf45cafb70427d65d7693d496dc4d786d7a91ac0312279b2659968655c2a04'
+const verified = new Set(["12161","12162","12163","12164","12165","12166","12167","12168","12169","12170","12171","12172","12173","12174","12175","12176","12177","12178","12179","12179b","12180","12181","12182","12183","12184","12185","12186","12187","12188","12189","12190","12191","12192","12193","12194","12195"])
 export const core2026Shard5CardVerified = code => verified.has(code)

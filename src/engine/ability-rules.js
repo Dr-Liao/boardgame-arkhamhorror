@@ -280,6 +280,7 @@ export function createAbilityRules(deps) {
         playHandCardOptions: (seat, options) => deps.abilityApi(state, []).playHandCardOptions(seat, options),
         canPlayAsEffect: (seat, code, options) => deps.abilityApi(state, []).canPlayAsEffect(seat, code, options),
         canPlayAssetAtNoCost: (seat, code) => deps.abilityApi(state, []).canPlayAssetAtNoCost(seat, code),
+        canSearchPlayableAsset: (owner, options) => deps.canPlayNamedAsset(state, owner, options),
         canCommitCard: (code, options) => deps.abilityApi(state, []).canCommitCard(inv.seat, code, options),
         discardableHandCards: () => discardableHandCards(inv),
         hasImmediateAction: (seat, options) => deps.hasImmediateAction(state, seat, options),

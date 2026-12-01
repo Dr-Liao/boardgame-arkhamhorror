@@ -27,6 +27,7 @@ export function createDescribeAi(deps) {
       highestCombat: '战斗最高者',
       lowestHealth: '生命最低者',
       mostClues: '线索最多者',
+      mostResources: '资源最多者',
       mostHorror: '恐惧最多者',
       lowestSanity: '理智最低者',
       lowestAgility: '敏捷最低者',

@@ -1,0 +1,156 @@
+{
+  "id": "spreadingFlames",
+  "campaignId": "brethrenOfAsh",
+  "locales": {
+    "en": {
+      "intro": [
+        {
+          "id": "prologue",
+          "title": "Prologue: A Glorious Rebirth",
+          "text": "Arkham has always been a little strange. It seems like every time you read the news, there is a fresh report of some gruesome murder or sudden disappearance. A battered corpse in the Waterfront District. A missing police officer in French Hill. A bloody sigil drawn in the alley behind Velma's Diner. In the wake of the flood six months ago, the city is building itself back stronger than ever, with new money pouring in from outside investors. Whatever lies ahead, you do not have to face it alone. There are others like you who know there is something to this city's ancient curses and witch legends."
+        },
+        {
+          "id": "intro",
+          "title": "Scenario I: Spreading Flames",
+          "text": "Strange things are afoot in the city of Arkham. A recent spate of fires and grisly \"accidents\" have the entire city on edge. While the Arkham Advertiser has offered a few flimsy explanations, you and your associates are not so sure. Robed figures have been sighted near these odd happenings, and your mutual friend is convinced they are to blame. You agree to meet at your friend's dormitory at Miskatonic University to try and get to the bottom of things. However, when you arrive, your friend's room is empty and the dormitories are strangely quiet..."
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "Gather all cards from the following encounter sets: Spreading Flames, Ashen Pilgrims, Bystanders, Cosmic Evils, Eldritch Lore, Fire!, Hallucinations, Mad Science, and Miskatonic University."
+        },
+        {
+          "id": "placeLocations",
+          "text": "Put the Your Friend's Room location card into play. Set each other location (Miskatonic Quad, Dormitories, Science Hall, Warren Observatory, and Orne Library) aside, out of play."
+        },
+        {
+          "id": "startAt",
+          "text": "Each investigator begins play at Your Friend's Room."
+        },
+        {
+          "id": "setOutOfPlay",
+          "text": "Set all 5 copies of the Fire! treachery, the Dr. Henry Armitage story asset, and the Servant of Flame enemy aside, out of play."
+        },
+        {
+          "id": "shuffleRemainder",
+          "text": "Shuffle the remaining encounter cards to create the encounter deck. You are now ready to begin."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "doomed",
+          "title": "Doomed",
+          "text": "When an enemy with the doomed keyword is defeated (either by an investigator or a scenario effect), place 1 doom on the current agenda. This effect can cause the current agenda to advance. Discarding an enemy does not trigger doomed."
+        },
+        {
+          "id": "fireSpread",
+          "title": "Spreading Fire",
+          "text": "When a copy of Fire! is drawn, attach it to the nearest location without Fire! attached. At the end of the investigation phase, each non-Elite card with health at a location with Fire! attached takes 1 direct damage. Investigators may spend an action and pass an agility (3) test to extinguish and discard Fire! from their location."
+        },
+        {
+          "id": "bystanders",
+          "title": "Parleying with Bystanders",
+          "text": "Agendas 1 through 3 allow an investigator to spend an action to Parley with a Bystander enemy at their location, testing intellect (2); on success, discard that Bystander enemy."
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "If no resolution was reached (each investigator resigned or was defeated): You awaken at the edge of campus, eyes stinging from the smoke, and watch in stunned silence as Miskatonic University burns. First the observatory, then the dorms, and finally the science building succumb to the flames. Amidst the clamor, you find Dr. Henry Armitage standing under a birch tree, watching Orne Library burn. In your campaign log, record that Miskatonic University burned. Each investigator suffers 1 mental trauma. Each investigator earns experience equal to the victory X value of each card in the victory display, plus 2 bonus experience as they reflect on the events of the night."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "Mayhem unfolds as dozens of students work together to fight the raging inferno. Dr. Armitage places one hand on your shoulder: \"If we hope to find your friend and their kidnapper, we must leave now: I'll explain everything on the way.\" In your campaign log, record that the investigators defeated their masked pursuer. Choose an investigator to become the bearer of the Dr. Henry Armitage story asset (add that card to their deck without counting toward deck size). Each investigator earns experience equal to the victory X value of cards in the victory display plus 3 bonus experience. Then decide whether to stay and fight the fire (proceed to Resolution 2) or leave immediately (skip to Resolution 3)."
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "Your eyes sting from the acrid smoke as you work hand in hand with the others to quench the hungry flames. You manage to hold the flames at bay until the Arkham Fire Department arrives on the scene. With the situation under control, you hasten to meet up with Dr. Armitage. In your campaign log, record that the investigators saved Miskatonic University. Each investigator earns 1 bonus experience and suffers 1 physical trauma from the burns sustained while fighting the fires. Proceed to Scenario II: Smoke and Mirrors."
+        },
+        {
+          "id": "resolution3",
+          "title": "Resolution 3",
+          "text": "You flee the campus with Dr. Armitage, leaving the university to its fate. The wail of sirens drowns out all other sounds as you follow the head librarian to his apartment. In your campaign log, record that Miskatonic University burned. Each investigator suffers 1 mental trauma, as they are wracked with guilt for letting the university burn. Proceed to Scenario II: Smoke and Mirrors."
+        }
+      ]
+    },
+    "zh": {
+      "intro": [
+        {
+          "id": "prologue",
+          "title": "序幕：辉煌的重生",
+          "text": "阿卡姆一直都有点奇怪。似乎你每次看新闻，都有关于骇人谋杀案和突然失踪案的最新报道。滨水区出现了尸块，法兰西山有警察失踪，维尔玛小餐馆后面的巷子里有血画的符记。半年前的洪水后，这座城市重建得更胜往昔，外界的投资也不断涌入。但你很清楚，故事永远不可能这么简单。无论前方是什么，你都不必独自面对——也有人跟你一样明白，不能轻视这座城市古老的诅咒与巫术传说。"
+        },
+        {
+          "id": "intro",
+          "title": "冒险 I：烈火渐起",
+          "text": "阿卡姆近来有些奇怪。一连串的火灾和骇人的「事故」让全城紧张不安。阿卡姆报社给出了牵强的解释，但你和你的伙伴无法认同。有人看到怪事现场周围有穿着长袍的身影，你们共同的朋友坚信就是这些家伙在捣鬼。你们约定在米斯卡塔尼克大学的朋友宿舍碰面共探究竟；但当你抵达时，朋友的房间空无一人，宿舍内寂静得诡异……"
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "收齐以下遭遇组的所有卡牌：烈火渐起、灰烬朝圣者、旁人、宇宙恶魔、惊悚典籍、着火了！、幻象、疯狂科学、米斯卡塔尼克大学。"
+        },
+        {
+          "id": "placeLocations",
+          "text": "将「朋友的房间」地点卡牌放置入场，将其他所有校园地点（大学广场、宿舍、科技馆、沃伦天文台、奥恩图书馆）放在一边，位于场外。"
+        },
+        {
+          "id": "startAt",
+          "text": "每位调查员从「朋友的房间」开始游戏。"
+        },
+        {
+          "id": "setOutOfPlay",
+          "text": "将 5 张「着火了！」诡计、「亨利·阿米蒂奇博士」剧情支援和「烈焰仆从」敌人放在一边，位于场外。"
+        },
+        {
+          "id": "shuffleRemainder",
+          "text": "将剩余的遭遇牌洗混构成遭遇牌库。你们现在可以开始游戏了。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "doomed",
+          "title": "末日",
+          "text": "当带有「末日」关键词的敌人被击败时，在当前密谋上放置 1 个毁灭标记（此效果可能触发密谋推进）。以「弃掉」方式离场的敌人不视为被击败，不会触发末日。"
+        },
+        {
+          "id": "fireSpread",
+          "title": "火势蔓延",
+          "text": "每当抽取「着火了！」时，将其附属到最近且尚未着火的地点。在调查阶段结束时，着火地点上每张有生命值的非精英卡牌受到 1 点直接伤害。调查员可花费 1 个行动检定敏捷（3），成功则弃掉所在地点的「着火了！」。"
+        },
+        {
+          "id": "bystanders",
+          "title": "与旁人谈判",
+          "text": "密谋 1 至密谋 3 正面允许调查员花费 1 个行动与所在地点的「旁人」敌人谈判，检定智力（2），成功则弃掉该旁人敌人。"
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "text": "若未达成结局（每位调查员均撤退或被击败）：你在学校边缘醒来，眼睛被烟刺得生疼，眼睁睁看着米斯卡塔尼克大学化为火海。最开始是天文台，接着是宿舍，最后科技馆与奥恩图书馆都被烈焰吞噬。你发现亨利·阿米蒂奇博士站在桦树下，脸色煞白。在剧本日志中记录「米斯卡塔尼克大学化为火海」。每位调查员承受 1 点精神创伤。每位调查员获得等同于胜利区所有卡牌胜利点数之和的经验值，外加 2 点反思当晚经历的额外经验值。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "局面越来越乱，十几个学生齐心协力阻止烈火蔓延。阿米蒂奇博士按住你的肩膀说道：「要是我们还想找到你的朋友、抓住绑架犯，现在就得动身，我在路上会跟你一五一十说清楚。」在剧本日志中记录「调查员击败了戴面具的追兵」。选择一位调查员持有「亨利·阿米蒂奇博士」剧情支援（加入其牌组且不计入牌组张数）。每位调查员获得胜利区经验值外加 3 点额外经验值。接着调查员必须决定：留下来救火（进入结局 2）或立即撤离（跳至结局 3）。"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "你和其他人携手并肩扑灭如狼似虎的烈火，浓烟熏得眼睛生疼。你们成功控制住火情，坚持到了阿卡姆消防局抵达现场；等局势稳定后，你们匆忙赶去与阿米蒂奇博士汇合。在剧本日志中记录「调查员拯救了米斯卡塔尼克大学」。每位调查员额外获得 1 点经验值，并因救火烧伤承受 1 点肉体创伤。继续进入冒险 II：迷烟重重。"
+        },
+        {
+          "id": "resolution3",
+          "title": "结局 3",
+          "text": "你和阿米蒂奇博士一起逃离校园，把米大的死活抛在了脑后。火警的鸣笛声盖过其他一切喧嚣，你跟着图书馆负责人回到了他的住处。在剧本日志中记录「米斯卡塔尼克大学化为火海」。每位调查员因坐视大学烧毁的罪恶感承受 1 点精神创伤。继续进入冒险 II：迷烟重重。"
+        }
+      ]
+    }
+  }
+}

@@ -621,19 +621,27 @@ test('TDE 12039 推理（重印 01039）：别名解析到 canonical', () => {
   assert.equal(registeredEntry('12039')?.reprintOf, '01039')
 })
 
-test('TDC 12040 神秘魔典：4 秘密；横置花 1/2 秘密查找牌库顶 3/6 张抽 1（弱点也抽，已披露近似）', () => {
-  assert.equal(e12040.uses, 4)
-  assert.equal(e12040.abilities.length, 2)
-  const small = e12040.abilities[0]
-  assert.deepEqual(small.cost, { action: false, exhaust: true, uses: 1 })
-  const { api, calls } = makeApi()
-  small.resolve({ inv: { seat: 0 }, api })
-  const search = calls.find(call => call[0] === 'searchTop')
-  assert.equal(search[2].amount, 3)
-  assert.equal(search[2].drawWeakness, true)
-  const big = e12040.abilities[1]
-  assert.deepEqual(big.cost, { action: false, exhaust: true, uses: 2 })
-  const { api: api2, calls: calls2 } = makeApi()
-  big.resolve({ inv: { seat: 0 }, api: api2 })
-  assert.equal(calls2.find(call => call[0] === 'searchTop')[2].amount, 6)
+test('TDC 12040 神秘魔典：本人回合横置并花秘密，从指定深度抽一张普通牌及全部弱点', () => {
+  for (const spent of [1, 2]) {
+    const state = fixture('01003', 2)
+    const grimoire = asset(state, '12040')
+    const inv = state.investigators[0]
+    inv.deck = ['01089', '01030', '01097', '01090', '01096', '01088', '01091']
+    const actions = inv.actionsLeft
+    assert.equal(grimoire.uses, 4)
+    move(state, { action: 'ability', assetId: grimoire.id, abilityIndex: spent - 1 })
+    settle(state, choice => {
+      if (choice.kind !== 'search') return null
+      if (choice.options.some(option => option.cardCode === '01089')) assert.fail('取到了查找范围外的卡')
+      return ['01097', '01096', '01088'].map(code => choice.options.find(option => option.cardCode === code))
+        .find(Boolean)?.id
+    })
+    const after = state.investigators[0]
+    const equipped = after.assets.find(card => card.id === grimoire.id)
+    assert.ok(equipped.exhausted)
+    assert.equal(equipped.uses, 4 - spent)
+    assert.equal(after.actionsLeft, actions)
+    assert.deepEqual(after.hand, ['01088'])
+    assert.deepEqual(after.discard.slice().sort(), spent === 1 ? ['01096'] : ['01096', '01097'])
+  }
 })

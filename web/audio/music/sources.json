@@ -3501,9 +3501,189 @@
         "sha256": "a67b160e9bac020c2df76b70fea12a1884a974acae028189ca109809fd8aa15a"
       },
       "retrieved": "2026-11-20"
+    },
+    {
+      "title": "Fire Prelude",
+      "filename": "Fire Prelude.mp3",
+      "isrc": "USUAN1100228",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100228",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fire%20Prelude.mp3",
+      "localFile": "common/fire-prelude.mp3",
+      "bytes": 6176095,
+      "sha256": "ea076955f0561e007703c4dac4b656e9e7c137aa5509324c5066fd604f5bb2e7",
+      "encoded": {
+        "bytes": 4866363,
+        "sha256": "7a25b722030574cbd8ac3f825e83faf5f6ae6232e86827505957f31f581f8c58"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Constance",
+      "filename": "Constance.mp3",
+      "isrc": "USUAN1100850",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100850",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Constance.mp3",
+      "localFile": "common/constance.mp3",
+      "bytes": 5614341,
+      "sha256": "68e2514774eb5a8b61066e00e35a9fec6684a6d1107ca30b2fafcbea31e6206c",
+      "encoded": {
+        "bytes": 2246164,
+        "sha256": "36ef77afe9da4acc2e654c3b999dbaab716926de109c3198a7173df088f973f9"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Night on the Docks - Trumpet",
+      "filename": "Night on the Docks - Trumpet.mp3",
+      "isrc": "USUAN1100136",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100136",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20on%20the%20Docks%20-%20Trumpet.mp3",
+      "localFile": "common/night-on-the-docks-trumpet.mp3",
+      "bytes": 5967513,
+      "sha256": "0a02d88431244f60ff3962edbc3b5cc333ee887ec84a44146ff335c1fdcb1bd3",
+      "encoded": {
+        "bytes": 2786227,
+        "sha256": "0f9a1049255d8247c99fc5f3404d7425dae95870c949a3ac1f257eab8f5cb57a"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Spy Glass",
+      "filename": "Spy Glass.mp3",
+      "isrc": "USUAN1500058",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500058",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spy%20Glass.mp3",
+      "localFile": "common/spy-glass.mp3",
+      "bytes": 7265543,
+      "sha256": "e790c5ceb0b64eed48d83ee3aa458daebc246d751bf7cf12c87231faadb5f6f1",
+      "encoded": {
+        "bytes": 3633006,
+        "sha256": "0c0f8374d526b8a33c78b38e370890fa544f1c58b85c06dc52260521b300fdac"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "The Pyre",
+      "filename": "The Pyre.mp3",
+      "isrc": "USUAN1100846",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100846",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Pyre.mp3",
+      "localFile": "common/the-pyre.mp3",
+      "bytes": 9338357,
+      "sha256": "3333c6b26dbe96a275051bb4d9089a803e664aefd317c1b5a8118c16fb533179",
+      "encoded": {
+        "bytes": 3735770,
+        "sha256": "75543e8a02d757532a5e2234e18ce0ed29f4a61d809ceb1add208cd197fbe782"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Final Count",
+      "filename": "Final Count.mp3",
+      "isrc": "USUAN1100657",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100657",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Final%20Count.mp3",
+      "localFile": "common/final-count.mp3",
+      "bytes": 8130268,
+      "sha256": "d17186d0c80086d68ee10d39189f767264a47acd519ff3c7f318e51f94314670",
+      "encoded": {
+        "bytes": 3251766,
+        "sha256": "be2ab2702d34448d1f59245db69c55f380aa242563f79a6b988bd146228c0866"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "SCP-x6x (Hopes)",
+      "filename": "SCP-x6x.mp3",
+      "isrc": "USUAN2000012",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000012",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/SCP-x6x.mp3",
+      "localFile": "common/scp-x6x-hopes.mp3",
+      "bytes": 4192274,
+      "sha256": "97b5969e9379853e1cc14028fbb908d8607f71ebea87f371ad0499ef94a0a414",
+      "encoded": {
+        "bytes": 3353385,
+        "sha256": "7e0dce09688f397294892c296dd4e011a1ac6418f9d172806920f70d537879c8"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Redletter",
+      "filename": "Redletter.mp3",
+      "isrc": "USUAN1100714",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100714",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Redletter.mp3",
+      "localFile": "common/redletter.mp3",
+      "bytes": 10728189,
+      "sha256": "760c0b77481005b7f64119fcf5e88850815a4664e13c98cd0e6c7cec5840abfb",
+      "encoded": {
+        "bytes": 4292057,
+        "sha256": "eb27ab059a0f6ff57cfbff6c67ed7afb415aadfb8e71329b22a438293d33b7c8"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Industrial Cinematic",
+      "filename": "Industrial Cinematic.mp3",
+      "isrc": "USUAN1600047",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600047",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Industrial%20Cinematic.mp3",
+      "localFile": "common/industrial-cinematic.mp3",
+      "bytes": 7823927,
+      "sha256": "bfe3cf4e221793d713eedd47cec4d7ca6524da39d2369b85bf2582e18f0e7d5a",
+      "encoded": {
+        "bytes": 3912202,
+        "sha256": "28ec2d6e3c7ebb589cdb202ba6c5be7038db01bf92676e91b12f994f58437218"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Giant Wyrm",
+      "filename": "Giant Wyrm.mp3",
+      "isrc": "USUAN1600035",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600035",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Giant%20Wyrm.mp3",
+      "localFile": "common/giant-wyrm.mp3",
+      "bytes": 8291978,
+      "sha256": "e5b9610f5a594241fc77880432072e07937901fef09bc255bc9c8744e5ba9ca3",
+      "encoded": {
+        "bytes": 4146170,
+        "sha256": "5b324fbba30fbbfa8b39218177ab5a47adb022301da9ea106692395bc6b9e91c"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Grand Dark Waltz Allegro",
+      "filename": "Grand Dark Waltz Allegro.mp3",
+      "isrc": "USUAN2100020",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100020",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Grand%20Dark%20Waltz%20Allegro.mp3",
+      "localFile": "common/grand-dark-waltz-allegro.mp3",
+      "bytes": 7709420,
+      "sha256": "b58434d866311748c87904f4e4b0f88df4b24ad0610c3aba83589bfa3fecdbff",
+      "encoded": {
+        "bytes": 6167106,
+        "sha256": "8edadde04e0bc15bbe9baaeabaf06176204df104e26bbb353df846a981f25f1c"
+      },
+      "retrieved": "2026-12-01"
+    },
+    {
+      "title": "Nerves",
+      "filename": "Nerves.mp3",
+      "isrc": "USUAN1100698",
+      "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100698",
+      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nerves.mp3",
+      "localFile": "common/nerves.mp3",
+      "bytes": 6891171,
+      "sha256": "2ba497ab72eaed59ff1191895ccc8d4f1563fde1b35b525b1320dc41611ce82c",
+      "encoded": {
+        "bytes": 2756931,
+        "sha256": "58b4ad5566f15104ad8f49e64b5bda4cdc6728026ef34701287810183f9b42ac"
+      },
+      "retrieved": "2026-12-01"
     }
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-12-01",
   "encoding": {
     "codec": "mp3",
     "encoder": "ffmpeg libmp3lame",

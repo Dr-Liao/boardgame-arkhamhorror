@@ -13,6 +13,7 @@ import { ALL_CARDS } from '../cards/cards-data.js'
 import { currentRevelation, grantRevelationSurge } from './resolution-scope.js'
 import { registeredEntry } from './ability.js'
 import { rememberScenarioDeckAttachment } from './scenario-decks.js'
+import { liveLocationAttachmentRules } from './attachment-rules.js'
 
 export function playerLocationRuleActive(state, enemy, field) {
   return !enemy.elite && (state.playerLocationAttachments || []).some(card =>
@@ -29,6 +30,12 @@ export function leaveLocationActionCost(state, inv, location = state.locations.f
   if (!location?.revealed) return 0
   const rule = registeredEntry(location.originalCode || location.code)?.locationRule?.leaveActionCost
   return Math.max(0, Number(typeof rule === 'function' ? rule(state, location, inv) : rule) || 0)
+}
+
+export function attachmentMovementActionCost(state, origin, destination) {
+  if (!destination || origin === destination) return 0
+  return [origin, destination].reduce((total, id) => total
+    + liveLocationAttachmentRules(state, id).reduce((sum, rule) => sum + (rule.movementActionCost || 0), 0), 0)
 }
 
 export function applyLocationAttachmentSurge(state, location, code) {

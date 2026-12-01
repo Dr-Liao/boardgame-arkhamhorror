@@ -34,7 +34,13 @@ const TOP_LEVEL = new Set(['shared', 'nightOfTheZealot', 'theDunwichLegacy', 'th
   // 批次 4（已完成注册的战役；redTideRising/relicsOfThePast/machinationsThroughTime 完成后追加）
   'laidToRest', 'enthrallingEncore', 'redTideRising', 'relicsOfThePast',
   'theBlobThatAteEverything', 'theLabyrinthsOfLunacy', 'guardiansOfTheAbyss',
-  'machinationsThroughTime'])
+  'machinationsThroughTime',
+  // 剩余独立支线
+  'fortuneAndFolly', 'theMidwinterGala', 'filmFatale',
+  // 剩余重返战役
+  'returnToTheForgottenAge', 'returnToTheCircleUndone',
+  // 新战役
+  'brethrenOfAsh', 'childrenOfBlood'])
 const SCOPED_DIRECTORIES = new Set(['enemies', 'treacheries', 'locations', 'acts', 'agendas', 'storyAssets', 'threats', 'all'])
 
 const relativeOf = file => path.relative(ENTRY_DIR, file).split(path.sep).join('/')

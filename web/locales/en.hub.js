@@ -149,6 +149,7 @@ export default {
   'hub.campaignPicker.title': 'Choose a campaign',
   'hub.campaignPicker.categories': 'Campaign categories',
   'hub.campaignPicker.seasonOne': 'Season One',
+  'hub.campaignPicker.seasonTwo': 'Season Two',
   'hub.campaignPicker.returnTo': 'Return To',
   'hub.campaignPicker.sideStories': 'Side Stories',
   'hub.campaignPicker.mode': 'Campaign mode',

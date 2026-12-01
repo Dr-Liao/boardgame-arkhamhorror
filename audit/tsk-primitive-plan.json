@@ -7,7 +7,7 @@
   "generatedBy": "tools/audit-tsk-primitives.mjs",
   "docs": "docs/campaign/theScarletKeys/primitives.md",
   "status": "catalog-only",
-  "scanSha256": "00ea0ec2fbf3d0ff715add9a6f1218aa784d1a4f32bcdbdafdbaf44681e92006",
+  "scanSha256": "03547bb516d57afd064577a70d2d72f1a7273692b1c6f7ae024e7d39ac388979",
   "scanFiles": [
     {
       "path": "src/engine/api-mechanics.js",

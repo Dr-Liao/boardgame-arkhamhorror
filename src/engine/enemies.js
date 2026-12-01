@@ -667,6 +667,7 @@ function spawnEnemy(state, code, locationId, engagedSeat, ignoreSpawn = false, t
     fight: def.fight, evade: def.evade, health,
     damage: def.damage, horror: def.horror, hunter: def.hunter,
     retaliate: def.retaliate, alert: def.alert, elite: def.elite, aloof: !!def.aloof, printedAloof: !!def.aloof,
+    ...(def.elusive === true ? { elusive: true } : {}),
     // 「不能被击败」（04209b 羽翼蛇族等）：引擎在每次击败判定前读这个字段。
     cannotBeDefeated: !!def.cannotBeDefeated,
     // 「横置时也能反击 / 也能攻击」（04062 瓦卢西亚的预示者、04078 蝮蛇类）：
@@ -875,6 +876,7 @@ function defeatEnemy(state, enemy, events, options={}) {
   const outcome=enemyOutcomeApi(state,events),context=options.prepared||outcome.begin('defeat',enemy,{seat:options.seat??enemy.defeatedBy??null,source:options.source??enemy.lastDamageSource??null})
   if(!context||context.replaced||context.cancelled)return false
   const defeatedLocation=context.location
+  const doomed = enemyDef(enemy.originalCode || enemy.code)?.doomed === true && !enemyTextBlanked(state, enemy)
 
   const swarmHost = enemy.hostId ? state.enemies.find(item => item.id === enemy.hostId) : null
   const excess = swarmHost ? Math.max(0, (enemy.damageTaken || 0) - enemyHealth(state, enemy)) : 0
@@ -917,6 +919,7 @@ function defeatEnemy(state, enemy, events, options={}) {
   // "When defeated" forced effects resolve before "after defeated" reactions.
   // 黑山羊眷族这类「被击败时」的卡面强制效果走 enemyDefeated 窗口（在胜利区结算之前）。
   outcome.accepted(context)
+  if (doomed) scenarioRuntime(state, events).addDoom(1)
   triggerReaction(state,defeatedBy??leadDecisionSeat(state),'enemyDefeated',events,context)
   if ((enemy.originalCode || enemy.code) === pallidMaskCode()) {
     state.campaign.records.chasingTheStranger =

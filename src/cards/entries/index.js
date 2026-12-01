@@ -1781,6 +1781,37 @@ import e99002 from './99002.js'
 import e99003 from './99003.js'
 import e08733 from './08733.js'
 import e08737 from './08737.js'
+import e53001 from './53001.js'
+import e53002 from './53002.js'
+import e53003 from './53003.js'
+import e53004 from './53004.js'
+import e53005 from './53005.js'
+import e53006 from './53006.js'
+import e53007 from './53007.js'
+import e53008 from './53008.js'
+import e53009 from './53009.js'
+import e53010 from './53010.js'
+import e53011 from './53011.js'
+import e53012 from './53012.js'
+import e53013 from './53013.js'
+import e53014 from './53014.js'
+import e53015 from './53015.js'
+import e54001 from './54001.js'
+import e54002 from './54002.js'
+import e54003 from './54003.js'
+import e54004 from './54004.js'
+import e54005 from './54005.js'
+import e54006 from './54006.js'
+import e54007 from './54007.js'
+import e54008 from './54008.js'
+import e54009 from './54009.js'
+import e54010 from './54010.js'
+import e54011 from './54011.js'
+import e54012 from './54012.js'
+import e54013 from './54013.js'
+import e54014 from './54014.js'
+import e54015 from './54015.js'
+import e12137 from './12137.js'
 
 export const CARD_ENTRY_LIST = [
   e01001,
@@ -3563,6 +3594,37 @@ export const CARD_ENTRY_LIST = [
   e99003,
   e08733,
   e08737,
+  e53001,
+  e53002,
+  e53003,
+  e53004,
+  e53005,
+  e53006,
+  e53007,
+  e53008,
+  e53009,
+  e53010,
+  e53011,
+  e53012,
+  e53013,
+  e53014,
+  e53015,
+  e54001,
+  e54002,
+  e54003,
+  e54004,
+  e54005,
+  e54006,
+  e54007,
+  e54008,
+  e54009,
+  e54010,
+  e54011,
+  e54012,
+  e54013,
+  e54014,
+  e54015,
+  e12137,
 ]
 
 export const CARD_ENTRY_BY_CODE = new Map(CARD_ENTRY_LIST.map(entry => [entry.code, entry]))

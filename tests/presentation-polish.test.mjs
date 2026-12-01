@@ -4,6 +4,7 @@ import { presentationChanges, publicSequence } from '../web/table-presentation.j
 import { createGameState, applyMove } from '../src/engine/engine.js'
 import { mapGeometry } from '../web/map-layout.js'
 import { CAMPAIGN_IMAGE_ROOT, CAMPAIGN_PRESENTATIONS, campaignPresentation, presentationAttributes } from '../web/campaign-presentation.js'
+import { campaignChoices } from '../web/campaign-picker.js'
 import { chaosTokenFace } from '../web/chaos-token.js'
 import { buildChapter, chapterSpecs, locationId } from '../content/campaigns/theDunwichLegacy/chapters.js'
 import { layout as essexLayout, manifest as essexManifest } from '../content/campaigns/theDunwichLegacy/scenarios/theEssexCountyExpress/index.js'
@@ -81,6 +82,40 @@ test('campaign presentation layers common assets with opening-campaign art and p
   assert.equal(readFileSync(hiddenBack).subarray(0, 4).toString('ascii'), 'RIFF')
   assert.ok(readFileSync(hiddenBack).length > 100 * 1024)
   assert.equal(campaignPresentation('unregisteredCampaign').id, 'common')
+})
+
+test('Season Two campaigns appear in their own seasonTwo tab with dedicated art', () => {
+  const game = {
+    clientData: {
+      campaigns: [
+        { id: 'nightOfTheZealot', name: '夜之狂热', nameEn: 'Night of the Zealot', scenarios: [{ id: 'theGathering' }] },
+        { id: 'theDrownedCity', name: '沉没之城', nameEn: 'The Drowned City', scenarios: [{ id: 'oneLastJob' }] },
+        { id: 'brethrenOfAsh', name: '灰烬同袍会', nameEn: 'Brethren of Ash', scenarios: [{ id: 'spreadingFlames' }, { id: 'smokeAndMirrors' }, { id: 'queenOfAsh' }] },
+        { id: 'childrenOfBlood', name: '血之子', nameEn: 'Children of Blood', scenarios: [{ id: 'riverOfBlood' }, { id: 'newHorizons' }, { id: 'bloodMoney' }] },
+        { id: 'returnToNightOfTheZealot', name: '重返夜之狂热', nameEn: 'Return to the Night of the Zealot', scenarios: [{ id: 'returnToTheGathering' }] },
+        { id: 'curseOfTheRougarou', name: '狼人诅咒', nameEn: 'Curse of the Rougarou', sideStory: true, scenarios: [{ id: 'curseOfTheRougarou' }] },
+      ],
+    },
+    settingsSpec: [{
+      key: 'campaignId',
+      options: [
+        { value: 'childrenOfBlood', label: '血之子' },
+        { value: 'nightOfTheZealot', label: '夜之狂热' },
+        { value: 'brethrenOfAsh', label: '灰烬同袍会' },
+        { value: 'theDrownedCity', label: '沉没之城' },
+        { value: 'returnToNightOfTheZealot', label: '重返夜之狂热' },
+        { value: 'curseOfTheRougarou', label: '狼人诅咒' },
+      ],
+    }],
+  }
+  const choices = campaignChoices(game)
+  const seasonTwo = choices.filter(item => item.category === 'seasonTwo')
+  assert.deepEqual(seasonTwo.map(item => item.id), ['brethrenOfAsh', 'childrenOfBlood'])
+  assert.match(seasonTwo[0].image, /campaigns\/brethrenOfAsh\/hub\/ashen-arkham\.webp$/)
+  assert.match(seasonTwo[1].image, /campaigns\/childrenOfBlood\/hub\/blood-moon-waterfront\.webp$/)
+  assert.deepEqual(choices.filter(item => item.category === 'seasonOne').map(item => item.id), ['nightOfTheZealot', 'theDrownedCity'])
+  assert.deepEqual(choices.filter(item => item.category === 'returnTo').map(item => item.id), ['returnToNightOfTheZealot'])
+  assert.deepEqual(choices.filter(item => item.category === 'sideStories').map(item => item.id), ['curseOfTheRougarou'])
 })
 
 test('all campaign illustrations use the CDN and are excluded from release packages', () => {

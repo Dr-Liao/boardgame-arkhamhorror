@@ -144,4 +144,20 @@ export const sideStoryPacks = Object.freeze([
     dependencies: ['core'],
     encounterGroupIds: ['machinationsThroughTime'],
   }),
+  // 剩余独立支线：Fortune and Folly / The Midwinter Gala / Film Fatale。
+  storyPack({
+    id: 'fofCampaign', name: '时运与愚行 · 支线内容', packCode: 'fof',
+    dependencies: ['core'],
+    encounterGroupIds: ['fortuneAndFolly', 'fortunesChosen', 'planInShambles'],
+  }),
+  storyPack({
+    id: 'tmgCampaign', name: '仲冬晚会 · 支线内容', packCode: 'tmg',
+    dependencies: ['core'],
+    encounterGroupIds: ['theMidwinterGala'],
+  }),
+  storyPack({
+    id: 'filmFataleCampaign', name: '致命电影 · 支线内容', packCode: 'film_fatale',
+    dependencies: ['core'],
+    encounterGroupIds: ['filmFatale', 'cosmicJourney', 'forgottenIsland', 'abominableContessa'],
+  }),
 ])

@@ -334,6 +334,7 @@ export function createMiscApi(state, events, deps) {
     // 两者最终都落到同一个 requestChoice；canonical 名字是 `choice`，新卡只用 `choice`。
     choose: options => requestChoice(state, options),
     damage: (seat, amount) => applyDamage(state, state.investigators[seat], amount, events),
+    controlledAssetFirstDamage: (seat, amount) => scenarioRuntime(state, events).controlledAssetFirstDamage(seat, amount),
     horror: (seat, amount) => applyHorror(state, state.investigators[seat], amount, events),
     directDamage: (seat, amount) => applyDamage(state, state.investigators[seat], amount, events, true),
     directHorror: (seat, amount) => applyHorror(state, state.investigators[seat], amount, events, true),

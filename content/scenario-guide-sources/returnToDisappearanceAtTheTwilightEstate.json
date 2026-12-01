@@ -1,0 +1,121 @@
+{
+  "id": "returnToDisappearanceAtTheTwilightEstate",
+  "campaignId": "returnToTheCircleUndone",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "本关按重返剧本参考卡 54016 的设置差异布置，置入幽灵版酒窖并保留序章剧情塔罗与通用塔罗的协作规则。",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "序章：重返暮色庄园失踪事件",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "1925年11月22日，法兰西山的庄园灯火通明。银暮秘社的慈善晚会正在进行，而黑雾悄然漫过门廊，将几位与会者卷入亡者徘徊的幽灵国度。这一次，庄园底层的酒窖也沉入了冰冷的迷雾，看守人的压迫比记忆中更为凶险。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "重返设置差异",
+          "text": "遵循万象无终剧本手册布置序章，但执行以下重返替换：用在劫难逃替换为难言命运，冥界替换为惘界，被困的灵魂替换为嗜血魂灵，寒冷刺骨替换为寒意迷雾，并加入重返暮色庄园失踪事件遭遇组。将幽灵版本的酒窖（54028）放置入场，与维多利亚式宴会厅相连。"
+        },
+        {
+          "id": "tarotSetup",
+          "title": "剧情塔罗与通用塔罗占卜",
+          "text": "保留原版序章的剧情塔罗抽牌：每位所选故事调查员从 22 张大阿卡纳中抽取 1 张正位牌，写入四条命运记录与遗留证据总数。通用塔罗占卜系统不会重建或覆盖剧情塔罗牌堆，而是从未抽出的剩余牌张中记录本关通用占卜，确保两套塔罗互不冲突。"
+        },
+        {
+          "id": "baseSetup",
+          "title": "庄园与角色布置",
+          "text": "将全部 7 张原版幽灵地点与幽灵版酒窖（54028）共 8 个地点放置入场；将幽灵看守人生成于入口大厅。每位玩家选择一位故事调查员并按其卡背设置资源、起手牌与初始遭遇卡，未选者从失踪人口中划掉。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54016b",
+          "title": "看守人的攫噬强化规则（54016）",
+          "text": "本场冒险期间，在结算「看守人的攫噬」诡计时，幽灵看守人在攻击后不会横置。将 54016 附属到冒险参考卡作为提醒。"
+        },
+        {
+          "id": "card-54028",
+          "title": "幽灵版酒窖（54028）",
+          "text": "维多利亚式宴会厅与酒窖相互连接。调查成功后的反应可额外发现 1 个线索，或从场上银暮秘社敌人上移除 1 个毁灭标记；闹鬼效果要求在银暮秘社敌人上放 1 个毁灭标记或承受 1 点直接恐惧。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "所有故事调查员均已撤退或被击败。桑福德先生抵达寂静的庄园，与约瑟夫·梅吉尔在阴影中低声交谈。序章不获得经验值；将场景 1a 上保留的线索总数累加至剧本日志的「遗留证据」，随后进入冒险一：重返巫异时刻。"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "Prologue: Return to Disappearance at the Twilight Estate",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "On November 22, 1925, the Silver Twilight Lodge charity gala fills the French Hill estate while black mist steals through the doors and drags guests into the spectral realm. This time even the estate wine cellar lies shrouded in the mist, and the Spectral Watcher strikes with relentless force."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "Return to Setup Changes",
+          "text": "Perform setup as in The Circle Undone Campaign Guide with these replacements: swap Inexorable Fate for Unspeakable Fate, Realm of Death for Unstable Realm, Trapped Spirits for Bloodthirsty Spirits, and Chilling Cold for Chilling Mists, and gather Return to Disappearance at the Twilight Estate. Put the Spectral Wine Cellar (54028) into play connected to Victorian Halls."
+        },
+        {
+          "id": "tarotSetup",
+          "title": "Story Tarot and Universal Tarot Reading",
+          "text": "Preserve the prologue story tarot draw: each chosen story investigator draws 1 upright Major Arcana to record their fate and evidence count. The universal tarot reading draws only from remaining undealt cards without resetting the story tarot deck, keeping both readings conflict-free."
+        },
+        {
+          "id": "baseSetup",
+          "title": "Estate and Investigator Setup",
+          "text": "Put all 7 original Spectral locations plus the Spectral Wine Cellar (54028) into play, and spawn The Spectral Watcher at the Entry Hall. Each player selects a story investigator and applies their reverse-side setup; cross off unchosen characters from Missing Persons."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54016b",
+          "title": "The Watcher's Grasp Reminder (54016)",
+          "text": "For the duration of this scenario, while resolving The Watcher's Grasp treachery, The Spectral Watcher does not exhaust after it attacks. Attach card 54016 to the scenario reference card as a reminder."
+        },
+        {
+          "id": "card-54028",
+          "title": "Spectral Wine Cellar (54028)",
+          "text": "Victorian Halls is connected to Wine Cellar. After successfully investigating Wine Cellar, you may discover 1 additional clue or remove 1 doom from a Silver Twilight enemy. Haunted forces 1 doom on a Silver Twilight enemy or 1 direct horror."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "Each story investigator has resigned or been defeated. Carl Sanford arrives at the silent estate and speaks quietly with Josef Meiger. No experience is earned in the prologue; add clues remaining on Act 1a to pieces of evidence left behind, then proceed to Scenario I: Return to The Witching Hour."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

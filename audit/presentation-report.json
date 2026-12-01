@@ -1,6 +1,6 @@
 {
  "catalog": {
-  "resourceVersion": "49bc76fbb6d057d380866e41616a14f246e0405abeeceb07b05d4c7f847db9b9",
+  "resourceVersion": "1b8cc63f71ade9aed49ff2416fca63b1e4db399787a3adedab3e7ef851da1966",
   "schemaVersion": 2,
   "total": 5930
  },
@@ -130,11 +130,11 @@
   },
   {
    "path": "games/arkhamhorror/web/game-ui.js",
-   "sha256": "47fe6aae56f072a98febfe19f61e45ddf563aba4dcc7920828d05cf8159169fc"
+   "sha256": "968b210aa47f17041cb3a52f2398d959d9be310435077cfad5bb3a9b55e3b22d"
   },
   {
    "path": "games/arkhamhorror/web/hub.js",
-   "sha256": "6948241dafd5b994c712e7f8b66bc5353f4d8999d9a4e7f576654e6241a8f213"
+   "sha256": "c8b0f3009e22ad015c99641e4645663d8b49a2cafe032b3baa64d80822339f05"
   },
   {
    "path": "games/arkhamhorror/web/hub-office.css",
@@ -146,7 +146,7 @@
   },
   {
    "path": "games/arkhamhorror/web/table-regions.js",
-   "sha256": "ccef7b0bf95b368f9e0162fac0b7ef9ef6b118b6230074ab291aecd553d3a8d6"
+   "sha256": "a475dc5aad19419974b6fba2afa15f7ed9bc440c8b10336b96a9d8f4d6840ab5"
   },
   {
    "path": "games/arkhamhorror/web/table-components.js",
@@ -186,7 +186,7 @@
   },
   {
    "path": "games/arkhamhorror/web/command-deck.css",
-   "sha256": "52b9d8078e2ddeec04c2c37d6938bcbd0d2cbfeda964353eb59fb9e02e8da6ae"
+   "sha256": "37cb31d9a199ebf100e7a40c5f847d806737371b3d496e625e52a026dae88f51"
   },
   {
    "path": "games/arkhamhorror/web/card-interactions.js",
@@ -317,7 +317,7 @@
   }
  },
  "phase": "N2",
- "presentationVersion": "cb0787c661e55a6f82b2758062ff28bf7cc2d47c94416e9c377e2367daf86fff",
+ "presentationVersion": "953e84600cfcb1c3a6b2d0ff783702b5f4c63db1a48ff42690f4b4ecbfece4fe",
  "samples": [
   {
    "code": "01001",

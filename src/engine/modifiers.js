@@ -129,9 +129,11 @@ export const BLOCKABLE_CAPABILITIES = Object.freeze([
   'draw',             // 不能抽牌（抽牌行动）
   'drawCards',        // 不能以任何方式抽牌
   'play',             // 不能打出卡牌
+  'play:asset', 'play:event', 'play:skill',
   'triggerAbilities', // 不能触发能力（免费/主动/地点能力）
   'locationAbility',  // 不能使用地点行动
   'commit',           // 不能投入技能检定
+  'commit:asset', 'commit:event', 'commit:skill',
   'resign',           // 不能撤退
   'discoverClue',     // 不能发现线索
   'gainResources',
@@ -731,6 +733,12 @@ export function capabilityBlocked(state, inv, capability) {
   if ((capability === 'play' || capability === 'drawCards')
       && liveLocationAttachmentRules(state, inv?.location).some(rule => rule.investigatorCapabilitiesBlocked?.includes(capability))) return true
   return booleanModifierActive(state, inv, capabilityTarget(capability))
+}
+
+export function typedCardActionBlocked(state, inv, action, type) {
+  const capability = `${action}:${type}`
+  return BLOCKABLE_CAPABILITIES.includes(capability)
+    && booleanModifierActive(state, inv, capabilityTarget(capability))
 }
 
 // 「这条规则元素对该调查员无效了吗」。

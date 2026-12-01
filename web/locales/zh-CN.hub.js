@@ -149,6 +149,7 @@ export default {
   'hub.campaignPicker.title': '选择战役',
   'hub.campaignPicker.categories': '战役分类',
   'hub.campaignPicker.seasonOne': '第一季',
+  'hub.campaignPicker.seasonTwo': '第二季',
   'hub.campaignPicker.returnTo': '重返系列',
   'hub.campaignPicker.sideStories': '支线',
   'hub.campaignPicker.mode': '战役模式',

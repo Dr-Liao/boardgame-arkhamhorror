@@ -1,0 +1,147 @@
+{
+  "id": "bloodMoney",
+  "campaignId": "childrenOfBlood",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "第三章：血钱（庄园晚宴与血夜门厅翻面、法典谈判、霍华德·威尔克斯与朱莉娅多形态终战及多结局尾声）",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "interlude",
+          "title": "幕间：暗处之友",
+          "text": "清晨你在维尔玛餐厅与雷诺兹侦探碰头，得知加工厂老板霍华德·威尔克斯今晚将在北区新顶层公寓设宴，企图与波士顿女商人普里西拉·托马斯签下全州肉类分销协议。前市长查理·凯恩推门入座，答应把你们的名字写进宾客名单。若混乱袋已满 12 枚血印记，查理惊恐逃离且每人承受 1 点精神创伤；否则可选择向他道谢（每人加 2 经验），或邀请他随行赴宴（若已处理朱莉娅、完成工厂搜查且无人携带血疫，则获得查理·凯恩剧情资产）。"
+        },
+        {
+          "id": "intro",
+          "title": "第三章：血钱",
+          "text": "你乘电梯登上北区顶层公寓四楼，门童核对查理安排的宾客名单后放你入内。身着正装的雷诺兹侦探在门厅低声迎上：主人威尔克斯迟迟未露面，当务之急是设法说服普里西拉·托马斯放弃合作，再查明威尔克斯究竟在暗中谋划什么。"
+        }
+      ],
+      "setup": [
+        {
+          "id": "setup",
+          "title": "布置步骤",
+          "children": [
+            {
+              "id": "gatherSets",
+              "text": "收集血钱、兹布拉莫尔特的爪牙、血疫蔓延、嗜血、血之子、猎物与核心包对应遭遇组，并仅从猩红秘辛组收集猩红教徒与血狂狂热者敌人。若为 3 至 4 名调查员，额外收集受难者遭遇组。"
+            },
+            {
+              "id": "placeLocations",
+              "text": "将门厅（沉闷晚宴面朝上）、宴会厅、书房、厨房与办公间放置入场；将主卧室放到一边，简单/标准难度另将阳台放到一边（困难/专家移出阳台）。每位调查员从门厅开始游戏。"
+            },
+            {
+              "id": "guests",
+              "text": "在宴会厅生成普里西拉·托马斯。按调查员人数生成可疑宾客：1 人放书房，2 人放书房与办公间，3 至 4 人放书房、办公间与宴会厅。"
+            },
+            {
+              "id": "agendaAndBosses",
+              "text": "若已击败兹布拉莫尔特则密谋 2 使用嗜血狂宴版本二，否则使用版本一。按难度将对应形态的霍华德·威尔克斯（以及若未被杀死的对应形态朱莉娅·斯特恩）、血之子、兹布拉莫尔特之裔、猩红重生、猩红秘辛敌人与兹布拉莫尔特之选放到一边。往混乱袋永久加入 1 枚异教徒标记。"
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "codexAndFoyer",
+          "title": "晚宴法典与血夜门厅",
+          "text": "幕 1 期间可通过法典与可疑宾客及普里西拉·托马斯谈判，劝阻其退出合作。幕 2 踏入主卧室后将触发霍华德·威尔克斯伏击，同时门厅翻面为血夜面，允许调查员护送平民脱险以换取额外经验。"
+        }
+      ],
+      "story": [
+        {
+          "id": "epilogue",
+          "title": "尾声",
+          "text": "依据战役日志中是否阻止血之子、是否击败兹布拉莫尔特以及是否饶过朱莉娅，阿卡姆或将在血疫蔓延中陷入无尽逃亡（尾声 1 或尾声 3），或终于重归宁静（尾声 2），甚至在晨曦下的水街迎来与重获新生的朱莉娅擦肩而过的温暖重逢（尾声 4）。"
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "无结局",
+          "text": "若无结局（幸存调查员在幕 1 或幕 2 撤退，或全员被击败）：你无力阻止晚宴沦为血腥惨剧，只能逃入夜色。在战役日志记录“调查员未能阻止血之子”，每位调查员承受 1 点肉体创伤与 1 点精神创伤，获得胜利区经验；封印至少 2 枚血印记者获得血疫弱点。调查员输掉战役。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "你步出顶层公寓，身后是伏诛的霍华德·威尔克斯与瓦解的猩红教团，阿卡姆警方随即接管现场。在战役日志记录“调查员阻止了血之子”，每位调查员获得胜利区经验，每护送 1 名平民脱险额外获得 1 点经验。结算封印至少 2 枚血印记者的血疫弱点；若至少 1 名调查员牌组中有血疫弱点，则获得“兹布拉莫尔特之选”战役奖励卡。调查员赢得战役！"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "你带着救出的少数宾客在黎明时分撤离公寓，未能彻底阻止霍华德·威尔克斯的邪教。在战役日志记录“调查员未能阻止血之子”，每位调查员承受 1 点肉体创伤与 1 点精神创伤，获得胜利区经验与每名获救平民 1 点额外经验。结算血疫弱点，若有人持有血疫则同样解锁“兹布拉莫尔特之选”战役奖励卡。"
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "interlude",
+          "title": "Interlude: Friends in Low Places",
+          "text": "At Velma's Diner, Detective Reynolds reveals that Howard Wilkes is hosting an exclusive party at his new Northside penthouse tonight to seal a statewide distribution deal with Boston businesswoman Priscilla Thomas. Former mayor Charlie Kane slips into your booth and puts your names on the guest list. If 12 blood tokens already fill the chaos bag, Charlie flees in terror and each investigator suffers 1 mental trauma; otherwise choose to thank him (+2 experience each) or invite him to join you (gaining Charlie Kane if Julia was settled, the factory search was completed, and no investigator carries The Blood Blight)."
+        },
+        {
+          "id": "intro",
+          "title": "Scenario III: Blood Money",
+          "text": "You ride the elevator up to Howard Wilkes's lavish fourth-floor penthouse in Northside, where a tuxedoed doorman checks Charlie's guest list and waves you inside. Detective Reynolds greets you in the foyer: Wilkes is nowhere to be seen, so you must persuade Priscilla Thomas to walk away from the deal before uncovering what Wilkes is hiding."
+        }
+      ],
+      "setup": [
+        {
+          "id": "setup",
+          "title": "Setup",
+          "children": [
+            {
+              "id": "gatherSets",
+              "text": "Gather Blood Money, Agents of Zburamoarte, Blood Blight, Bloodthirst, Children of Blood, Hunted, Arcane Lock, and only the enemies from Sanguine Secrets (Sanguine Cultist and Blood-Crazed Zealot). With 3 or 4 investigators, also gather Afflicted."
+            },
+            {
+              "id": "placeLocations",
+              "text": "Put Foyer (Boring Party side faceup), Dining Hall, Study, Kitchen, and Office into play. Set Master Bedroom aside; on Easy or Standard difficulty set Balcony aside as well (remove Balcony on Hard/Expert). Each investigator begins at Foyer."
+            },
+            {
+              "id": "guests",
+              "text": "Spawn Priscilla Thomas at Dining Hall. Spawn Suspicious Guests by investigator count: 1 at Study (1 player), Study and Office (2 players), or Study, Office, and Dining Hall (3–4 players)."
+            },
+            {
+              "id": "agendaAndBosses",
+              "text": "Use Feeding Frenzy (v. II) if Zburamoarte was defeated, or Feeding Frenzy (v. I) otherwise. Set aside the difficulty-matched Howard Wilkes, and (unless Julia Stern was killed) the difficulty-matched Julia Stern, plus Children of Blood, Spawns of Zburamoarte, Sanguine Rebirth, Sanguine Secrets enemies, and Chosen of Zburamoarte. Permanently add 1 cultist token to the chaos bag."
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "codexAndFoyer",
+          "title": "Party Codex and Bloody Night",
+          "text": "During Act 1, parley Suspicious Guests (Codex A) and Priscilla Thomas (Codex B) to convince her to cancel the deal. Entering Master Bedroom in Act 2 triggers Howard Wilkes's ambush and flips Foyer from Boring Party to Bloody Night, allowing investigators to escort Civilians to safety for bonus experience."
+        }
+      ],
+      "story": [
+        {
+          "id": "epilogue",
+          "title": "Epilogue",
+          "text": "Depending on whether the investigators stopped the Children of Blood, defeated Zburamoarte, and spared Julia Stern, Arkham either succumbs to the spreading blood blight across New England (Epilogue 1 or 3), or finally recovers in peace (Epilogue 2) with a bittersweet morning reunion on Water Street (Epilogue 4)."
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "If no resolution was reached (each surviving investigator resigned during Act 1 or Act 2, or all were defeated): Unable to endure the escalating bloodshed, you flee into the night. Record that the investigators failed to stop the children of blood. Each investigator suffers 1 physical trauma and 1 mental trauma, earns victory XP, and bearers of 2 or more sealed blood tokens add The Blood Blight. The investigators lose the campaign."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "You leave the penthouse behind as Arkham police rush past you, Howard Wilkes defeated and his cult broken. Record that the investigators stopped the children of blood. Each investigator earns victory XP plus 1 bonus experience per Civilian rescued beneath the scenario card. Settle The Blood Blight for investigators with 2 or more sealed blood tokens; if any investigator holds The Blood Blight, earn the Chosen of Zburamoarte campaign reward. The investigators win the campaign!"
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "You and the few rescued guests flee the penthouse as police arrive at dawn, leaving Howard Wilkes's cult unstopped. Record that the investigators failed to stop the children of blood. Each investigator suffers 1 physical trauma and 1 mental trauma and earns victory XP plus 1 bonus experience per rescued Civilian. Settle The Blood Blight and unlock Chosen of Zburamoarte if any investigator holds The Blood Blight."
+        }
+      ]
+    }
+  }
+}

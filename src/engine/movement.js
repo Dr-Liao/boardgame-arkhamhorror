@@ -18,7 +18,8 @@ import { checkAirAfterMove } from './flood.js'
 import { enemyIsImmobile, enemyIsMassive } from './enemy-keyword-movement.js'
 import { investigatorConnections } from './location-connections.js'
 import { locationGroupClueCost, payGroupClueCost } from './group-cost.js'
-import { leaveLocationActionCost } from './location-attachments.js'
+import { attachmentMovementActionCost, leaveLocationActionCost } from './location-attachments.js'
+import { consumeAction } from './restricted-actions.js'
 import { swarmGroup } from './swarm.js'
 import { applyLocationDefenses, blockKeywordMove } from './location-defenses.js'
 import { withEffectSource } from './effect-provenance.js'
@@ -222,7 +223,8 @@ function doDetachLocationAttachment(state, seat, move, events) {
 
 function doMove(state, seat, locationId, events) {
   const inv = state.investigators[seat]
-  if (!state._actionPaid && inv.actionsLeft < 1 + leaveLocationActionCost(state, inv)) return
+  if (!state._actionPaid && inv.actionsLeft < 1 + leaveLocationActionCost(state, inv)
+    + attachmentMovementActionCost(state, inv.location, locationId)) return
   payActionCost(state, inv, 'move', events)
   if (!locationExists(state, locationId) && (state.scenario.setAsideLocations || []).includes(locationId)) {
     placeLocation(state, locationId, events, seat)
@@ -260,14 +262,19 @@ function relocateInvestigatorCore(state, seat, locationId, events, message = nul
   if (!inv || inv.defeated || inv.resigned || inv.location === locationId || !locationExists(state, locationId)) return
   if (vehicleOf(state, seat) && options.reason !== 'vehicle') return
   if (inv.steamImmobileRound === state.round) return
-  const moveError = movementError(state, inv, locationId, { vehicle: options.reason === 'vehicle',ignoreBarriers:options.ignoreBarriers===true, byScenarioEffect: options.byScenarioEffect === true })
+  const movementActionPaid = options.reason === 'move' && state._actionPaid === true
+  const moveError = movementError(state, inv, locationId, {
+    vehicle: options.reason === 'vehicle', ignoreBarriers: options.ignoreBarriers === true,
+    byScenarioEffect: options.byScenarioEffect === true, movementActionPaid,
+  })
   if (moveError) { info(state, events, moveError); return }
   const entryError = investigatorEntryError(state, locationId, seat)
   if (entryError) { info(state, events, entryError); return }
   const from = locName(state, inv.location)
   const prevLoc = state.locations.find((l) => l.id === inv.location)
-  const leaveCost = options.reason === 'move' && state._actionPaid ? 0 : leaveLocationActionCost(state, inv, prevLoc)
-  if (leaveCost > (inv.actionsLeft || 0)) return
+  const leaveCost = movementActionPaid ? 0 : leaveLocationActionCost(state, inv, prevLoc)
+  const attachmentCost = movementActionPaid ? 0 : attachmentMovementActionCost(state, inv.location, locationId)
+  if (leaveCost + attachmentCost > (inv.actionsLeft || 0)) return
   const companions = state.enemies.filter(enemy => enemy.engagedSeat === seat).map(enemy => enemy.id)
   const enterLocation = () => {
   if (prevLoc && prevLoc.barricade) {
@@ -379,6 +386,7 @@ function relocateInvestigatorCore(state, seat, locationId, events, message = nul
   // 使「下一次移动行动额外花费」只对移动行动生效、效果位移不加价。
   const destination = state.locations.find(loc => loc.id === locationId)
   if (leaveCost) inv.actionsLeft -= leaveCost
+  if (attachmentCost) consumeAction(inv, attachmentCost)
   if (scenarioBehavior(state).beforeMove?.(state, inv, destination, scenarioRuntime(state, events),
     { reason: options.reason === 'move' ? 'move' : 'effect' }) === false) return
   // beforeEnter 与 entryError 同属未揭示面：揭示后不再收费，忽略未揭示面文字的效果同样跳过。

@@ -146,6 +146,7 @@ export function createScenarioRuntime(deps) {
     doResign,
     doomCards,
     drawCards,
+    drawSetAsideWeakness,
     drawChaosToken,
     drawEncounter,
     drawExtraEncounter,
@@ -491,7 +492,10 @@ function scenarioRuntime(state, events, testSource = null) {
     searchAndPlayFromDeck: (seat, filters = {}) => {
       const found = searchDeck(state, seat, { ...filters, choose: 1, shuffle: true,
         optional: true, playFound: true }, events)
-      for (const code of found) doPlay(state, seat, code, events, false, true)
+      for (const code of found) {
+        const discount = filters.free ? deps.playCost(state, state.investigators[seat], cardDef(code)) : 0
+        doPlay(state, seat, code, events, false, true, null, null, null, null, discount)
+      }
       return found
     },
     replaceBasicWeaknessFromDeck: seat => {
@@ -537,7 +541,7 @@ function scenarioRuntime(state, events, testSource = null) {
     },
     campaignCardChange: (...args) => campaignCardChange(...args),
     // 第 2 步 P2.10：战役资产加入某位调查员的战役牌组（不占 30 张，下一章带入）。
-    campaignCard: (code, seat = 0, reason) => campaignCardChange(state.campaign, seat, code, 'add', reason || '剧情奖励'),
+    campaignCard: (code, seat = 0, reason, options) => campaignCardChange(state.campaign, seat, code, 'add', reason || '剧情奖励', options),
     locName: id => locName(state, id),
     locationDistance: (from, targets) => {
       const queue = [[from, 0]]
@@ -831,8 +835,8 @@ function scenarioRuntime(state, events, testSource = null) {
     // 否则会绕过 doFight 的冷漠限制（如课外活动的炼金试剂攻击）。
     aloofPreventsAttack: (enemy, inv = state.investigators[state.currentSeat], options = {}) =>
       aloofPreventsAttack(state, inv, enemy, options),
-    harm: (seat, { damage = 0, horror = 0 } = {}, presentation) =>
-      applyHarm(state, state.investigators[seat], damage, horror, events, false, null, false, null, presentation),
+    harm: (seat, { damage = 0, horror = 0, direct = false } = {}, presentation) =>
+      applyHarm(state, state.investigators[seat], damage, horror, events, direct, null, false, null, presentation),
     damage: (seat, n, presentation) => applyDamage(state, state.investigators[seat], n, events, undefined, presentation),
     horror: (seat, n) => applyHorror(state, state.investigators[seat], n, events),
     healDamage: (seat, n) => deps.healDamageFrom(state, state.investigators[seat], n, events, { log: false }),
@@ -850,6 +854,7 @@ function scenarioRuntime(state, events, testSource = null) {
     directDamage: (seat, n, presentation) => applyDamage(state, state.investigators[seat], n, events, true, presentation),
     directHorror: (seat, n) => applyHorror(state, state.investigators[seat], n, events, true),
     assetsFirstDamage: (seat, n) => applyHarm(state, state.investigators[seat], n, 0, events, false, null, true),
+    controlledAssetFirstDamage: (seat, n) => applyHarm(state, state.investigators[seat], n, 0, events, false, null, false, 'controlledAssetFirst'),
     canMoveTo: (seat, destination) => deps.canMoveTo(state, seat, destination),
     moveInvestigator: (seat, destination, options) => relocateInvestigator(state, seat, destination, events,null,options),
     moveEnemy: (enemy, destination, options) => enemyPlayerEffectBlocked(state, enemy, slumberDeps)
@@ -1779,6 +1784,7 @@ function scenarioRuntime(state, events, testSource = null) {
     tarotInfo: () => tarotInfo(state),
     tarotOrientation: raw => tarotOrientation(raw),
     drawCards: (seat, n) => drawCards(state, state.investigators[seat], n, events),
+    drawSetAsideWeakness: (seat, code) => drawSetAsideWeakness(state, seat, code, events),
     // 2026-10-25 本循环修复 testOtherInvestigatorTrigger（05246/05248）：剧本钩子在检定中
     // 替非检定者降难度（与 api-test.js 同一份状态字段口径）。
     reduceTestDifficulty: (amount = 1) => {

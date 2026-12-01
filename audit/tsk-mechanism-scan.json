@@ -307,7 +307,7 @@
       {
         "module": "src/engine/api-misc.js",
         "exportName": "createMiscApi",
-        "topLevelCount": 340,
+        "topLevelCount": 341,
         "verbs": [
           "addCardCounter",
           "addCardDamage",
@@ -394,6 +394,7 @@
           "configureEvadeTest",
           "connectLocations",
           "consumeEffect",
+          "controlledAssetFirstDamage",
           "controlledPlayerCards",
           "countControlled",
           "damage",

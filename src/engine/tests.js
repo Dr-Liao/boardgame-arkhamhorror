@@ -5,7 +5,7 @@ import { assetTextBlanked } from './card-text.js'
 import { putInHand } from './hand-entry.js'
 import { discardPlayerCards, replacePlayerZoneCards, splicePlayerDiscard } from './player-zones.js'
 import { recordRoundAction, tracksHistory } from './action-history.js'
-import { modifierTotal } from './modifiers.js'
+import { modifierTotal, typedCardActionBlocked } from './modifiers.js'
 import { ignoreLocationTrigger } from './location-effect-scope.js'
 import { currentEffectSource, eventTestBonus } from './effect-provenance.js'
 import { withDirectDamageHint } from '../integration/direct-damage.js'
@@ -267,6 +267,7 @@ function runTest(state, seat, skill, difficulty, options) {
     Object.defineProperty(state.skillTest, 'id', { value: testInstanceId, enumerable: false, writable: true, configurable: true })
   }
   const scenarioTestFrame = state.skillTest
+  const scenarioTestLocation = state.investigators[seat]?.location
   // 2026-11-13 P1-8：检定来源的权威字段。09023「用附属枪械攻击」等条件读
   // skillTest.assetSourceId（此前全仓没有写入点，只有描述子路径顺带压 _resolvingAssetId）；
   // 09105/09108 等「难度 0 的某类检定/揭示标记前」需要 actionKind 与目标敌人。
@@ -529,6 +530,7 @@ function runTest(state, seat, skill, difficulty, options) {
             && (commitIcons(state, owner, item.code, skillList, item.extraIcons) !== 0 || profile?.anySkill === true)
         })
         .filter(item => lolaCanUseCard(owner, item.code))
+        .filter(item => !typedCardActionBlocked(state, owner, 'commit', cardDef(item.code)?.type))
         .filter(item => !activeHiddenRules(state, owner).some(hidden =>
           hidden.rule.cannotCommitTypes?.includes(cardDef(item.code)?.type)))
         .filter(item => !hiddenParityBlocks(state, owner, cardDef(item.code), 'commit'))
@@ -2015,7 +2017,7 @@ function runTest(state, seat, skill, difficulty, options) {
   const scenarioResult = replacedEffectTokens.length ? { ...result,
     drawn: result.drawn.filter((token, index) => !replacedEffectTokens.includes(index)) } : result
   const afterTest = () => {
-    scenarioBehavior(state).afterTest?.(state, effectRecipient(state, inv), scenarioResult, scenarioRuntime(state, events), { resolvedTokens: drawn.filter((token,index)=>!replacedEffectTokens.includes(index)), ignoredSymbols: ignoredScenarioSymbols, test: { actionKind: scenarioTestFrame.actionKind, target: scenarioTestFrame.target, failedBy: Math.max(0, scenarioTestFrame.difficulty - scenarioTestFrame.value) } })
+    scenarioBehavior(state).afterTest?.(state, effectRecipient(state, inv), scenarioResult, scenarioRuntime(state, events), { resolvedTokens: drawn.filter((token,index)=>!replacedEffectTokens.includes(index)), ignoredSymbols: ignoredScenarioSymbols, testLocation: scenarioTestLocation, test: { actionKind: scenarioTestFrame.actionKind, target: scenarioTestFrame.target, failedBy: Math.max(0, scenarioTestFrame.difficulty - scenarioTestFrame.value) } })
     runLocationTestFail(state, inv, result, events, scenarioTestFrame)
   }
   if (success) afterTest()

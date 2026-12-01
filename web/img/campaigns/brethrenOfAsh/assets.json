@@ -1,0 +1,63 @@
+{
+  "campaignId": "brethrenOfAsh",
+  "created": "2026-12-01",
+  "source": "Original artwork generated using the Cursor built-in GenerateImage tool.",
+  "palette": "charred slate, glowing ember amber, burnt umber and pale birch ash",
+  "assets": [
+    {
+      "id": "hub",
+      "title": "灰烬同袍会",
+      "file": "hub/ashen-arkham.webp",
+      "prompt": "Stylized atmospheric concept illustration for a 1920s cosmic-horror tabletop game. Sweeping wide night view across a 1920s New England town and gothic university skyline under a thick veil of drifting black smoke and glowing windborne embers obscuring a pale moon. Silhouetted brick bell towers, dormitories, and pale birch trees rim-lit by a fierce distant orange-amber glow along the horizon, wet cobblestones reflecting warm sparks and smoky charcoal haze. Charred slate, ember amber, burnt umber and smoky ash palette. Painterly cinematic realism with matte oil texture and light paper grain.",
+      "original": "artifacts/boa-media/originals/hub.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 228526,
+      "sha256": "685510891ab8ac8c09485a144d9340ce8ce1739f8ff5daa35ff81d1a4eb36c1c"
+    },
+    {
+      "id": "table",
+      "title": "余烬调查桌",
+      "file": "table/investigation-desk.webp",
+      "prompt": "Strict orthographic top-down view of a dark soot-smudged near-black smoked walnut detective desk for a 1920s cosmic-horror tabletop game. Central 75% empty flat dark low-contrast wood grain suitable for cards, with singed case file, brass magnifying glass, brass oil lantern rim and birch ash smudge in outer corners only.",
+      "original": "artifacts/boa-media/originals/table.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 187446,
+      "sha256": "54a5eec8c02dae67513ddafc1b4ee27ea73ea285896b6617bf7f4e6850cd6d7d"
+    },
+    {
+      "id": "spreadingFlames",
+      "title": "烈火渐起",
+      "file": "scenarios/spreadingFlames/scene.webp",
+      "prompt": "1920s New England gothic university quadrangle at night as fire spreads across brick dormitories, an observatory dome, and a stone library hall, framed by pale birch trees and billowing charcoal smoke.",
+      "original": "artifacts/boa-media/originals/spreadingFlames.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 285000,
+      "sha256": "3a44d5a240790c20060f6186e7c4002fe43fc2ecfb45e2a8214a9b0dec68a274"
+    },
+    {
+      "id": "smokeAndMirrors",
+      "title": "迷烟重重",
+      "file": "scenarios/smokeAndMirrors/scene.webp",
+      "prompt": "Fog-choked 1920s New England downtown street at midnight under drifting black smoke and ash, amber corner diner light and streetlamps over wet cobblestones, black 1920s coupe and distant hooded figure vanishing into mist.",
+      "original": "artifacts/boa-media/originals/smokeAndMirrors.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 224922,
+      "sha256": "d738983e8b0880423471ae8079f0619bda9f4582e4e018d96294e932f462ec58"
+    },
+    {
+      "id": "queenOfAsh",
+      "title": "灰烬女王",
+      "file": "scenarios/queenOfAsh/scene.webp",
+      "prompt": "Subterranean vaulted brick sewer cistern beneath a 1920s city, rusted iron sluice-gate wheel in shadowy foreground, unnatural incandescent ember-orange firelight radiating from a blackened ritual shrine rising out of black flooded water.",
+      "original": "artifacts/boa-media/originals/queenOfAsh.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 277262,
+      "sha256": "b8004320fbaf32cf31697842d6d4fc0834b409f1d35baaa657f4035251ad9d59"
+    }
+  ]
+}

@@ -29,11 +29,23 @@ const BORROW_ONLY_CAMPAIGNS = new Set([
   'redTideRising', 'laidToRest', 'relicsOfThePast', 'enthrallingEncore',
   'theBlobThatAteEverything', 'theLabyrinthsOfLunacy', 'guardiansOfTheAbyss',
   'warOfTheOuterGods', 'machinationsThroughTime',
+  // 剩余独立支线
+  'fortuneAndFolly', 'theMidwinterGala', 'filmFatale',
+  // 剩余重返战役
+  'returnToTheForgottenAge', 'returnToTheCircleUndone',
+  // 新战役
+  'brethrenOfAsh', 'childrenOfBlood',
 ])
 // 本批新发行包：这些包里的卡只出现在新战役，按新战役归属。
 const NEW_STORY_PACKS = new Set(['rtnotz', 'rtdwl', 'rtptc', 'cotr', 'coh', 'hotel', 'rod', 'aon', 'bad', 'btb',
   // 批次 4
-  'rtr', 'ltr', 'rop', 'enc', 'blob', 'blbe', 'lol', 'guardians', 'wog', 'mtt'])
+  'rtr', 'ltr', 'rop', 'enc', 'blob', 'blbe', 'lol', 'guardians', 'wog', 'mtt',
+  // 剩余独立支线
+  'fof', 'tmg', 'film_fatale',
+  // 剩余重返战役
+  'rttfa', 'rttcu',
+  // 新战役
+  'core_2026', 'cob'])
 
 // 'card'：战役专属的「玩家侧弱点牌库」条目（如忒咳哩-哩 16 张弱点）需要玩家 scope 的
 // weakness 生命周期；它们仍按归属目录落盘，不进入常规非玩家实体枚举。

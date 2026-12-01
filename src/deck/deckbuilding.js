@@ -4,6 +4,7 @@ import { deckRules, matchesCardRule, matchesFixedDeckOption, deckCardLimit, vali
 import { TSK_BONUS_XP } from '../../content/campaigns/theScarletKeys/investigator-data.js'
 import { starterPlayerCards } from './starter-packs.js'
 import { CORE2026_PLAYER_CARD_CODES } from './core2026-packs.js'
+import { COLLECTOR_CODE } from '../../content/campaigns/brethrenOfAsh/shared.js'
 
 import { returnBuildableCards, returnResearchUpgrades } from './return-packs.js'
 import { alternateBuildFor, alternateInvestigatorFamily, investigatorBackExperience, investigatorDeckDefinition } from './alternate-investigator-build.js'
@@ -628,8 +629,13 @@ export function buildDeckFromList(invDef, cardCodes, options = {}) {
     if (!PLAYER_TYPES.has(card.type) || card.subtype === 'weakness' || card.subtype === 'basicweakness') {
       errors.push(name + ' 不是可手动加入的普通玩家卡'); continue
     }
-    if (!licensed.has(code) || !isPlayable(card)) { errors.push(name + ' 未获运行时许可'); continue }
-    if (!pool.has(code)) { errors.push(name + ' 不在 playerPool 白名单内'); continue }
+    const creationReward = registeredEntry(code)?.flags?.purchaseAtCreationOnly === true
+    if (creationReward && !options.creationRewards?.includes(code)) {
+      errors.push(name + ' 尚未在本玩家收藏中解锁')
+      continue
+    }
+    if (!creationReward && (!licensed.has(code) || !isPlayable(card))) { errors.push(name + ' 未获运行时许可'); continue }
+    if (!creationReward && !pool.has(code)) { errors.push(name + ' 不在 playerPool 白名单内'); continue }
     if (!matchesDeckOptions(invDef, card, codes)) { errors.push(name + ' 不符合构筑限制'); continue }
     const limit = options.cardCopyLimit?.(code) ?? cardLimit(card)
     if (n > limit) errors.push(name + ' 超过张数上限（' + limit + '）')
@@ -734,8 +740,7 @@ export function deckBuilderData() {
   // （`CORE_UPGRADE_CODES` 只能升级购入），但升级候选里会出现它们。元数据缺了 name/pack 时，
   // 前端 `card-filters.js` 只能把卡归到「未标注来源」，还会顶掉扩展包下拉的空白选项，
   // 所以元数据表 = 关间升级可用的全部玩家卡（`UPGRADE_PLAYER_CARD_CODES`）。
-  const cardPool = UPGRADE_PLAYER_CARD_CODES
-    .map((code) => ALL_CARDS[code]).filter(Boolean).map((c) => ({
+  const describeCard = c => ({
     code: c.code, name: c.nameZh, nameEn: c.name, klass: c.klass, type: c.type,
     pack: c.pack || null, campaignCode: c.campaignCode || null,
     cost: c.cost, xp: c.xp ?? 0, icons: c.icons || {}, slot: c.slot || null, slots: c.slots || [],
@@ -752,11 +757,15 @@ export function deckBuilderData() {
     ...(registeredEntry(c.code)?.deckConstruction ? { deckConstruction: registeredEntry(c.code).deckConstruction } : {}),
     ...(registeredEntry(c.code)?.campaignDeck?.startingExperience
       ? { startingExperience: registeredEntry(c.code).campaignDeck.startingExperience } : {}),
-    ...(!EXPANDED_PLAYER_CODE_SET.has(c.code) ? { upgradeOnly: true } : {}),
+    ...(registeredEntry(c.code)?.flags?.purchaseAtCreationOnly
+      ? { creationReward: true }
+      : !EXPANDED_PLAYER_CODE_SET.has(c.code) ? { upgradeOnly: true } : {}),
     doubleSided: !!c.doubleSided, subtype: c.subtype || null,
-  }))
+  })
 
-  return { investigators, cardPool, size: DECK_SIZE_DEFAULT }
+  const cardPool = UPGRADE_PLAYER_CARD_CODES.map(code => ALL_CARDS[code]).filter(Boolean).map(describeCard)
+  const creationRewards = [describeCard(ALL_CARDS[COLLECTOR_CODE])]
+  return { investigators, cardPool, creationRewards, size: DECK_SIZE_DEFAULT }
 }
 
 // ---------------------------------------------------------------------------

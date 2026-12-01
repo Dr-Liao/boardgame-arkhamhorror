@@ -3,6 +3,26 @@
   "playlists": {
     "common": {
       "tracks": [
+        "tskNightOnTheDocksSax",
+        "tskNoGoodLayabout",
+        "tskTabuk",
+        "tskDesertCity",
+        "tskTangoDeManzana",
+        "tskBassWalker",
+        "tskIntrepid",
+        "tskDhaka",
+        "tskNoFrillsComparsa",
+        "tskNoFrillsSalsa",
+        "tskNorthernGlade",
+        "tskLongNoteFour",
+        "tskNilesBlues",
+        "tskKillers",
+        "tskGhostpocalypse6CrossingTheThreshold",
+        "tskTrepidation",
+        "tskGhostpocalypse1Departure",
+        "tskNightmareMachine",
+        "tskNightVigil",
+        "tskMovementProposition",
         "eoteDespairAndTriumph",
         "eoteMoorland",
         "eoteSpacialWinds",
@@ -119,26 +139,6 @@
         "tdeDreamsBecomeReal",
         "tdeSpiderEyes",
         "tdeSoporific",
-        "tskNightOnTheDocksSax",
-        "tskNoGoodLayabout",
-        "tskTabuk",
-        "tskDesertCity",
-        "tskTangoDeManzana",
-        "tskBassWalker",
-        "tskIntrepid",
-        "tskDhaka",
-        "tskNoFrillsComparsa",
-        "tskNoFrillsSalsa",
-        "tskNorthernGlade",
-        "tskLongNoteFour",
-        "tskNilesBlues",
-        "tskKillers",
-        "tskGhostpocalypse6CrossingTheThreshold",
-        "tskTrepidation",
-        "tskGhostpocalypse1Departure",
-        "tskNightmareMachine",
-        "tskNightVigil",
-        "tskMovementProposition",
         "fhvFirefliesAndStardust",
         "fhvAlmostBliss",
         "fhvEternalTerminal",
@@ -182,98 +182,124 @@
         "tdcDisquiet",
         "tdcDarkDance",
         "tdcUnlight",
-        "tdcColossus"
+        "tdcColossus",
+        "boaFirePrelude",
+        "boaConstance",
+        "boaNightOnTheDocksTrumpet",
+        "boaSpyGlass",
+        "boaThePyre",
+        "boaFinalCount",
+        "cobScpX6xHopes",
+        "cobRedletter",
+        "cobIndustrialCinematic",
+        "cobGiantWyrm",
+        "cobGrandDarkWaltzAllegro",
+        "cobNerves"
       ],
       "includeCustom": true
     },
-    "nightOfTheZealot": {
+    "theFeastOfHemlockVale": {
       "tracks": [
-        "darkestChild",
-        "comePlayWithMe",
-        "longNoteOne",
-        "darkWalk",
-        "onTheGround",
-        "chasePulse",
-        "ritual",
-        "theVoices",
-        "gatheringDarkness"
-      ],
-      "includeCustom": true
-    },
-    "thePathToCarcosa": {
-      "tracks": [
-        "eveningOfChaos",
-        "comePlayWithMe",
-        "darkestChild",
-        "danseMacabre",
-        "ghostProcessional",
-        "ossuaryOneBeginning",
-        "echoesOfTime",
-        "longNoteOne",
-        "decay",
-        "longNoteTwo",
-        "theDread",
-        "rightBehindYou",
-        "dancesAndDames",
-        "onTheGround",
-        "darkWalk",
-        "ossuarySixAir",
-        "ossuaryTwoTurn",
-        "longNoteThree",
-        "shadowlandsAntechamber",
-        "shadowlandsFourBreath",
-        "lightlessDawn",
-        "ossuarySevenResolve",
-        "shadowlandsSevenCodex"
-      ],
-      "includeCustom": true
-    },
-    "theDunwichLegacy": {
-      "tracks": [
-        "echoesOfTime",
-        "rightBehindYou",
-        "unseenHorrors",
-        "deadlyRoulette",
-        "iKnewAGuy",
-        "dancesAndDames",
-        "theDread",
-        "decay",
-        "longNoteThree",
-        "chasePulse",
-        "nightBreak",
-        "wretchedDestroyer",
-        "ritual",
-        "ossuaryTwoTurn",
-        "ghostProcessional",
-        "lightlessDawn",
-        "shadowlandsFourBreath",
-        "gatheringDarkness",
-        "shadowlandsSevenCodex",
-        "shadowlandsAntechamber",
-        "ossuarySevenResolve",
-        "longNoteTwo"
-      ],
-      "includeCustom": true
-    },
-    "theForgottenAge": {
-      "tracks": [
-        "magicForest",
-        "shamanistic",
-        "lostFrontier",
-        "invariance",
+        "fhvFirefliesAndStardust",
+        "fhvAlmostBliss",
+        "eoteEveningFallHarp",
+        "fhvEternalTerminal",
+        "fhvIronHorseDistressed",
         "enterTheMaze",
-        "ancientRite",
+        "fhvTheHouseOfLeaves",
+        "fhvGhostStory",
+        "tcuThisHouse",
+        "fhvWillowAndTheLight",
+        "fhvCrowdHammer",
+        "tcuMystOnTheMoor",
+        "fhvSkyeCuillin",
+        "fhvThunderbird",
+        "lostFrontier",
+        "fhvWaterPrelude",
+        "fhvTenebrousBrothersCarnivalMermaid",
+        "ticDeepHaze",
+        "fhvFolkRound",
+        "fhvZombieChase",
+        "magicForest",
+        "fhvRainsWillFall",
+        "fhvFeatherWaltz",
+        "eoteLostTime",
+        "fhvSouthernGothic",
+        "fhvHidingYourReality",
+        "ticClashDefiant",
+        "fhvAscendingTheVale",
+        "fhvCattails",
+        "tdeDreamsBecomeReal",
+        "fhvDuetMusette",
+        "fhvAncientMysteryWaltzAllegro",
+        "ritual",
+        "fhvVanes",
+        "fhvMagistar",
+        "eoteBlackVortex"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys": {
+      "tracks": [
+        "tskNightOnTheDocksSax",
+        "tskNoGoodLayabout",
+        "darkWalk",
+        "tskTabuk",
+        "tskDesertCity",
+        "ticOppressiveGloom",
+        "tskTangoDeManzana",
+        "tskBassWalker",
+        "chasePulse",
+        "tskIntrepid",
+        "tskDhaka",
         "penumbra",
-        "gloomHorizon",
-        "staticMotion",
-        "orion300xb",
-        "digitalBark",
+        "tskNoFrillsComparsa",
+        "tskNoFrillsSalsa",
+        "eveningOfChaos",
+        "tskNorthernGlade",
+        "tskLongNoteFour",
+        "tdeFrozenStar",
+        "tskNilesBlues",
+        "tskKillers",
+        "ticClashDefiant",
+        "tskGhostpocalypse6CrossingTheThreshold",
+        "tskTrepidation",
+        "tcuAnguish",
+        "tskGhostpocalypse1Departure",
+        "tskNightmareMachine",
+        "tcuSymmetry",
+        "tskNightVigil",
+        "tskMovementProposition",
+        "tcuFinalBattleOfTheDarkWizards"
+      ],
+      "includeCustom": true
+    },
+    "edgeOfTheEarth": {
+      "tracks": [
+        "eoteDespairAndTriumph",
+        "eoteMoorland",
+        "tdeFrozenStar",
+        "eoteSpacialWinds",
+        "eoteInexorable",
+        "ticIceDemon",
+        "eoteDayOfChaos",
+        "eoteDarkeningDevelopments",
+        "ticStormfront",
+        "eoteEveningFallHarp",
+        "eoteLostTime",
+        "tdeDreamlike",
+        "eoteCrossingTheChasm",
+        "eoteLongRoadAheadB",
+        "lostFrontier",
+        "eoteSpacialHarvest",
+        "eoteShadowlands3Machine",
         "truthInTheStones",
-        "rites",
-        "controlledChaos",
-        "interloper",
-        "thunderDreams",
-        "itIsLost"
+        "eoteScpX2xUnseenPresence",
+        "eoteScpX4xMindLeech",
+        "orion300xb",
+        "eoteBlackVortex",
+        "eoteTheComplex",
+        "thunderDreams"
       ],
       "includeCustom": true
     },
@@ -306,6 +332,97 @@
         "tcuOssuary3Words",
         "tcuSymmetry",
         "tcuShadowlands6ThePit"
+      ],
+      "includeCustom": true
+    },
+    "theForgottenAge": {
+      "tracks": [
+        "magicForest",
+        "shamanistic",
+        "lostFrontier",
+        "invariance",
+        "enterTheMaze",
+        "ancientRite",
+        "penumbra",
+        "gloomHorizon",
+        "staticMotion",
+        "orion300xb",
+        "digitalBark",
+        "truthInTheStones",
+        "rites",
+        "controlledChaos",
+        "interloper",
+        "thunderDreams",
+        "itIsLost"
+      ],
+      "includeCustom": true
+    },
+    "nightOfTheZealot": {
+      "tracks": [
+        "darkestChild",
+        "comePlayWithMe",
+        "longNoteOne",
+        "darkWalk",
+        "onTheGround",
+        "chasePulse",
+        "ritual",
+        "theVoices",
+        "gatheringDarkness"
+      ],
+      "includeCustom": true
+    },
+    "theDunwichLegacy": {
+      "tracks": [
+        "echoesOfTime",
+        "rightBehindYou",
+        "unseenHorrors",
+        "deadlyRoulette",
+        "iKnewAGuy",
+        "dancesAndDames",
+        "theDread",
+        "decay",
+        "longNoteThree",
+        "chasePulse",
+        "nightBreak",
+        "wretchedDestroyer",
+        "ritual",
+        "ossuaryTwoTurn",
+        "ghostProcessional",
+        "lightlessDawn",
+        "shadowlandsFourBreath",
+        "gatheringDarkness",
+        "shadowlandsSevenCodex",
+        "shadowlandsAntechamber",
+        "ossuarySevenResolve",
+        "longNoteTwo"
+      ],
+      "includeCustom": true
+    },
+    "thePathToCarcosa": {
+      "tracks": [
+        "eveningOfChaos",
+        "comePlayWithMe",
+        "darkestChild",
+        "danseMacabre",
+        "ghostProcessional",
+        "ossuaryOneBeginning",
+        "echoesOfTime",
+        "longNoteOne",
+        "decay",
+        "longNoteTwo",
+        "theDread",
+        "rightBehindYou",
+        "dancesAndDames",
+        "onTheGround",
+        "darkWalk",
+        "ossuarySixAir",
+        "ossuaryTwoTurn",
+        "longNoteThree",
+        "shadowlandsAntechamber",
+        "shadowlandsFourBreath",
+        "lightlessDawn",
+        "ossuarySevenResolve",
+        "shadowlandsSevenCodex"
       ],
       "includeCustom": true
     },
@@ -359,32 +476,526 @@
       ],
       "includeCustom": true
     },
-    "edgeOfTheEarth": {
+    "theDrownedCity": {
       "tracks": [
-        "eoteDespairAndTriumph",
-        "eoteMoorland",
-        "tdeFrozenStar",
-        "eoteSpacialWinds",
-        "eoteInexorable",
-        "ticIceDemon",
+        "tdcCoolVibes",
+        "tskNightOnTheDocksSax",
+        "tdcSmokingGun",
+        "tdcDeepNoise",
+        "ticTheDescent",
+        "tdcDrumsOfTheDeep",
+        "tdcWithTheSea",
+        "tdcAftermath",
+        "ticDeepHaze",
+        "tdcSimplex",
+        "eoteScpX2xUnseenPresence",
+        "tdcSatiate",
+        "tdcCheeZeeCavesV2",
+        "tcuInnerSanctum",
+        "tdcTheChamber",
+        "tdcVulcan",
+        "tcuHiddenWonders",
+        "tdcDragonAndToast",
+        "tdcRiverOfIo",
+        "eoteCrossingTheChasm",
+        "tdcUndaunted",
+        "tdcHallsOfTheUndead",
+        "tcuPhantasm",
+        "tdcTheSecondComingInstrumental",
+        "tdcDisquiet",
+        "tdcDarkDance",
         "eoteDayOfChaos",
-        "eoteDarkeningDevelopments",
-        "ticStormfront",
-        "eoteEveningFallHarp",
+        "tdcUnlight",
+        "tdcColossus",
+        "eoteDespairAndTriumph"
+      ],
+      "includeCustom": true
+    },
+    "brethrenOfAsh": {
+      "tracks": [
+        "boaFirePrelude",
+        "boaConstance",
+        "controlledChaos",
+        "boaNightOnTheDocksTrumpet",
+        "boaSpyGlass",
+        "darkWalk",
+        "boaThePyre",
+        "boaFinalCount",
+        "enterTheMaze"
+      ],
+      "includeCustom": true
+    },
+    "childrenOfBlood": {
+      "tracks": [
+        "cobScpX6xHopes",
+        "cobRedletter",
+        "ticDarkFog",
+        "cobIndustrialCinematic",
+        "cobGiantWyrm",
+        "eoteShadowlands3Machine",
+        "cobGrandDarkWaltzAllegro",
+        "cobNerves",
+        "gatheringDarkness"
+      ],
+      "includeCustom": true
+    },
+    "returnToNightOfTheZealot": {
+      "tracks": [
+        "darkestChild",
+        "comePlayWithMe",
+        "longNoteOne",
+        "darkWalk",
+        "onTheGround",
+        "chasePulse",
+        "ritual",
+        "theVoices",
+        "gatheringDarkness"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheDunwichLegacy": {
+      "tracks": [
+        "echoesOfTime",
+        "rightBehindYou",
+        "unseenHorrors",
+        "deadlyRoulette",
+        "iKnewAGuy",
+        "dancesAndDames",
+        "theDread",
+        "decay",
+        "longNoteThree",
+        "chasePulse",
+        "nightBreak",
+        "wretchedDestroyer",
+        "ritual",
+        "ossuaryTwoTurn",
+        "ghostProcessional",
+        "lightlessDawn",
+        "shadowlandsFourBreath",
+        "gatheringDarkness",
+        "shadowlandsSevenCodex",
+        "shadowlandsAntechamber",
+        "ossuarySevenResolve",
+        "longNoteTwo"
+      ],
+      "includeCustom": true
+    },
+    "returnToThePathToCarcosa": {
+      "tracks": [
+        "eveningOfChaos",
+        "comePlayWithMe",
+        "darkestChild",
+        "danseMacabre",
+        "ghostProcessional",
+        "ossuaryOneBeginning",
+        "echoesOfTime",
+        "longNoteOne",
+        "decay",
+        "longNoteTwo",
+        "theDread",
+        "rightBehindYou",
+        "dancesAndDames",
+        "onTheGround",
+        "darkWalk",
+        "ossuarySixAir",
+        "ossuaryTwoTurn",
+        "longNoteThree",
+        "shadowlandsAntechamber",
+        "shadowlandsFourBreath",
+        "lightlessDawn",
+        "ossuarySevenResolve",
+        "shadowlandsSevenCodex"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge": {
+      "tracks": [
+        "magicForest",
+        "shamanistic",
+        "lostFrontier",
+        "invariance",
+        "enterTheMaze",
+        "ancientRite",
+        "penumbra",
+        "gloomHorizon",
+        "staticMotion",
+        "orion300xb",
+        "digitalBark",
+        "truthInTheStones",
+        "rites",
+        "controlledChaos",
+        "interloper",
+        "thunderDreams",
+        "itIsLost"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone": {
+      "tracks": [
+        "tcuVanishing",
+        "tcuEveningFallPiano",
+        "tcuThisHouse",
+        "tcuBabaYaga",
+        "tcuMystOnTheMoor",
+        "tcuSpellbound",
+        "tcuScpX5xOuterThoughts",
+        "tcuOssuary4Animate",
+        "tcuPhantasm",
+        "tcuMetaphysik",
+        "tcuCrypto",
+        "tcuInnerSanctum",
+        "tcuOssuary5Rest",
+        "tcuAnguish",
+        "tcuLandOfTheDead",
+        "tcuHiddenPast",
+        "tcuHiddenWonders",
+        "tcuMysticForce",
+        "tcuShadowlands1Horizon",
+        "tcuShadowlands2Bridge",
+        "tcuFinalBattleOfTheDarkWizards",
+        "tcuTheEscalation",
+        "tcuDarkling",
+        "tcuVolatileReaction",
+        "tcuOssuary3Words",
+        "tcuSymmetry",
+        "tcuShadowlands6ThePit"
+      ],
+      "includeCustom": true
+    },
+    "curseOfTheRougarou": {
+      "tracks": [
+        "ticDarkFog",
+        "fhvWaterPrelude",
+        "unseenHorrors"
+      ],
+      "includeCustom": true
+    },
+    "carnevaleOfHorrors": {
+      "tracks": [
+        "fhvDuetMusette",
+        "danseMacabre",
+        "eveningOfChaos"
+      ],
+      "includeCustom": true
+    },
+    "murderAtTheExcelsiorHotel": {
+      "tracks": [
+        "dancesAndDames",
+        "ticDistantTension",
+        "rightBehindYou"
+      ],
+      "includeCustom": true
+    },
+    "readOrDie": {
+      "tracks": [
+        "echoesOfTime",
+        "decay",
+        "unseenHorrors"
+      ],
+      "includeCustom": true
+    },
+    "allOrNothing": {
+      "tracks": [
+        "deadlyRoulette",
+        "iKnewAGuy",
+        "chasePulse"
+      ],
+      "includeCustom": true
+    },
+    "badBlood": {
+      "tracks": [
         "eoteLostTime",
         "tdeDreamlike",
-        "eoteCrossingTheChasm",
-        "eoteLongRoadAheadB",
-        "lostFrontier",
-        "eoteSpacialHarvest",
-        "eoteShadowlands3Machine",
-        "truthInTheStones",
+        "ancientRite"
+      ],
+      "includeCustom": true
+    },
+    "byTheBook": {
+      "tracks": [
+        "darkWalk",
+        "onTheGround",
+        "theVoices"
+      ],
+      "includeCustom": true
+    },
+    "theBlobThatAteEverything": {
+      "tracks": [
+        "ticDistantTension",
         "eoteScpX2xUnseenPresence",
-        "eoteScpX4xMindLeech",
-        "orion300xb",
-        "eoteBlackVortex",
+        "controlledChaos",
         "eoteTheComplex",
-        "thunderDreams"
+        "eoteScpX4xMindLeech",
+        "eoteDayOfChaos"
+      ],
+      "includeCustom": true
+    },
+    "guardiansOfTheAbyss": {
+      "tracks": [
+        "tskTabuk",
+        "tskDesertCity",
+        "ritual",
+        "ancientRite",
+        "enterTheMaze",
+        "eoteBlackVortex"
+      ],
+      "includeCustom": true
+    },
+    "warOfTheOuterGods": {
+      "tracks": [
+        "gatheringDarkness",
+        "thunderDreams",
+        "wretchedDestroyer"
+      ],
+      "includeCustom": true
+    },
+    "theLabyrinthsOfLunacy": {
+      "tracks": [
+        "eoteShadowlands3Machine",
+        "enterTheMaze",
+        "ticClashDefiant"
+      ],
+      "includeCustom": true
+    },
+    "machinationsThroughTime": {
+      "tracks": [
+        "echoesOfTime",
+        "staticMotion",
+        "orion300xb"
+      ],
+      "includeCustom": true
+    },
+    "laidToRest": {
+      "tracks": [
+        "ghostProcessional",
+        "tcuOssuary5Rest",
+        "tcuLandOfTheDead"
+      ],
+      "includeCustom": true
+    },
+    "enthrallingEncore": {
+      "tracks": [
+        "eveningOfChaos",
+        "fhvAncientMysteryWaltzAllegro",
+        "ossuaryOneBeginning"
+      ],
+      "includeCustom": true
+    },
+    "redTideRising": {
+      "tracks": [
+        "ticNightOfChaos",
+        "ticAwkwardMeeting",
+        "chasePulse"
+      ],
+      "includeCustom": true
+    },
+    "relicsOfThePast": {
+      "tracks": [
+        "magicForest",
+        "truthInTheStones",
+        "ancientRite"
+      ],
+      "includeCustom": true
+    },
+    "fortuneAndFolly": {
+      "tracks": [
+        "deadlyRoulette",
+        "iKnewAGuy",
+        "dancesAndDames",
+        "chasePulse",
+        "ticHitman",
+        "eveningOfChaos"
+      ],
+      "includeCustom": true
+    },
+    "theMidwinterGala": {
+      "tracks": [
+        "danseMacabre",
+        "fhvDuetMusette",
+        "tcuThisHouse"
+      ],
+      "includeCustom": true
+    },
+    "filmFatale": {
+      "tracks": [
+        "tskNightOnTheDocksSax",
+        "eoteTheComplex",
+        "controlledChaos"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/welcomeToHemlockVale": {
+      "tracks": [
+        "fhvFirefliesAndStardust",
+        "fhvAlmostBliss",
+        "eoteEveningFallHarp"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/writtenInRock": {
+      "tracks": [
+        "fhvEternalTerminal",
+        "fhvIronHorseDistressed",
+        "enterTheMaze"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/hemlockHouse": {
+      "tracks": [
+        "fhvTheHouseOfLeaves",
+        "fhvGhostStory",
+        "tcuThisHouse"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/theSilentHeath": {
+      "tracks": [
+        "fhvWillowAndTheLight",
+        "fhvCrowdHammer",
+        "tcuMystOnTheMoor"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/theLostSister": {
+      "tracks": [
+        "fhvSkyeCuillin",
+        "fhvThunderbird",
+        "lostFrontier"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/theThingInTheDepths": {
+      "tracks": [
+        "fhvWaterPrelude",
+        "fhvTenebrousBrothersCarnivalMermaid",
+        "ticDeepHaze"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/theTwistedHollow": {
+      "tracks": [
+        "fhvFolkRound",
+        "fhvZombieChase",
+        "magicForest"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/dawnOfTheSecondDay": {
+      "tracks": [
+        "fhvRainsWillFall",
+        "fhvFeatherWaltz",
+        "eoteLostTime"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/theLongestNight": {
+      "tracks": [
+        "fhvSouthernGothic",
+        "fhvHidingYourReality",
+        "ticClashDefiant"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/dawnOfTheFinalDay": {
+      "tracks": [
+        "fhvAscendingTheVale",
+        "fhvCattails",
+        "tdeDreamsBecomeReal"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/preludeTheFinalEvening": {
+      "tracks": [
+        "fhvDuetMusette",
+        "fhvAncientMysteryWaltzAllegro",
+        "ritual"
+      ],
+      "includeCustom": true
+    },
+    "theFeastOfHemlockVale/fateOfTheVale": {
+      "tracks": [
+        "fhvVanes",
+        "fhvMagistar",
+        "eoteBlackVortex"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/riddlesAndRain": {
+      "tracks": [
+        "tskNightOnTheDocksSax",
+        "tskNoGoodLayabout",
+        "darkWalk"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/deadHeat": {
+      "tracks": [
+        "tskTabuk",
+        "tskDesertCity",
+        "ticOppressiveGloom"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/sanguineShadows": {
+      "tracks": [
+        "tskTangoDeManzana",
+        "tskBassWalker",
+        "chasePulse"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/dealingsInTheDark": {
+      "tracks": [
+        "tskIntrepid",
+        "tskDhaka",
+        "penumbra"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/dancingMad": {
+      "tracks": [
+        "tskNoFrillsComparsa",
+        "tskNoFrillsSalsa",
+        "eveningOfChaos"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/onThinIce": {
+      "tracks": [
+        "tskNorthernGlade",
+        "tskLongNoteFour",
+        "tdeFrozenStar"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/dogsOfWar": {
+      "tracks": [
+        "tskNilesBlues",
+        "tskKillers",
+        "ticClashDefiant"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/shadesOfSuffering": {
+      "tracks": [
+        "tskGhostpocalypse6CrossingTheThreshold",
+        "tskTrepidation",
+        "tcuAnguish"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/withoutATrace": {
+      "tracks": [
+        "tskGhostpocalypse1Departure",
+        "tskNightmareMachine",
+        "tcuSymmetry"
+      ],
+      "includeCustom": true
+    },
+    "theScarletKeys/congressOfTheKeys": {
+      "tracks": [
+        "tskNightVigil",
+        "tskMovementProposition",
+        "tcuFinalBattleOfTheDarkWizards"
       ],
       "includeCustom": true
     },
@@ -880,293 +1491,6 @@
       ],
       "includeCustom": true
     },
-    "theScarletKeys": {
-      "tracks": [
-        "tskNightOnTheDocksSax",
-        "tskNoGoodLayabout",
-        "darkWalk",
-        "tskTabuk",
-        "tskDesertCity",
-        "ticOppressiveGloom",
-        "tskTangoDeManzana",
-        "tskBassWalker",
-        "chasePulse",
-        "tskIntrepid",
-        "tskDhaka",
-        "penumbra",
-        "tskNoFrillsComparsa",
-        "tskNoFrillsSalsa",
-        "eveningOfChaos",
-        "tskNorthernGlade",
-        "tskLongNoteFour",
-        "tdeFrozenStar",
-        "tskNilesBlues",
-        "tskKillers",
-        "ticClashDefiant",
-        "tskGhostpocalypse6CrossingTheThreshold",
-        "tskTrepidation",
-        "tcuAnguish",
-        "tskGhostpocalypse1Departure",
-        "tskNightmareMachine",
-        "tcuSymmetry",
-        "tskNightVigil",
-        "tskMovementProposition",
-        "tcuFinalBattleOfTheDarkWizards"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/riddlesAndRain": {
-      "tracks": [
-        "tskNightOnTheDocksSax",
-        "tskNoGoodLayabout",
-        "darkWalk"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/deadHeat": {
-      "tracks": [
-        "tskTabuk",
-        "tskDesertCity",
-        "ticOppressiveGloom"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/sanguineShadows": {
-      "tracks": [
-        "tskTangoDeManzana",
-        "tskBassWalker",
-        "chasePulse"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/dealingsInTheDark": {
-      "tracks": [
-        "tskIntrepid",
-        "tskDhaka",
-        "penumbra"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/dancingMad": {
-      "tracks": [
-        "tskNoFrillsComparsa",
-        "tskNoFrillsSalsa",
-        "eveningOfChaos"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/onThinIce": {
-      "tracks": [
-        "tskNorthernGlade",
-        "tskLongNoteFour",
-        "tdeFrozenStar"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/dogsOfWar": {
-      "tracks": [
-        "tskNilesBlues",
-        "tskKillers",
-        "ticClashDefiant"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/shadesOfSuffering": {
-      "tracks": [
-        "tskGhostpocalypse6CrossingTheThreshold",
-        "tskTrepidation",
-        "tcuAnguish"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/withoutATrace": {
-      "tracks": [
-        "tskGhostpocalypse1Departure",
-        "tskNightmareMachine",
-        "tcuSymmetry"
-      ],
-      "includeCustom": true
-    },
-    "theScarletKeys/congressOfTheKeys": {
-      "tracks": [
-        "tskNightVigil",
-        "tskMovementProposition",
-        "tcuFinalBattleOfTheDarkWizards"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale": {
-      "tracks": [
-        "fhvFirefliesAndStardust",
-        "fhvAlmostBliss",
-        "eoteEveningFallHarp",
-        "fhvEternalTerminal",
-        "fhvIronHorseDistressed",
-        "enterTheMaze",
-        "fhvTheHouseOfLeaves",
-        "fhvGhostStory",
-        "tcuThisHouse",
-        "fhvWillowAndTheLight",
-        "fhvCrowdHammer",
-        "tcuMystOnTheMoor",
-        "fhvSkyeCuillin",
-        "fhvThunderbird",
-        "lostFrontier",
-        "fhvWaterPrelude",
-        "fhvTenebrousBrothersCarnivalMermaid",
-        "ticDeepHaze",
-        "fhvFolkRound",
-        "fhvZombieChase",
-        "magicForest",
-        "fhvRainsWillFall",
-        "fhvFeatherWaltz",
-        "eoteLostTime",
-        "fhvSouthernGothic",
-        "fhvHidingYourReality",
-        "ticClashDefiant",
-        "fhvAscendingTheVale",
-        "fhvCattails",
-        "tdeDreamsBecomeReal",
-        "fhvDuetMusette",
-        "fhvAncientMysteryWaltzAllegro",
-        "ritual",
-        "fhvVanes",
-        "fhvMagistar",
-        "eoteBlackVortex"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/welcomeToHemlockVale": {
-      "tracks": [
-        "fhvFirefliesAndStardust",
-        "fhvAlmostBliss",
-        "eoteEveningFallHarp"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/writtenInRock": {
-      "tracks": [
-        "fhvEternalTerminal",
-        "fhvIronHorseDistressed",
-        "enterTheMaze"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/hemlockHouse": {
-      "tracks": [
-        "fhvTheHouseOfLeaves",
-        "fhvGhostStory",
-        "tcuThisHouse"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/theSilentHeath": {
-      "tracks": [
-        "fhvWillowAndTheLight",
-        "fhvCrowdHammer",
-        "tcuMystOnTheMoor"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/theLostSister": {
-      "tracks": [
-        "fhvSkyeCuillin",
-        "fhvThunderbird",
-        "lostFrontier"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/theThingInTheDepths": {
-      "tracks": [
-        "fhvWaterPrelude",
-        "fhvTenebrousBrothersCarnivalMermaid",
-        "ticDeepHaze"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/theTwistedHollow": {
-      "tracks": [
-        "fhvFolkRound",
-        "fhvZombieChase",
-        "magicForest"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/dawnOfTheSecondDay": {
-      "tracks": [
-        "fhvRainsWillFall",
-        "fhvFeatherWaltz",
-        "eoteLostTime"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/theLongestNight": {
-      "tracks": [
-        "fhvSouthernGothic",
-        "fhvHidingYourReality",
-        "ticClashDefiant"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/dawnOfTheFinalDay": {
-      "tracks": [
-        "fhvAscendingTheVale",
-        "fhvCattails",
-        "tdeDreamsBecomeReal"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/preludeTheFinalEvening": {
-      "tracks": [
-        "fhvDuetMusette",
-        "fhvAncientMysteryWaltzAllegro",
-        "ritual"
-      ],
-      "includeCustom": true
-    },
-    "theFeastOfHemlockVale/fateOfTheVale": {
-      "tracks": [
-        "fhvVanes",
-        "fhvMagistar",
-        "eoteBlackVortex"
-      ],
-      "includeCustom": true
-    },
-    "theDrownedCity": {
-      "tracks": [
-        "tdcCoolVibes",
-        "tskNightOnTheDocksSax",
-        "tdcSmokingGun",
-        "tdcDeepNoise",
-        "ticTheDescent",
-        "tdcDrumsOfTheDeep",
-        "tdcWithTheSea",
-        "tdcAftermath",
-        "ticDeepHaze",
-        "tdcSimplex",
-        "eoteScpX2xUnseenPresence",
-        "tdcSatiate",
-        "tdcCheeZeeCavesV2",
-        "tcuInnerSanctum",
-        "tdcTheChamber",
-        "tdcVulcan",
-        "tcuHiddenWonders",
-        "tdcDragonAndToast",
-        "tdcRiverOfIo",
-        "eoteCrossingTheChasm",
-        "tdcUndaunted",
-        "tdcHallsOfTheUndead",
-        "tcuPhantasm",
-        "tdcTheSecondComingInstrumental",
-        "tdcDisquiet",
-        "tdcDarkDance",
-        "eoteDayOfChaos",
-        "tdcUnlight",
-        "tdcColossus",
-        "eoteDespairAndTriumph"
-      ],
-      "includeCustom": true
-    },
     "theDrownedCity/oneLastJob": {
       "tracks": [
         "tdcCoolVibes",
@@ -1247,206 +1571,51 @@
       ],
       "includeCustom": true
     },
-    "returnToNightOfTheZealot": {
+    "brethrenOfAsh/spreadingFlames": {
       "tracks": [
-        "darkestChild",
-        "comePlayWithMe",
-        "longNoteOne",
-        "darkWalk",
-        "onTheGround",
-        "chasePulse",
-        "ritual",
-        "theVoices",
+        "boaFirePrelude",
+        "boaConstance",
+        "controlledChaos"
+      ],
+      "includeCustom": true
+    },
+    "brethrenOfAsh/smokeAndMirrors": {
+      "tracks": [
+        "boaNightOnTheDocksTrumpet",
+        "boaSpyGlass",
+        "darkWalk"
+      ],
+      "includeCustom": true
+    },
+    "brethrenOfAsh/queenOfAsh": {
+      "tracks": [
+        "boaThePyre",
+        "boaFinalCount",
+        "enterTheMaze"
+      ],
+      "includeCustom": true
+    },
+    "childrenOfBlood/riverOfBlood": {
+      "tracks": [
+        "cobScpX6xHopes",
+        "cobRedletter",
+        "ticDarkFog"
+      ],
+      "includeCustom": true
+    },
+    "childrenOfBlood/newHorizons": {
+      "tracks": [
+        "cobIndustrialCinematic",
+        "cobGiantWyrm",
+        "eoteShadowlands3Machine"
+      ],
+      "includeCustom": true
+    },
+    "childrenOfBlood/bloodMoney": {
+      "tracks": [
+        "cobGrandDarkWaltzAllegro",
+        "cobNerves",
         "gatheringDarkness"
-      ],
-      "includeCustom": true
-    },
-    "returnToTheDunwichLegacy": {
-      "tracks": [
-        "echoesOfTime",
-        "rightBehindYou",
-        "unseenHorrors",
-        "deadlyRoulette",
-        "iKnewAGuy",
-        "dancesAndDames",
-        "theDread",
-        "decay",
-        "longNoteThree",
-        "chasePulse",
-        "nightBreak",
-        "wretchedDestroyer",
-        "ritual",
-        "ossuaryTwoTurn",
-        "ghostProcessional",
-        "lightlessDawn",
-        "shadowlandsFourBreath",
-        "gatheringDarkness",
-        "shadowlandsSevenCodex",
-        "shadowlandsAntechamber",
-        "ossuarySevenResolve",
-        "longNoteTwo"
-      ],
-      "includeCustom": true
-    },
-    "returnToThePathToCarcosa": {
-      "tracks": [
-        "eveningOfChaos",
-        "comePlayWithMe",
-        "darkestChild",
-        "danseMacabre",
-        "ghostProcessional",
-        "ossuaryOneBeginning",
-        "echoesOfTime",
-        "longNoteOne",
-        "decay",
-        "longNoteTwo",
-        "theDread",
-        "rightBehindYou",
-        "dancesAndDames",
-        "onTheGround",
-        "darkWalk",
-        "ossuarySixAir",
-        "ossuaryTwoTurn",
-        "longNoteThree",
-        "shadowlandsAntechamber",
-        "shadowlandsFourBreath",
-        "lightlessDawn",
-        "ossuarySevenResolve",
-        "shadowlandsSevenCodex"
-      ],
-      "includeCustom": true
-    },
-    "curseOfTheRougarou": {
-      "tracks": [
-        "ticDarkFog",
-        "fhvWaterPrelude",
-        "unseenHorrors"
-      ],
-      "includeCustom": true
-    },
-    "carnevaleOfHorrors": {
-      "tracks": [
-        "fhvDuetMusette",
-        "danseMacabre",
-        "eveningOfChaos"
-      ],
-      "includeCustom": true
-    },
-    "murderAtTheExcelsiorHotel": {
-      "tracks": [
-        "dancesAndDames",
-        "ticDistantTension",
-        "rightBehindYou"
-      ],
-      "includeCustom": true
-    },
-    "readOrDie": {
-      "tracks": [
-        "echoesOfTime",
-        "decay",
-        "unseenHorrors"
-      ],
-      "includeCustom": true
-    },
-    "allOrNothing": {
-      "tracks": [
-        "deadlyRoulette",
-        "iKnewAGuy",
-        "chasePulse"
-      ],
-      "includeCustom": true
-    },
-    "badBlood": {
-      "tracks": [
-        "eoteLostTime",
-        "tdeDreamlike",
-        "ancientRite"
-      ],
-      "includeCustom": true
-    },
-    "byTheBook": {
-      "tracks": [
-        "darkWalk",
-        "onTheGround",
-        "theVoices"
-      ],
-      "includeCustom": true
-    },
-    "theBlobThatAteEverything": {
-      "tracks": [
-        "ticDistantTension",
-        "eoteScpX2xUnseenPresence",
-        "controlledChaos",
-        "eoteTheComplex",
-        "eoteScpX4xMindLeech",
-        "eoteDayOfChaos"
-      ],
-      "includeCustom": true
-    },
-    "guardiansOfTheAbyss": {
-      "tracks": [
-        "tskTabuk",
-        "tskDesertCity",
-        "ritual",
-        "ancientRite",
-        "enterTheMaze",
-        "eoteBlackVortex"
-      ],
-      "includeCustom": true
-    },
-    "warOfTheOuterGods": {
-      "tracks": [
-        "gatheringDarkness",
-        "thunderDreams",
-        "wretchedDestroyer"
-      ],
-      "includeCustom": true
-    },
-    "theLabyrinthsOfLunacy": {
-      "tracks": [
-        "eoteShadowlands3Machine",
-        "enterTheMaze",
-        "ticClashDefiant"
-      ],
-      "includeCustom": true
-    },
-    "machinationsThroughTime": {
-      "tracks": [
-        "echoesOfTime",
-        "staticMotion",
-        "orion300xb"
-      ],
-      "includeCustom": true
-    },
-    "laidToRest": {
-      "tracks": [
-        "ghostProcessional",
-        "tcuOssuary5Rest",
-        "tcuLandOfTheDead"
-      ],
-      "includeCustom": true
-    },
-    "enthrallingEncore": {
-      "tracks": [
-        "eveningOfChaos",
-        "fhvAncientMysteryWaltzAllegro",
-        "ossuaryOneBeginning"
-      ],
-      "includeCustom": true
-    },
-    "redTideRising": {
-      "tracks": [
-        "ticNightOfChaos",
-        "ticAwkwardMeeting",
-        "chasePulse"
-      ],
-      "includeCustom": true
-    },
-    "relicsOfThePast": {
-      "tracks": [
-        "magicForest",
-        "truthInTheStones",
-        "ancientRite"
       ],
       "includeCustom": true
     },
@@ -1602,6 +1771,155 @@
       ],
       "includeCustom": true
     },
+    "returnToTheForgottenAge/returnToTheUntamedWilds": {
+      "tracks": [
+        "magicForest",
+        "shamanistic",
+        "lostFrontier"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToTheDoomOfEztli": {
+      "tracks": [
+        "invariance",
+        "enterTheMaze",
+        "ancientRite"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToThreadsOfFate": {
+      "tracks": [
+        "penumbra",
+        "gloomHorizon"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToTheBoundaryBeyond": {
+      "tracks": [
+        "staticMotion",
+        "orion300xb",
+        "digitalBark"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToHeartOfTheEldersPart1": {
+      "tracks": [
+        "truthInTheStones",
+        "magicForest"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToHeartOfTheEldersPart2": {
+      "tracks": [
+        "rites",
+        "ancientRite",
+        "enterTheMaze"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToTheCityOfArchives": {
+      "tracks": [
+        "orion300xb",
+        "digitalBark",
+        "staticMotion"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToTheDepthsOfYoth": {
+      "tracks": [
+        "controlledChaos",
+        "interloper"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToShatteredAeons": {
+      "tracks": [
+        "thunderDreams",
+        "interloper",
+        "itIsLost"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheForgottenAge/returnToTurnBackTime": {
+      "tracks": [
+        "truthInTheStones",
+        "itIsLost",
+        "lostFrontier"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToDisappearanceAtTheTwilightEstate": {
+      "tracks": [
+        "tcuVanishing",
+        "tcuEveningFallPiano",
+        "tcuThisHouse"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToTheWitchingHour": {
+      "tracks": [
+        "tcuBabaYaga",
+        "tcuMystOnTheMoor",
+        "tcuSpellbound"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToAtDeathsDoorstep": {
+      "tracks": [
+        "tcuScpX5xOuterThoughts",
+        "tcuOssuary4Animate",
+        "tcuPhantasm"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToTheSecretName": {
+      "tracks": [
+        "tcuMetaphysik",
+        "tcuCrypto",
+        "tcuInnerSanctum"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToTheWagesOfSin": {
+      "tracks": [
+        "tcuOssuary5Rest",
+        "tcuAnguish",
+        "tcuLandOfTheDead"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToForTheGreaterGood": {
+      "tracks": [
+        "tcuHiddenPast",
+        "tcuHiddenWonders",
+        "tcuMysticForce"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToUnionAndDisillusion": {
+      "tracks": [
+        "tcuShadowlands1Horizon",
+        "tcuShadowlands2Bridge",
+        "tcuFinalBattleOfTheDarkWizards"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToInTheClutchesOfChaos": {
+      "tracks": [
+        "tcuTheEscalation",
+        "tcuDarkling",
+        "tcuVolatileReaction"
+      ],
+      "includeCustom": true
+    },
+    "returnToTheCircleUndone/returnToBeforeTheBlackThrone": {
+      "tracks": [
+        "tcuOssuary3Words",
+        "tcuSymmetry",
+        "tcuShadowlands6ThePit"
+      ],
+      "includeCustom": true
+    },
     "curseOfTheRougarou/curseOfTheRougarou": {
       "tracks": [
         "ticDarkFog",
@@ -1743,6 +2061,38 @@
         "magicForest",
         "truthInTheStones",
         "ancientRite"
+      ],
+      "includeCustom": true
+    },
+    "fortuneAndFolly/fortuneAndFollyPartI": {
+      "tracks": [
+        "deadlyRoulette",
+        "iKnewAGuy",
+        "dancesAndDames"
+      ],
+      "includeCustom": true
+    },
+    "fortuneAndFolly/fortuneAndFollyPartII": {
+      "tracks": [
+        "chasePulse",
+        "ticHitman",
+        "eveningOfChaos"
+      ],
+      "includeCustom": true
+    },
+    "theMidwinterGala/theMidwinterGala": {
+      "tracks": [
+        "danseMacabre",
+        "fhvDuetMusette",
+        "tcuThisHouse"
+      ],
+      "includeCustom": true
+    },
+    "filmFatale/filmFatale": {
+      "tracks": [
+        "tskNightOnTheDocksSax",
+        "eoteTheComplex",
+        "controlledChaos"
       ],
       "includeCustom": true
     }

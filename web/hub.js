@@ -85,7 +85,11 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
     return s.state.campaignStory?.entries?.find(entry => entry.id === id)
   }
   const resultName = (s, result) => resultStory(s, result)?.resolutionTitle || outcomeName(result.resolution)
-  const nameOf = (g, code) => cardDisplayName(state.session?.state.cards?.[code]) || cardDisplayName(g.clientData?.deckBuilder?.cardPool.find(card => card.code === code)) || t('hub.cardFallback')
+  const nameOf = (g, code) => {
+    const builder = g.clientData?.deckBuilder
+    const card = builder?.cardPool.find(card => card.code === code) || builder?.creationRewards?.find(card => card.code === code)
+    return cardDisplayName(state.session?.state.cards?.[code]) || cardDisplayName(card) || t('hub.cardFallback')
+  }
   const art = (code, name) => tableArt(h, code, name, { unloadOffscreen: true })
   // 关卡内页面的插图必须带上已选关卡：不传 scenarioId 时只能拿到战役封面。
   const decor = (name, className = '', scenarioId = '') => {
@@ -482,8 +486,22 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
   }
   const deckInvestigator = (s, g) => {
     const seat = s?.state?.investigators?.[deckSeat(s)]
-    const builder = g?.clientData?.deckBuilder
-    return withOpeningExperience(configuredDeckInvestigator(builder?.investigators || [], seat?.code, seat?.investigatorBuild), s, builder?.cardPool)
+    const builder = scopedBuilder(s, g?.clientData?.deckBuilder)
+    const investigator = configuredDeckInvestigator(builder.investigators, seat?.code, seat?.investigatorBuild)
+    return withCreationRewards(withOpeningExperience(investigator, s, builder.cardPool), builder.cardPool)
+  }
+  function withCreationRewards(investigator, pool, codes = []) {
+    if (!investigator) return null
+    const rewards = pool.filter(card => card.creationReward && investigator.rules?.options
+      .some(rule => rule.not !== true && matchesCardRule(card, rule, investigator)))
+    if (!rewards.length) return investigator
+    const options = rewards.filter(card => codes.includes(card.code)).flatMap(card => card.deckConstruction?.options || [])
+    const additional = pool.filter(card => !card.upgradeOnly
+      && (card.xp || 0) * (card.exceptional ? 2 : 1) <= (investigator.startingXp || 0)
+      && options.some(rule => matchesCardRule(card, rule, investigator)))
+    return { ...investigator, allowedCards: [...new Set([
+      ...investigator.allowedCards, ...rewards.map(card => card.code), ...additional.map(card => card.code),
+    ])] }
   }
   function withOpeningExperience(inv, session, pool) {
     const campaign = session?.state?.campaign
@@ -502,14 +520,19 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
     return {
       ...builder,
       investigators: (builder?.investigators || []).filter(inv => cardAllowedByScope(inv.code, scope, cycle)),
-      cardPool: (builder?.cardPool || []).filter(card => cardAllowedByScope(card.code, scope, cycle)),
+      cardPool: [
+        ...(builder?.cardPool || []).filter(card => cardAllowedByScope(card.code, scope, cycle)),
+        ...(builder?.creationRewards || []).filter(card => s?.state?.creationRewardCodes?.includes(card.code)),
+      ],
     }
   }
   function importPlan(deck, s, g) {
     const builder = scopedBuilder(s, g?.clientData?.deckBuilder)
     const current = deckInvestigator(s, g)
     const config = deck.investigatorBuild || (current?.code === deck.investigatorCode ? current.investigatorBuild : null)
-    const investigator = withOpeningExperience(configuredDeckInvestigator(builder.investigators, deck.investigatorCode, config), s, builder.cardPool)
+    const investigator = withCreationRewards(withOpeningExperience(
+      configuredDeckInvestigator(builder.investigators, deck.investigatorCode, config), s, builder.cardPool),
+    builder.cardPool, (deck.entries || []).map(entry => entry.code))
     if (investigator) builder.investigators = builder.investigators.map(item => item.code === investigator.code ? investigator : item)
     return planArkhamDbImport(deck, { ...builder, currentCode: current?.code })
   }
@@ -526,7 +549,13 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
   // automatic build or a saved edit must become the next editing baseline.
   const deckDraftKey = (s, inv) => s ? JSON.stringify([s.sessionId, inv?.code,
     s.state.investigators[deckSeat(s)]?.investigatorBuild, [...(recordForSeat(s, deckSeat(s))?.deck || [])].sort()]) : ''
-  const savedDraft = (s, inv) => s ? (recordForSeat(s, deckSeat(s))?.deck || []).filter(code => inv?.allowedCards.includes(code)) : []
+  const savedDraft = (s, inv) => {
+    const deck = s ? recordForSeat(s, deckSeat(s))?.deck || [] : []
+    if (s?.state?.creationRewardCodes?.length) {
+      inv = withCreationRewards(inv, scopedBuilder(s, game()?.clientData?.deckBuilder).cardPool, deck)
+    }
+    return deck.filter(code => inv?.allowedCards.includes(code))
+  }
   const sameCards = (a, b) => a.length === b.length && [...a].sort().join() === [...b].sort().join()
   const ensureDeckDraft = (s, g) => {
     if (!s || !g) return []
@@ -2013,7 +2042,7 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
     const plan = deck.description ? importPlan(deck.description, s, g) : null
     const rawCodes = slotsToCodes(deck.slots)
     const codes = plan?.codes?.length ? plan.codes : rawCodes
-    const cardMap = new Map(builder.cardPool.map(card => [card.code, card]))
+    const cardMap = new Map([...builder.cardPool, ...(builder.creationRewards || [])].map(card => [card.code, card]))
     const counts = Object.fromEntries(Object.entries(deck.slots || {}).filter(([, count]) => Number(count) > 0))
     const cards = Object.keys(counts).map(code => cardMap.get(code) || {
       code,
@@ -2028,8 +2057,8 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
       out[type] = (out[type] || 0) + count
       return out
     }, {})
-    const size = investigator?.deckSize || investigator?.rules?.size || 30
-    const ready = !!plan?.ready && !plan.errors.length && codes.length === size
+    const size = investigator ? deckRules(investigator, codes, Object.fromEntries(cardMap)).size : 30
+    const ready = !!plan?.ready && !plan.errors.length && codes.filter(code => !cardMap.get(code)?.permanent).length === size
     const blocked = plan?.blocked?.length || 0
     const equipped = !!(s && current?.code === deck.investigator_code
       && (!deck.investigatorBuild || sameBuild(deck.investigatorBuild, current.investigatorBuild))
@@ -2487,13 +2516,13 @@ export function createHubUI({ h, api, render, state, startGame, loadSavedSession
     const cycle = campaignCycle(s.state.campaign?.id)
     const draft = state.arkhamDeckDraft ||= []
     if (inv?.rules) registerDeckRules(inv.code, inv.rules)
-    const fullPool = (g.clientData?.deckBuilder?.cardPool || []).map(card=>({...s.state.cards?.[card.code],...card}))
+    const fullPool = scopedBuilder(s, g.clientData?.deckBuilder).cardPool.map(card => ({ ...s.state.cards?.[card.code], ...card }))
     const cardMap = Object.fromEntries(fullPool.map(card => [card.code, card]))
     const rules = inv ? deckRules(inv,draft,cardMap) : null
     const startingExperience = [...new Set(draft)].reduce((sum, code) => sum + (cardMap[code]?.startingExperience || 0), inv?.startingXp || 0)
     const experienceCost = card => (card?.xp || 0) * (card?.exceptional ? 2 : 1)
     const experienceSpent = draft.reduce((sum, code) => sum + experienceCost(cardMap[code]), 0)
-    const pool = fullPool.filter(card => cardAllowedByScope(card.code, scope, cycle)
+    const pool = fullPool.filter(card => (card.creationReward || cardAllowedByScope(card.code, scope, cycle))
       && (inv?.allowedCards?.includes(card.code) || draft.includes(card.code)
         || (!card.upgradeOnly && experienceCost(card) <= startingExperience
           && rules?.options.some(rule => rule.not !== true && matchesCardRule(card, rule, inv)))))

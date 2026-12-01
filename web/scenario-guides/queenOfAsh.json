@@ -1,0 +1,164 @@
+{
+  "id": "queenOfAsh",
+  "campaignId": "brethrenOfAsh",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro1",
+          "title": "冒险 III：灰烬女王",
+          "text": "在维尔玛小餐馆，阿米蒂奇博士揭示了令人毛骨悚然的真相：灰烬同袍会并非单纯的阴谋组织，而是远古火焰女神「俄洛寇斯」的奴仆。潜在信徒身上会长出奇怪的淤青印记，而烈焰仆从正为今夜女王的辉煌重生搜罗祭品。按剧本难度往混乱袋永久加入额外符号标记（简单：1 个旧神；标准：1 个旧神与 1 个石碑；困难：1 个旧神、1 个石碑与 1 个骷髅；专家：1 个旧神、1 个石碑、1 个异教徒与 1 个骷髅）。"
+        },
+        {
+          "id": "introBranch",
+          "title": "深入下水道",
+          "text": "如果调查员发现了教派的藏身之处，搜查烈焰仆从的住处会找出带泥靴子、滨水区走私记录与烛光照亮的三张面孔，一切线索都直指阿卡姆下水道。否则你们需苦苦推演数小时才能锁定下水道，并在设置期间额外在密谋上放置 1 个毁灭标记。"
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "收齐以下遭遇组的所有卡牌：灰烬女王、灰烬朝圣者、宇宙恶魔、异教徒、着火了！、幻象、恶臭腐败、下水道、折磨。"
+        },
+        {
+          "id": "placeLocations",
+          "text": "将「地下水库」未揭示放置入场；将 5 张「下水道隧道」地点洗混后未揭示放置入场；将「下水道涵洞」放置入场，并将「水闸控制台」放在一边位于场外。每位调查员从「下水道涵洞」开始游戏。"
+        },
+        {
+          "id": "checkCampaignLog",
+          "text": "检查剧本日志：如果「调查员搜遍了阿卡姆寻找答案」，每位调查员开局带有 1 个线索；如果「调查员捅了篓子」，混洗灰烬朝圣者与异教徒遭遇组中的异教徒敌人，并在不同的下水道隧道中放置等同调查员人数的异教徒；如果「调查员杀死了烈焰仆从」，将烈焰仆从从游戏中移除，否则将其放在场外。"
+        },
+        {
+          "id": "placeDoomAndSetAside",
+          "text": "若有 3 或 4 位玩家，在密谋上放置 1 个毁灭标记（若未发现教派藏身之处，再额外放置 1 个毁灭标记）。将 5 张「着火了！」、2 张「收藏家」奖励支援、俄洛寇斯、女王的骑士与烈焰兆使放在一边，位于场外。将剩余遭遇牌洗混构成遭遇牌库。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "flameShield",
+          "title": "烈焰屏障与灭火",
+          "text": "在密谋 1 或密谋 2 期间，所在地点附属了「着火了！」的每个敌人不能受到伤害。场景 2 正面提供快速能力，允许调查员团队花费每位调查员 1 个线索来弃掉所在地的「着火了！」。"
+        },
+        {
+          "id": "elokossDuel",
+          "title": "俄洛寇斯（余烬黯淡／烈焰主母）",
+          "text": "进入地下水库会生成「俄洛寇斯（余烬黯淡）」，调查员可选择战斗击败她（结局 1）或在其上放置 5 个线索瓦解仪式（结局 2）。若密谋 2 推进，俄洛寇斯会翻面为「烈焰主母」（保留伤害与附属）并切入特殊密谋 3「灰烬同袍会」，此后所有要放置的毁灭标记都改为每位调查员受到 1 点直接伤害。"
+        },
+        {
+          "id": "sluiceControl",
+          "title": "水闸控制台",
+          "text": "水闸控制台入场后，调查员可共同花费每位调查员 1 个线索进入，并消耗 1 行动检定敏捷或战斗（5）强行拧开阀门，以洪水淹没仪式击败所有敌人并令未撤退调查员阵亡（结局 3）。"
+        }
+      ],
+      "story": [
+        {
+          "id": "codexPhi",
+          "title": "抄本 Φ：烈焰仆从",
+          "text": "击败烈焰仆从后摘下其面具，按剧本日志中记录的俄洛寇斯使者身份结算援助效果：大卫·伦费尔德让每人免费查找并打出一张书籍或法术；柯妮丽娅·阿克里让每人治愈 3 点伤害；内奥米·欧巴尼恩让每人获得 5 资源；厄尔·门罗警司让每人免费查找并打出一张武器支援；阿比盖尔·福尔曼让每人抽至多 3 张牌；柳玛丽让每人治愈 3 点恐惧。"
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "无结局",
+          "text": "若未达成结局（每位调查员均撤退或被击败）：阿米蒂奇博士仅以身免逃出下水道。到了早晨，无可抑制的烈火席卷东城区整整三天，幸存者至今仍被火焰中那张骇人的面孔纠缠。在剧本日志中记录「俄洛寇斯重生」。每位调查员阵亡，调查员输掉战役。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "你们排除万难摧毁了远古邪魔俄洛寇斯的容器，化解了教派让其复生的密谋。你们在苏醒的异教徒中找到了安然无恙的朋友，只是他们颈间仍残留着淡化的淤青印记。在剧本日志中记录「调查员击败了俄洛寇斯和灰烬同袍会」。每位调查员获得胜利区经验值外加 5 点额外经验值，解锁两张「收藏家」战役奖励卡牌，并承受 2 点肉体创伤与 2 点精神创伤。调查员赢得战役！"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "呼啸的狂风裹挟着灰烬，阿米蒂奇博士夺过典籍高声吟诵逆转咒语。随着巨响回荡水库，燃烧的树干化为齑粉，异教徒们脱离了俄洛寇斯的掌控，朋友颈间的印记也彻底消散。在剧本日志中记录「调查员阻止了俄洛寇斯的辉煌重生」。每位调查员获得胜利区经验值外加 5 点额外经验值，解锁两张「收藏家」战役奖励卡牌，并承受 2 点肉体创伤与 2 点精神创伤。调查员赢得战役！"
+        },
+        {
+          "id": "resolution3",
+          "title": "结局 3",
+          "text": "老旧的水闸吱嘎开启，恶臭污流奔涌而下吞没了整个仪式与狂信徒。在剧本日志中记录「调查员淹没了灰烬同袍会的召唤仪式」。每位未撤退的调查员阵亡；每位撤退的调查员获得胜利区经验值外加 3 点额外经验值，并承受 3 点精神创伤。调查员解锁两张「收藏家」战役奖励卡牌并赢得战役，但俄洛寇斯的追随者卷土重来只是时间问题……"
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro1",
+          "title": "Scenario III: Queen of Ash",
+          "text": "At Velma's Diner, Dr. Armitage reveals the chilling truth: the Brethren of Ash are not mere conspirators, but thralls of an ancient flame goddess called Elokoss. Prospective followers receive a strange bruise marking them as her own, while the Servant of Flame gathers sacrifices for her glorious rebirth tonight. Based on difficulty, add extra symbol tokens to the chaos bag (Easy: 1 elder thing; Standard: 1 elder thing and 1 tablet; Hard: 1 elder thing, 1 tablet, and 1 skull; Expert: 1 elder thing, 1 tablet, 1 cultist, and 1 skull)."
+        },
+        {
+          "id": "introBranch",
+          "title": "Into the Sewers",
+          "text": "If the investigators discovered the cult's whereabouts, searching the Servant of Flame's residence reveals muddy boots, bootlegging notes, and a candlelit photograph all pointing directly to the Arkham sewers. Otherwise, hours of painstaking analysis lead Armitage to deduce the ritual site in the sewers, and you must place 1 extra doom on the agenda during setup."
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "Gather all cards from the following encounter sets: Queen of Ash, Ashen Pilgrims, Cosmic Evils, Cultists, Fire!, Hallucinations, Reeking Decay, Sewers, and Torment."
+        },
+        {
+          "id": "placeLocations",
+          "text": "Put Underground Cistern into play unrevealed. Shuffle all 5 Sewer Tunnels locations so you do not know which is which and put each into play unrevealed. Put Sewer Culvert into play and set Sluice Control aside, out of play. Each investigator begins play at Sewer Culvert."
+        },
+        {
+          "id": "checkCampaignLog",
+          "text": "Check the campaign log: if the investigators scoured Arkham for answers, each investigator begins with 1 clue. If the investigators stirred up trouble, shuffle all Cultist enemies from Ashen Pilgrims and Cultists and spawn 1 per player at different Sewer Tunnels locations. If the investigators killed the Servant of Flame, remove the Servant of Flame enemy from the game; otherwise set it aside."
+        },
+        {
+          "id": "placeDoomAndSetAside",
+          "text": "If there are 3 or 4 players, place 1 doom on the agenda (plus 1 additional doom if the cult's whereabouts were not discovered). Set all 5 copies of Fire!, both copies of the Collector reward asset, and the Elokoss, Queen's Knight, and Herald of Flame enemies aside, out of play. Shuffle the remaining encounter cards to form the encounter deck."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "flameShield",
+          "title": "Fire Shield and Extinguishing",
+          "text": "While Agenda 1 or Agenda 2 is active, enemies at a location with a copy of Fire! attached cannot be damaged. Act 2 lets investigators spend 1 clue per investigator as a group as a fast ability to discard a copy of Fire! at their location."
+        },
+        {
+          "id": "elokossDuel",
+          "title": "Elokoss (Faint Embers / Mother of Flame)",
+          "text": "Entering Underground Cistern spawns Elokoss on her Faint Embers side, where investigators can either defeat her in battle (Resolution 1) or place 5 clues on her to disrupt the ritual (Resolution 2). If Agenda 2 advances, Elokoss flips to her Mother of Flame side (retaining all damage and attachments) and special Agenda 3a replaces both the act and agenda, turning all doom placement into 1 direct damage to each investigator."
+        },
+        {
+          "id": "sluiceControl",
+          "title": "Sluice Control",
+          "text": "Once Sluice Control enters play, investigators may spend 1 clue per investigator to enter it and attempt an agility or combat (5) test to open the sluice valve, flooding the entire ritual to defeat every enemy and kill every non-resigned investigator (Resolution 3)."
+        }
+      ],
+      "story": [
+        {
+          "id": "codexPhi",
+          "title": "Codex Phi: Servant of Flame",
+          "text": "Defeating the Servant of Flame brings them back to their senses. Unmasking the harbinger recorded in your campaign log grants a unique boon: David Renfield lets each investigator search and play a Tome or Spell for free; Cornelia Akely heals 3 damage per investigator; Naomi O'Bannion grants 5 resources per investigator; Sgt. Earl Monroe lets each investigator search and play a Weapon for free; Abigail Foreman lets each investigator draw up to 3 cards; Margaret Liu heals 3 horror per investigator."
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "If no resolution was reached (each investigator resigned or was defeated): Dr. Armitage barely escapes the sewers alive, wracked with guilt. By dawn, an unquenchable inferno consumes Easttown for three days, and survivors whisper of a ghoulish face staring from the flames. In your campaign log, record that Elokoss was reborn. Each investigator is killed. The investigators lose the campaign."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "Against all odds, the vessel of Elokoss is destroyed and the cult's plan is foiled. You find your friend frightened but unharmed among the awakening cultists, though a faint bruise still lingers on their neck. In your campaign log, record that the investigators defeated Elokoss and the Brethren of Ash. Each investigator earns victory X experience plus 5 bonus experience, unlocks both copies of the Collector campaign reward card, and suffers 2 physical trauma and 2 mental trauma. The investigators win the campaign!"
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "A howling wind pelts you with cinders as Dr. Armitage chants from a cultist's battered tome. With a thunderous crack, the burning tree collapses into powdery ash and the cultists awaken free of Elokoss's sway, every trace of the mark vanished. In your campaign log, record that the investigators stopped Elokoss's glorious rebirth. Each investigator earns victory X experience plus 5 bonus experience, unlocks both copies of the Collector campaign reward card, and suffers 2 physical trauma and 2 mental trauma. The investigators win the campaign!"
+        },
+        {
+          "id": "resolution3",
+          "title": "Resolution 3",
+          "text": "The old sluice gate screeches open, loosing a deluge of fetid sewage down the corridors to drown the summoning ritual. In your campaign log, record that the investigators flooded the Brethren of Ash's summoning ritual. Each investigator who did not resign is killed. Each investigator who resigned earns victory X experience plus 3 bonus experience and suffers 3 mental trauma. The investigators unlock both copies of the Collector campaign reward card and win the campaign, though Elokoss's followers will someday rise again."
+        }
+      ]
+    }
+  }
+}

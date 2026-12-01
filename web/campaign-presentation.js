@@ -19,6 +19,8 @@ const EARTH_EDGE = CAMPAIGN_IMAGE_ROOT + 'edgeOfTheEarth'
 const SCARLET_KEYS = CAMPAIGN_IMAGE_ROOT + 'theScarletKeys'
 const HEMLOCK_VALE = CAMPAIGN_IMAGE_ROOT + 'theFeastOfHemlockVale'
 const DROWNED_CITY = CAMPAIGN_IMAGE_ROOT + 'theDrownedCity'
+const BRETHREN_OF_ASH = CAMPAIGN_IMAGE_ROOT + 'brethrenOfAsh'
+const CHILDREN_OF_BLOOD = CAMPAIGN_IMAGE_ROOT + 'childrenOfBlood'
 
 const COMMON = Object.freeze({
   id: 'common',
@@ -42,6 +44,44 @@ const COMMON = Object.freeze({
 })
 
 const CAMPAIGNS = Object.freeze({
+  brethrenOfAsh: Object.freeze({
+    id: 'brethrenOfAsh',
+    // 第二季·灰烬同袍会：炭灰余烬 + 琥珀火光。
+    palette: Object.freeze({
+      background: '#18120f', panel: '#251b16', header: '#0f0b09',
+      accent: '#e09b5b', accentStrong: '#f6cfa0', muted: '#b8a99a', edge: '#c97e4266',
+    }),
+    assets: Object.freeze({
+      hubHero: `${BRETHREN_OF_ASH}/hub/ashen-arkham.webp`,
+      tableOverlay: `${BRETHREN_OF_ASH}/table/investigation-desk.webp`,
+      storyDefault: `${BRETHREN_OF_ASH}/hub/ashen-arkham.webp`,
+    }),
+    musicPlaylist: 'brethrenOfAsh',
+    scenarios: Object.freeze(Object.fromEntries(
+      Object.keys(SCENARIO_MUSIC.brethrenOfAsh).map(id => [id, Object.freeze({ assets: Object.freeze({
+        storyDefault: `${BRETHREN_OF_ASH}/scenarios/${id}/scene.webp`,
+      }) })]),
+    )),
+  }),
+  childrenOfBlood: Object.freeze({
+    id: 'childrenOfBlood',
+    // 第二季·血之子：暗夜冷雾 + 血月猩红。
+    palette: Object.freeze({
+      background: '#160e12', panel: '#24161c', header: '#0d080b',
+      accent: '#d67a84', accentStrong: '#f4bfc5', muted: '#b6a3a9', edge: '#b5566266',
+    }),
+    assets: Object.freeze({
+      hubHero: `${CHILDREN_OF_BLOOD}/hub/blood-moon-waterfront.webp`,
+      tableOverlay: `${CHILDREN_OF_BLOOD}/table/investigation-desk.webp`,
+      storyDefault: `${CHILDREN_OF_BLOOD}/hub/blood-moon-waterfront.webp`,
+    }),
+    musicPlaylist: 'childrenOfBlood',
+    scenarios: Object.freeze(Object.fromEntries(
+      Object.keys(SCENARIO_MUSIC.childrenOfBlood).map(id => [id, Object.freeze({ assets: Object.freeze({
+        storyDefault: `${CHILDREN_OF_BLOOD}/scenarios/${id}/scene.webp`,
+      }) })]),
+    )),
+  }),
   theDrownedCity: Object.freeze({
     id: 'theDrownedCity',
     palette: Object.freeze({

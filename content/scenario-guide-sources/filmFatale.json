@@ -1,0 +1,250 @@
+{
+  "id": "filmFatale",
+  "campaignId": "filmFatale",
+  "locales": {
+    "en": {
+      "intro": [
+        {
+          "id": "intro",
+          "title": "Film Fatale",
+          "text": "You have arrived in Hollywood at the request of your contact, the silent film actor André Patel. According to André, something strange is happening on Lot C. Cameras and props have gone missing, and a series of accidents nearly halted production. Rumors have spread between the cast members that the films are cursed. None of it was taken seriously until one of the cast members was found dead. As André leads you across the busy lot, you pass three simultaneous shoots: A Cosmic Journey with its wooden rocket and alien Saturnites, The Forgotten Island with painted pyramids and colossal dinosaurs, and the gothic horror set for The Abominable Contessa. André asks you to investigate the film sets and uncover what is truly happening behind the scenes."
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "Gather all cards from the Film Fatale encounter set."
+        },
+        {
+          "id": "placeLocations",
+          "text": "Put Central Lot into play, Quiet on Set side faceup. Put Space Set, Jungle Set, and Gothic Set into play."
+        },
+        {
+          "id": "startAt",
+          "text": "Each investigator begins play at Central Lot."
+        },
+        {
+          "id": "props",
+          "text": "Gather all three Prop assets (Helios Telescope, Staff of the Serpent, and Accursed Cape), shuffle them together, and place them in a stack, facedown, beneath Central Lot."
+        },
+        {
+          "id": "setOutOfPlay",
+          "text": "Set the André Patel story asset and Rocket Ship aside, out of play."
+        },
+        {
+          "id": "setSetsOutOfPlay",
+          "text": "Set the Cosmic Journey, Forgotten Island, and Abominable Contessa encounter sets aside, out of play. Shuffle the remaining Film Fatale encounter cards to form the encounter deck."
+        },
+        {
+          "id": "standaloneBag",
+          "text": "If you are playing Film Fatale as a side-story in a campaign, use the Film Fatale standalone chaos bag for the duration of the scenario, then restore your campaign chaos bag afterward."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "cursedProps",
+          "title": "Cursed Props and Feature Film Branch",
+          "text": "At Central Lot, investigators may spend 1 clue per investigator as a group to move the topmost Prop beneath Central Lot into the victory display. When Act 1 advances, whichever Prop is not in the victory display determines which feature film takes over Lot C. If all three Props are in the victory display, add a 0 token to the chaos bag and choose one Prop to set aside to pick your feature film."
+        },
+        {
+          "id": "reelDeck",
+          "title": "The Reel Deck",
+          "text": "When entering a feature film branch, gather all single-sided encounter cards from the other two unused film encounter sets and shuffle them together to form the Reel deck. During Agenda 2 (Colliding Realities), the first time each round an investigator draws Bleeding Reality, that investigator must also draw the top card of the Reel deck after resolving it."
+        },
+        {
+          "id": "callTime",
+          "title": "Call Time Bonus",
+          "text": "If Agenda 1 (Showbusiness As Usual) advances while you are still on Act 1, each investigator takes 1 damage and 1 horror and Act 1 advances immediately. If you already advanced past Act 1 before Agenda 1 advances, remember that the investigators made their call time; each investigator earns 1 bonus experience at the end of the scenario."
+        },
+        {
+          "id": "chaosTokens",
+          "title": "Chaos Token Effects",
+          "text": "Skull is -X where X is 1 more than the current agenda number (2 more on Hard). Cultist is -3 (-4 on Hard), or -5 (-6 on Hard) if a Monster enemy is at your location. Tablet is -3 (-4 on Hard) and reveals another token if a Saturnite enemy is at your location. Elder Thing is -3 (-4 on Hard), and on failure readies a Dinosaur enemy at your location so it attacks you."
+        }
+      ],
+      "story": [
+        {
+          "id": "takeTwo",
+          "title": "Interlude: Take Two",
+          "text": "Depending on which Prop remains out of the victory display when Act 1 advances, Lot C warps into one of three cinematic realities.",
+          "children": [
+            {
+              "id": "aCosmicJourney",
+              "title": "A Cosmic Journey",
+              "text": "Investigating the rocket ship prop reveals gleaming metal consoles inside before the vessel blasts into deep space. Move to Space Set, place the five Cosmic Journey locations, put Rocket Ship into play at Space Set, spawn Saturnite Monarch (Gracious Host) at High Ruler's Bastion, place Helios Telescope next to the act deck, add Acts 2a and 3a of Cosmic Journey, build the Reel deck from Forgotten Island and Abominable Contessa, and add 2 Tablet tokens to the chaos bag."
+            },
+            {
+              "id": "theForgottenIsland",
+              "title": "The Forgotten Island",
+              "text": "Fake foliage gives way to humid soil and buzzing cicadas as Lot C transforms into a prehistoric jungle. Move to Jungle Set, place the five Forgotten Island locations, place 4 seals on Ruins of the Serpent King along with Staff of the Serpent, spawn Allosaurus (Indomitable Predator) at Jungle River, add Acts 2a and 3a of Forgotten Island, build the Reel deck from Cosmic Journey and Abominable Contessa, and add 2 Elder Thing tokens to the chaos bag."
+            },
+            {
+              "id": "theAbominableContessa",
+              "title": "The Abominable Contessa",
+              "text": "The painted gothic backdrop shifts into a real moonlit castle where Contessa Demetriou welcomes you as the main course. Move to Gothic Set, place the five Abominable Contessa locations, spawn The Contessa (Needlessly Smug) at Throne of Blood, add Acts 2a and 3a of Abominable Contessa, build the Reel deck from Cosmic Journey and Forgotten Island, and add 2 Cultist tokens to the chaos bag."
+            }
+          ]
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "Whatever madness has gripped Lot C has taken you as well. You struggle to tell whether you are yourself or merely playing a role as the end credits roll. Each investigator adds a random basic Madness or Flaw weakness to their deck without counting toward deck size, then proceed to Fin."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "Furious, the Saturnite Monarch fires the Helios Telescope wildly across the lot. As you flee, André disappears in a kaleidoscopic beam while insidious clicking echoes from Lot C. Remove the André Patel story asset from the game, then proceed to Fin."
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "André pats you on the back with relief as you hold the now-inert Helios Telescope. Having seen Saturn, its alien hosts, and the vastness of deep space firsthand, you have already lived A Cosmic Journey. Proceed to Resolution 5."
+        },
+        {
+          "id": "resolution3",
+          "title": "Resolution 3",
+          "text": "André marvels at the giant prehistoric beasts you survived while the shattered gem of the Staff of the Serpent lies at your feet. Perhaps Hollywood is not for you after all. Proceed to Resolution 5."
+        },
+        {
+          "id": "resolution4",
+          "title": "Resolution 4",
+          "text": "André brushes grave dirt off his vest and fidgets with his cane, remarking that The Abominable Contessa has lost its leading lady and thanking you for seeing him through the ordeal. Proceed to Resolution 5."
+        },
+        {
+          "id": "resolution5",
+          "title": "Resolution 5",
+          "text": "Hours later, you and André check on producer Erika Strand as she recovers with a steaming cup of tea, bewildered by the lost day. After relaying the fantastical events, André takes his hat and cane and bids you farewell with a mischievous smile. Proceed to Fin."
+        },
+        {
+          "id": "fin",
+          "title": "Fin",
+          "text": "In the distance, a twisted laugh breaks the silence before shouting: and cut, that is a wrap. Each investigator earns experience equal to the Victory X value of cards in the victory display, plus 1 bonus experience if the investigators made their call time. If André Patel was controlled when the scenario ended, any investigator may add him to their deck without counting toward deck size. In Campaign Mode, restore your campaign chaos bag."
+        }
+      ]
+    },
+    "zh": {
+      "intro": [
+        {
+          "id": "intro",
+          "title": "致命电影",
+          "text": "你应默片明星安德烈·帕特尔的邀请来到好莱坞。据他所说，C 片场接连发生摄影机与道具失窃，一连串离奇事故险些叫停拍摄，剧组甚至传出影片遭到诅咒的谣言；直到一名演员离奇身亡，大家才意识到事态严重。随安德烈穿过喧闹片场时，你途经三座同时开拍的布景：摆着木制火箭与土星人面具的《宇宙之旅》、矗立着纸糊恐龙与金字塔的《被遗忘的岛屿》，以及回荡着惨叫声的哥特恐怖片《可憎的伯爵夫人》。安德烈委托你暗中走访各个片场，查明幕后真相。"
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "收集《致命电影》遭遇组的全部卡牌。"
+        },
+        {
+          "id": "placeLocations",
+          "text": "将中央片场（片场静场面朝上）、太空布景、丛林布景和哥特布景放置入场。"
+        },
+        {
+          "id": "startAt",
+          "text": "每位调查员从中央片场开始游戏。"
+        },
+        {
+          "id": "props",
+          "text": "找出全部三件道具支援（赫利俄斯望远镜、巨蛇之杖、受诅咒的斗篷），洗混后面朝下叠放在中央片场下方。"
+        },
+        {
+          "id": "setOutOfPlay",
+          "text": "将安德烈·帕特尔剧情支援与火箭飞船放到一边，位于场外。"
+        },
+        {
+          "id": "setSetsOutOfPlay",
+          "text": "将《宇宙之旅》、《被遗忘的岛屿》和《可憎的伯爵夫人》三个遭遇组放到一边，位于场外；将其余《致命电影》遭遇卡洗混组成初始遭遇牌库。"
+        },
+        {
+          "id": "standaloneBag",
+          "text": "若将《致命电影》作为支线插入主战役游玩，本剧本期间改用《致命电影》独立混乱袋，杀青后再恢复原有战役混乱袋。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "cursedProps",
+          "title": "受诅咒的道具与主导片场分支",
+          "text": "在中央片场，调查员可共同花费每人 1 个线索，将中央片场下方最上方的道具加入胜利区。推进幕 1 时，未在胜利区的那件道具将决定 C 片场异变为哪一部电影。若三件道具均已进入胜利区，在混乱袋中加入 1 枚零修正标记，并由调查员任选一件道具放到一边以选定分支。"
+        },
+        {
+          "id": "reelDeck",
+          "title": "胶片牌库",
+          "text": "进入任意片场分支时，将另外两部未启用电影遭遇组中的单面遭遇卡洗混，在剧本参考卡旁组成「胶片牌库」。密谋 2《现实碰撞》期间，每轮首次抽到《流血的现实》并结算完毕时，抽取者必须额外抽取胶片牌库顶的 1 张卡牌。"
+        },
+        {
+          "id": "callTime",
+          "title": "报到时间奖励",
+          "text": "若密谋 1《演艺事业一如往常》推进时仍停留在幕 1，全员受到 1 点伤害与 1 点恐惧，并立刻强制推进至幕 1 背面。若在此之前已提前推进幕 1，则记录「调查员完成了报到」，杀青时每位调查员额外获得 1 点经验。"
+        },
+        {
+          "id": "chaosTokens",
+          "title": "混乱标记效果",
+          "text": "骷髅为当前密谋编号加一的负修正（困难为加二）；异教徒为负三（困难负四），所在地点有怪物敌人时改为负五（困难负六）；石板为负三（困难负四），所在地点有土星人敌人时再揭示一枚标记；古神为负三（困难负四），检定失败且所在地点有恐龙敌人时重整该恐龙并立刻攻击你。"
+        }
+      ],
+      "story": [
+        {
+          "id": "takeTwo",
+          "title": "幕间：再来一条",
+          "text": "依据幕 1 推进时未进入胜利区的道具，C 片场会坠入三座截然不同的银幕现实之一。",
+          "children": [
+            {
+              "id": "aCosmicJourney",
+              "title": "宇宙之旅",
+              "text": "走进木制火箭道具舱内，你们竟看见闪烁的金属控制台，整艘飞船随即轰鸣升空驶入深空。全员移至太空布景，置入五座宇宙片场地点与火箭飞船，在至尊统治者堡垒生成土星人君主（好客的主人），将赫利俄斯望远镜置于场景牌库旁，载入《宇宙之旅》幕 2 与幕 3，用另外两部电影单面遭遇卡组成胶片牌库，并在混乱袋中加入 2 枚石板标记。"
+            },
+            {
+              "id": "theForgottenIsland",
+              "title": "被遗忘的岛屿",
+              "text": "塑料棕榈叶化作潮湿泥土与蝉鸣阵阵的原始雨林，你们已置身史前孤岛。全员移至丛林布景，置入五座丛林片场地点，在巨蛇王遗迹放置 4 枚封印与巨蛇之杖，在丛林河生成异特龙（不可阻挡的掠食者），载入《被遗忘的岛屿》幕 2 与幕 3，用另外两部电影单面遭遇卡组成胶片牌库，并在混乱袋中加入 2 枚古神标记。"
+            },
+            {
+              "id": "theAbominableContessa",
+              "title": "可憎的伯爵夫人",
+              "text": "绘景布幕化作月色笼罩的真实古堡，苍白的德米特里乌伯爵夫人微笑着宣布你们正是今晚的主菜。全员移至哥特布景，置入五座城堡地点，在鲜血王座生成伯爵夫人（自鸣得意），载入《可憎的伯爵夫人》幕 2 与幕 3，用另外两部电影单面遭遇卡组成胶片牌库，并在混乱袋中加入 2 枚异教徒标记。"
+            }
+          ]
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "无结局",
+          "text": "笼罩 C 片场的疯狂也吞噬了你们。你们再也分不清自己究竟是本人，还是银幕里扮演的角色；片尾字幕缓缓升起。每位调查员随机获得一张基础疯狂或缺陷弱点永久加入牌组（不计入牌组张数），随后进入「剧终」。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "暴怒的土星人君主挥舞赫利俄斯望远镜向布景与临演疯狂扫射。撤离之际，你回头看见安德烈在万花筒般的光束中消失无踪，片场深处回荡着诡异的咔哒笑声。将安德烈·帕特尔移出游戏，随后进入「剧终」。"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "安德烈松了口气拍拍你的肩膀，称没有你们自己绝无生还可能。你握着已归于沉寂的赫利俄斯望远镜，回想着土星、外星生灵与浩瀚深空——你们无需等待《宇宙之旅》上映，因为你们已亲身经历过它。随后进入「结局 5」。"
+        },
+        {
+          "id": "resolution3",
+          "title": "结局 3",
+          "text": "「那些庞然大物！」安德烈赞叹连连，丝毫未受史前巨兽的惊吓，盛赞你们的表现无可挑剔。巨蛇之杖碎裂的宝石散落在脚边，你暗自心想自己或许真不适合好莱坞。随后进入「结局 5」。"
+        },
+        {
+          "id": "resolution4",
+          "title": "结局 4",
+          "text": "安德烈拍掉背心上的墓土，轻转手杖说道：《可憎的伯爵夫人》恐怕刚刚失去了她的女主角。虽仍未完全弄懂来龙去脉，但他由衷庆幸有你们相助。随后进入「结局 5」。"
+        },
+        {
+          "id": "resolution5",
+          "title": "结局 5",
+          "text": "数小时后，你们陪安德烈探望刚恢复神智的制片人埃丽卡·斯特兰德。安德烈递上热茶并向她讲述今日奇遇，随后拿起礼帽与手杖起身告辞，临出门前回眸一笑：「后会有期，我的朋友。」随后进入「剧终」。"
+        },
+        {
+          "id": "fin",
+          "title": "剧终",
+          "text": "远处传来一声扭曲的大笑，停顿片刻后高喊：「停机！杀青！」每位调查员获得等同胜利区卡牌胜利点数的经验；若记录了「调查员完成了报到」，每人再额外获得 1 点经验。若剧本结束时安德烈·帕特尔处于调查员控制下，任意一位调查员可将其加入牌组（不计入牌组张数）。在战役模式中，恢复原战役混乱袋。"
+        }
+      ]
+    }
+  }
+}

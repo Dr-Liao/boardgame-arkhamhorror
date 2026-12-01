@@ -219,6 +219,45 @@ import { manifest as badBlood } from './campaigns/badBlood/manifest.js'
 import * as badBloodChapter from './campaigns/badBlood/scenarios/badBlood/index.js'
 import { manifest as byTheBook } from './campaigns/byTheBook/manifest.js'
 import * as byTheBookChapter from './campaigns/byTheBook/scenarios/byTheBook/index.js'
+// 剩余独立支线：Fortune and Folly（双章）/ The Midwinter Gala / Film Fatale。
+import { manifest as fortuneAndFolly } from './campaigns/fortuneAndFolly/manifest.js'
+import * as fortuneAndFollyPartI from './campaigns/fortuneAndFolly/scenarios/fortuneAndFollyPartI/index.js'
+import * as fortuneAndFollyPartII from './campaigns/fortuneAndFolly/scenarios/fortuneAndFollyPartII/index.js'
+import { manifest as theMidwinterGala } from './campaigns/theMidwinterGala/manifest.js'
+import * as theMidwinterGalaChapter from './campaigns/theMidwinterGala/scenarios/theMidwinterGala/index.js'
+import { manifest as filmFatale } from './campaigns/filmFatale/manifest.js'
+import * as filmFataleChapter from './campaigns/filmFatale/scenarios/filmFatale/index.js'
+// 剩余「重返」战役：重返失落的时代（53，10 章）与重返万象无终（54，9 章）。
+import { manifest as returnToTheForgottenAge } from './campaigns/returnToTheForgottenAge/manifest.js'
+import * as retTfaTheUntamedWilds from './campaigns/returnToTheForgottenAge/scenarios/returnToTheUntamedWilds/index.js'
+import * as retTfaTheDoomOfEztli from './campaigns/returnToTheForgottenAge/scenarios/returnToTheDoomOfEztli/index.js'
+import * as retTfaThreadsOfFate from './campaigns/returnToTheForgottenAge/scenarios/returnToThreadsOfFate/index.js'
+import * as retTfaTheBoundaryBeyond from './campaigns/returnToTheForgottenAge/scenarios/returnToTheBoundaryBeyond/index.js'
+import * as retTfaHeartOfTheEldersPart1 from './campaigns/returnToTheForgottenAge/scenarios/returnToHeartOfTheEldersPart1/index.js'
+import * as retTfaHeartOfTheEldersPart2 from './campaigns/returnToTheForgottenAge/scenarios/returnToHeartOfTheEldersPart2/index.js'
+import * as retTfaTheCityOfArchives from './campaigns/returnToTheForgottenAge/scenarios/returnToTheCityOfArchives/index.js'
+import * as retTfaTheDepthsOfYoth from './campaigns/returnToTheForgottenAge/scenarios/returnToTheDepthsOfYoth/index.js'
+import * as retTfaShatteredAeons from './campaigns/returnToTheForgottenAge/scenarios/returnToShatteredAeons/index.js'
+import * as retTfaTurnBackTime from './campaigns/returnToTheForgottenAge/scenarios/returnToTurnBackTime/index.js'
+import { manifest as returnToTheCircleUndone } from './campaigns/returnToTheCircleUndone/manifest.js'
+import * as retTcuDisappearanceAtTheTwilightEstate from './campaigns/returnToTheCircleUndone/scenarios/returnToDisappearanceAtTheTwilightEstate/index.js'
+import * as retTcuTheWitchingHour from './campaigns/returnToTheCircleUndone/scenarios/returnToTheWitchingHour/index.js'
+import * as retTcuAtDeathsDoorstep from './campaigns/returnToTheCircleUndone/scenarios/returnToAtDeathsDoorstep/index.js'
+import * as retTcuTheSecretName from './campaigns/returnToTheCircleUndone/scenarios/returnToTheSecretName/index.js'
+import * as retTcuTheWagesOfSin from './campaigns/returnToTheCircleUndone/scenarios/returnToTheWagesOfSin/index.js'
+import * as retTcuForTheGreaterGood from './campaigns/returnToTheCircleUndone/scenarios/returnToForTheGreaterGood/index.js'
+import * as retTcuUnionAndDisillusion from './campaigns/returnToTheCircleUndone/scenarios/returnToUnionAndDisillusion/index.js'
+import * as retTcuInTheClutchesOfChaos from './campaigns/returnToTheCircleUndone/scenarios/returnToInTheClutchesOfChaos/index.js'
+import * as retTcuBeforeTheBlackThrone from './campaigns/returnToTheCircleUndone/scenarios/returnToBeforeTheBlackThrone/index.js'
+// 新战役：灰烬同袍会（Brethren of Ash · 12，3 章）与血之子（Children of Blood · 13，3 章）。
+import { manifest as brethrenOfAsh } from './campaigns/brethrenOfAsh/manifest.js'
+import * as boaSpreadingFlames from './campaigns/brethrenOfAsh/scenarios/spreadingFlames/index.js'
+import * as boaSmokeAndMirrors from './campaigns/brethrenOfAsh/scenarios/smokeAndMirrors/index.js'
+import * as boaQueenOfAsh from './campaigns/brethrenOfAsh/scenarios/queenOfAsh/index.js'
+import { manifest as childrenOfBlood } from './campaigns/childrenOfBlood/manifest.js'
+import * as cobRiverOfBlood from './campaigns/childrenOfBlood/scenarios/riverOfBlood/index.js'
+import * as cobNewHorizons from './campaigns/childrenOfBlood/scenarios/newHorizons/index.js'
+import * as cobBloodMoney from './campaigns/childrenOfBlood/scenarios/bloodMoney/index.js'
 
 let bundle = {
   packs: [...packs, ...expansionBundles.map(entry => entry.manifest), dunwichCampaignPack, dunwichInvestigators,
@@ -232,7 +271,10 @@ let bundle = {
     curseOfTheRougarou, carnevaleOfHorrors, murderAtTheExcelsiorHotel, returnToNightOfTheZealot,
     readOrDie, allOrNothing, badBlood, byTheBook,
     theBlobThatAteEverything, warOfTheOuterGods, theLabyrinthsOfLunacy, guardiansOfTheAbyss,
-    laidToRest, enthrallingEncore, redTideRising, relicsOfThePast, machinationsThroughTime],
+    laidToRest, enthrallingEncore, redTideRising, relicsOfThePast, machinationsThroughTime,
+    fortuneAndFolly, theMidwinterGala, filmFatale,
+    returnToTheForgottenAge, returnToTheCircleUndone,
+    brethrenOfAsh, childrenOfBlood],
   scenarios: [gathering, masks, devourer, extracurricularActivity, theHouseAlwaysWins, theMiskatonicMuseum,
     theEssexCountyExpress, bloodOnTheAltar, undimensionedAndUnseen, whereDoomAwaits, lostInTimeAndSpace,
     curtainCall, theLastKing, echoesOfThePast, theUnspeakableOath, aPhantomOfTruth, thePallidMask,
@@ -266,7 +308,16 @@ let bundle = {
     theBlobThatAteEverythingChapter, theBlobThatAteEverythingElseChapter, warOfTheOuterGodsChapter, theLabyrinthsOfLunacyChapter,
     guardiansTheEternalSlumberChapter, guardiansTheNightsUsurperChapter,
     laidToRestChapter, enthrallingEncoreChapter, redTideRisingChapter, relicsOfThePastChapter,
-    machinationsThroughTimeChapter],
+    machinationsThroughTimeChapter,
+    fortuneAndFollyPartI, fortuneAndFollyPartII, theMidwinterGalaChapter, filmFataleChapter,
+    retTfaTheUntamedWilds, retTfaTheDoomOfEztli, retTfaThreadsOfFate, retTfaTheBoundaryBeyond,
+    retTfaHeartOfTheEldersPart1, retTfaHeartOfTheEldersPart2, retTfaTheCityOfArchives,
+    retTfaTheDepthsOfYoth, retTfaShatteredAeons, retTfaTurnBackTime,
+    retTcuDisappearanceAtTheTwilightEstate, retTcuTheWitchingHour, retTcuAtDeathsDoorstep,
+    retTcuTheSecretName, retTcuTheWagesOfSin, retTcuForTheGreaterGood,
+    retTcuUnionAndDisillusion, retTcuInTheClutchesOfChaos, retTcuBeforeTheBlackThrone,
+    boaSpreadingFlames, boaSmokeAndMirrors, boaQueenOfAsh,
+    cobRiverOfBlood, cobNewHorizons, cobBloodMoney],
 }
 export let contentRegistry = createContentRegistry(bundle)
 for (const entry of contentRegistry.listScenarios()) {

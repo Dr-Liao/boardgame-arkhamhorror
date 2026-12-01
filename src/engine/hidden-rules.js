@@ -7,6 +7,8 @@ import { barrierCount } from './edge-barriers.js'
 import { enemyIsAloof } from './enemy-aloof.js'
 import { capturedActionError } from './capture.js'
 import { discardPlayerCards } from './player-zones.js'
+import { attachmentMovementActionCost } from './location-attachments.js'
+import { actionsAvailable } from './restricted-actions.js'
 // hidden-rules.js · Phase 6 从 engine.js 拆出（依赖注入同前几批）。
 // 「隐私卡 / 文本空白 / 布尔规则」的读点：隐藏卡（hidden）、被清空的调查员/敌人文本、
 // 敌人能否攻击/被攻击/引发借机攻击，以及移动前的禁止判定。
@@ -155,7 +157,7 @@ export function createHiddenRules(deps) {
       item.rule.cannotFightTraits?.some(trait => traits.includes(String(trait).toLowerCase())))
   }
 
-  function movementError(state, inv, destinationId = null, { vehicle = false, ignoreBarriers = false, byScenarioEffect = false } = {}) {
+  function movementError(state, inv, destinationId = null, { vehicle = false, ignoreBarriers = false, byScenarioEffect = false, movementActionPaid = false } = {}) {
     // TIC 捕获：被俘的调查员不能移动（印刷 07252）。这里是合法移动枚举 / validateMove /
     // 效果位移 / canMoveTo / shortcutMove 共用的唯一读点；捕获自身的搬家由 capture.js 瞬态放行。
     const captureError = capturedActionError(state, inv, 'move')
@@ -186,6 +188,9 @@ export function createHiddenRules(deps) {
     // 且不传目标地点，导致「不能移动到某调查员所在地点」在效果移动/神话阶段被绕过。
     const destination = destinationId == null
       ? null : state.locations?.find(location => location.id === destinationId) || null
+    const movementActionCost = movementActionPaid ? 0 : attachmentMovementActionCost(state, inv.location, destinationId)
+    if (movementActionCost && (state.phase !== 'investigation' || state.currentSeat !== inv.seat
+      || inv.turnEnded || actionsAvailable(inv) < movementActionCost)) return '必须有足够行动支付进入或离开地点的额外费用'
     const discardCosts = [currentLocation, destination].filter(location => location?.revealed
       && registeredEntry(location.originalCode || location.code)?.locationRule?.extraHandDiscardOnMove).length
     if (discardCosts && (inv.hand || []).filter(code => canDiscardFromHand(inv, code)).length < discardCosts) return '必须有足够手牌支付进入或离开地点的额外费用'

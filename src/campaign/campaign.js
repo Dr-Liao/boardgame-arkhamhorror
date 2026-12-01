@@ -26,7 +26,8 @@ export function campaignGrantedCards(record) {
 }
 const campaignGrantedFor = record => code => campaignGrantedCards(record).includes(code)
 const ordinaryFor = record => code =>
-  !campaignGrantedFor(record)(code) && (record.draftMode ? DRAFT_PLAYER_CARD_CODES.includes(code) : ordinary(code))
+  !campaignGrantedFor(record)(code) && (registeredEntry(code)?.flags?.purchaseAtCreationOnly === true
+    || (record.draftMode ? DRAFT_PLAYER_CARD_CODES.includes(code) : ordinary(code)))
 
 function countedDeck(record, deck = record.deck) {
   if (!record.retainedUpgrades?.length) return deck
@@ -431,6 +432,7 @@ export function replacementAnalysis(record, addedCode, campaignRecords = null, c
   // 2026-11-13 P1-17：战役禁用卡（02310 等）与存在抹除名单不得进入牌组。
   if (context?.invalidCards?.includes(addedCode)) return result
   if (!added || record.status !== 'active' || campaignDeckLocked(record)
+    || entryFlagOf(addedCode)?.flags?.purchaseAtCreationOnly === true
     || entryFlagOf(addedCode)?.campaignDeck?.startingOnly || !poolFor(record, context).includes(addedCode) || !isCardAvailable(addedCode)
     || !isPlayable(added) || !matchesDeckOptions(inv, added, [...record.deck, addedCode]) || added.signatureFor || added.subtype) return result
   const requiredResearch = researchRequirementFor(addedCode)

@@ -158,3 +158,23 @@
 | 沉睡者墓穴 | 墓穴静默、克苏鲁苏醒、仪式收束 | ★ Halls of the Undead → Phantasm → ★ The Second Coming Instrumental |
 | 阿卡姆的毁灭 第一部分 | 幽灵商店、暴雨、街区失守 | ★ Disquiet → ★ Dark Dance → Day of Chaos |
 | 阿卡姆的毁灭 第二部分 | 克苏鲁降临、终局鏖战、尾声抉择 | ★ Unlight → ★ Colossus → Despair and Triumph |
+
+## 灰烬同袍会（第二季）
+
+三关各三首，共 9 首不同录音。每关新增两首并复用一首，旧曲复用率为 **33.3%**，战役内无重复。新增录音由 Kevin MacLeod 创作，下载自 Incompetech，按 CC BY 4.0 署名，转码为 44.1 kHz、128 kbps MP3。逐曲来源、ISRC 与校验值见 [sources.json](sources.json)，署名见 [CREDITS.txt](CREDITS.txt)。
+
+| 关卡 | 场景风格 | 播放顺序（★为新增） |
+| --- | --- | --- |
+| 烈火渐起 | 米斯卡塔尼克校园、夜间火势蔓延、寻找阿米蒂奇博士 | ★ Fire Prelude → ★ Constance → Controlled Chaos |
+| 迷烟重重 | 阿卡姆迷雾、六位市民疑踪、烈焰印记 | ★ Night on the Docks - Trumpet → ★ Spy Glass → Dark Walk |
+| 灰烬女王 | 阿卡姆下水道、水闸机关、灰烬女王俄洛寇斯 | ★ The Pyre → ★ Final Count → Enter the Maze |
+
+## 血之子（第二季）
+
+三关各三首，共 9 首不同录音。每关新增两首并复用一首，旧曲复用率为 **33.3%**，战役内无重复。新增录音由 Kevin MacLeod 创作，下载自 Incompetech，按 CC BY 4.0 署名，转码为 44.1 kHz、128 kbps MP3。逐曲来源、ISRC 与校验值见 [sources.json](sources.json)，署名见 [CREDITS.txt](CREDITS.txt)。
+
+| 关卡 | 场景风格 | 播放顺序（★为新增） |
+| --- | --- | --- |
+| 血河 | 滨水区血案、昼夜交替、朱莉娅·斯特恩疑踪 | ★ SCP-x6x (Hopes) → ★ Redletter → Dark Fog |
+| 新地平线 | 工厂日夜轮转、幽暗洞窟、血疫源头 | ★ Industrial Cinematic → ★ Giant Wyrm → Shadowlands 3 - Machine |
+| 血钱 | 威尔克斯庄园晚宴、血月异变、终局对决 | ★ Grand Dark Waltz Allegro → ★ Nerves → Gathering Darkness |

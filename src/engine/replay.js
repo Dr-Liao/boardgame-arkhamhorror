@@ -107,6 +107,7 @@ export function captureReplayLog(state) {
       rulesVersion: state.rulesVersion ?? null,
       moveCount: moves.length,
       ...(setup.encounterRulesVersion != null ? { encounterRulesVersion: setup.encounterRulesVersion } : {}),
+      ...(setup.creationRewards ? { creationRewards: structuredClone(setup.creationRewards) } : {}),
       ...(setup._sharedFreeWindows === true ? { sharedFreeWindowsAtSetup: true } : {}),
     },
     settings: {
@@ -175,6 +176,7 @@ export function replayLog(log, { until = null, observe = null } = {}) {
   const state = createGameState(settings, players, {
     sharedFreeWindows: log.meta?.sharedFreeWindowsAtSetup === true,
     encounterRulesVersion: log.meta?.encounterRulesVersion ?? 1,
+    creationRewards: log.meta?.creationRewards,
   })
   // 建局状态本身没有动作日志；补一个空数组，让 `until: 0` 的结果形状和真实对局一致。
   if (!Array.isArray(state.actionLog)) state.actionLog = []

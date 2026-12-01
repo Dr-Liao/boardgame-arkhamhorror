@@ -1,0 +1,178 @@
+{
+  "id": "fortuneAndFollyPartII",
+  "campaignId": "fortuneAndFolly",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro1",
+          "title": "时运与愚行（第二部分）",
+          "text": "周六夜晚如期而至，「轮盘之惑」迎来一周中最喧嚣的高峰。借着拥挤人潮的掩护，你们重返赌场展开正式劫案。你们必须潜入员工禁区、完成至少四项劫案任务以破解重重封锁的金库大门，从遗物室夺走「时运泉源」，并在阿巴兰与异界猎手封死全部退路前逃出生天。"
+        }
+      ],
+      "setup": [
+        {
+          "id": "stashAndGather",
+          "text": "取回第一部分记录中藏匿于赌场大厅下方的支援并加入对应调查员起始手牌。收集《时运与愚行》主遭遇组全部卡牌，将《时运选民》与《计划泡汤》两个遭遇组放到一边。"
+        },
+        {
+          "id": "agendaAndActDecks",
+          "text": "用议程 2 至 4（掀开底牌、转折点、梭哈）组成议程牌库，用幕 2 至 3（好戏上场、出口）组成幕牌库。若记录了「调查员需要时间休整」，在议程 2a 放置 1 个毁灭标记。"
+        },
+        {
+          "id": "rolesAndAlarm",
+          "text": "恢复每位调查员在第一部分及检查点记录的角色卡（若已升级则老练面朝上）与警戒等级。若跳过第一部分，则按常规自选生疏面角色卡并将初始警戒等级设为 1。"
+        },
+        {
+          "id": "placeLocations",
+          "text": "将赌场大厅、赌场交谊厅、高注赌桌（繁忙之夜面朝上）以及其余所有公共区与禁区地点全部放入场。每位调查员从赌场大厅开始游戏。"
+        },
+        {
+          "id": "heistAndWellspring",
+          "text": "将「劫案」故事卡置于金库大门旁。将「时运泉源」（稳定面朝上）附属到遗物室，并放置第一部分记录的剩余线索数（若跳过第一部分则每名调查员放置 7 个线索）。"
+        },
+        {
+          "id": "partICarryover",
+          "text": "若已说服伊萨玛拉参与劫案，将伊萨玛拉·奥多涅斯（交谊厅歌姬，同伙面）放入赌场交谊厅；若已赢空庄家，将现金推车放入高注赌桌。"
+        },
+        {
+          "id": "spawnAndSetAside",
+          "text": "从遭遇牌库找出 1 名赌场警卫生成在高注赌桌，找出 1 名巡逻保全生成在赌场交谊厅。将阿巴兰·阿里戈里亚加（失控的阿巴兰）、3 张「时运不济」故事卡、投递包裹、命运牌库与伊萨玛拉·奥多涅斯（火红歌姬）放到一边。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "restrictedWing",
+          "title": "潜入员工禁区",
+          "text": "常规进入员工通道需要团队支付每名调查员 4 个线索，也可从赌场交谊厅借通风管道直达守卫室。员工通道一旦揭示，立即在老板办公室生成「失控的阿巴兰」，并将《时运选民》遭遇组与弃牌堆洗入遭遇牌库。"
+        },
+        {
+          "id": "vaultAndRelicRoom",
+          "title": "金库大门与遗物室",
+          "text": "在完成「劫案」故事卡上 8 项任务中的至少 4 项之前，无法进入金库大门。进入金库大门后，通过意志或敏捷检定（难度 4）并团队支付每名调查员 4 个线索，即可揭示遗物室并将时运泉源上的所有线索移至遗物室。"
+        },
+        {
+          "id": "escalation",
+          "title": "计划泡汤与时运不济",
+          "text": "议程 2 推进时，在轮盘赌桌生成「异空间漫步者」并将《计划泡汤》遭遇组洗入遭遇牌库。议程 3 推进时，随机揭示 1 张「时运不济」故事卡。一旦有调查员夺取时运泉源，所有赌场敌人失去冷漠与巡逻并获得猎手关键字，展开最终追击。"
+        }
+      ],
+      "story": [
+        {
+          "id": "additionalRewards",
+          "title": "额外奖励",
+          "text": "统计「劫案」故事卡上已完成的任务数量（若跳过第一部分则视为额外加 2 项）。超出 4 项的每项任务为每位调查员提供 1 点额外经验。若完成至少 5 项任务且伊萨玛拉仍在场上，一位调查员可将伊萨玛拉·奥多涅斯（火红歌姬）加入牌组；若完成至少 6 项任务，一位调查员可将命运牌库加入牌组。"
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "无结局",
+          "text": "若未达成任何结局：只要有至少一名调查员成功撤退，改为结算结局 2；否则改为结算结局 3。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "你们与伊萨玛拉端详着那枚能扭曲概率的古老硬币，趁阿巴兰与时运选民尚未重整旗鼓之前迅速离开蒙特卡洛。记录小队插手了阿巴兰的事务，指派一名调查员持有时运泉源，领取胜利区经验并结算额外奖励。"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "你们九死一生逃出了异界怪物与保安的围追堵截，但未能带走时运泉源。赌场从此永久歇业，阿巴兰携遗物销声匿迹。记录时运选民向你们施加了厄运，领取胜利区经验并核算额外奖励。"
+        },
+        {
+          "id": "resolution3",
+          "title": "结局 3",
+          "text": "不知过了多久你们在死寂的空赌场中苏醒，赌客、教徒与遗物早已无影无踪，阿巴兰和时运选民彻底人间蒸发。记录时运选民向你们施加了厄运，领取胜利区经验并核算额外奖励。"
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro1",
+          "title": "Fortune and Folly, Part II",
+          "text": "Saturday night arrives at Defis de la Roulette, the busiest evening of the week. Under cover of the packed crowd, your crew returns to execute the heist. You must slip past public security into the restricted staff wing, complete at least four heist tasks to unlock the heavily warded Vault Door, seize the Wellspring of Fortune from the Relic Room, and escape before Abarran and the forces he commands seal every exit."
+        }
+      ],
+      "setup": [
+        {
+          "id": "stashAndGather",
+          "text": "Retrieve any assets recorded as stashed beneath Casino Floor during Part I and add them to their owners' opening hands. Gather all cards from the Fortune and Folly encounter set, and set aside the Fortune's Chosen and Plan in Shambles encounter sets."
+        },
+        {
+          "id": "agendaAndActDecks",
+          "text": "Build the agenda deck using Agendas 2 to 4 (Opening Hand, The Turn, All Bets Down) and the act deck using Acts 2 to 3 (The Take, The Exit). If the investigators need time to rest, place 1 doom on Agenda 2a."
+        },
+        {
+          "id": "rolesAndAlarm",
+          "text": "Restore each investigator's Role story assets (with Practiced sides faceup if upgraded at the Checkpoint) and recorded alarm levels. If you skipped Part I, choose Unpracticed Role assets as normal and start each investigator at alarm level 1."
+        },
+        {
+          "id": "placeLocations",
+          "text": "Put Casino Floor, Casino Lounge, and High Roller's Table into play with their Busy Night sides faceup, along with all other Public and Restricted locations. Each investigator begins play at Casino Floor."
+        },
+        {
+          "id": "heistAndWellspring",
+          "text": "Place The Heist story card next to Vault Door. Attach The Wellspring of Fortune (Stable side) to Relic Room with the recorded number of clues from Part I (or 7 per investigator if Part I was skipped)."
+        },
+        {
+          "id": "partICarryover",
+          "text": "If you convinced Isamara to participate in the heist, put Isamara Ordonez (Lounge Singer, Crew) into play at Casino Lounge. If you cleaned out the house, put Cash Cart into play at High Roller's Table."
+        },
+        {
+          "id": "spawnAndSetAside",
+          "text": "Search the encounter deck for 1 Casino Guard and spawn it at High Roller's Table, and 1 Security Patrol and spawn it at Casino Lounge. Set aside Abarran Arrigorriagakoa (Abarran Unleashed), the three Fortune's Disfavor story cards, Package Delivery, Deck of Possibilities, and Isamara Ordonez (The Torch Singer)."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "restrictedWing",
+          "title": "Entering the Restricted Area",
+          "text": "Entering Staff Access Hallway normally requires spending 4 clues per investigator as a group, unless you open the vent from Casino Lounge. When Staff Access Hallway is revealed, spawn Abarran Unleashed at Owner's Office and shuffle the Fortune's Chosen encounter set and discard pile into the encounter deck."
+        },
+        {
+          "id": "vaultAndRelicRoom",
+          "title": "Vault Door and Relic Room",
+          "text": "Investigators cannot enter Vault Door until at least 4 of the 8 tasks on The Heist story card are completed. From Vault Door, pass a willpower or agility test (4) and spend 4 clues per investigator to reveal Relic Room and move all clues from The Wellspring of Fortune onto Relic Room."
+        },
+        {
+          "id": "escalation",
+          "title": "Plan in Shambles and Fortune's Disfavor",
+          "text": "When Agenda 2 advances, spawn Dimensional Shambler at Roulette Wheel and shuffle Plan in Shambles into the encounter deck. When Agenda 3 advances, trigger a random Fortune's Disfavor story card. Once an investigator claims The Wellspring of Fortune, all Casino enemies lose aloof and patrol and gain hunter for the final escape."
+        }
+      ],
+      "story": [
+        {
+          "id": "additionalRewards",
+          "title": "Additional Rewards",
+          "text": "Count the number of completed tasks on The Heist story card (add 2 if Part I was skipped). Each investigator earns 1 bonus experience for each task beyond 4. If 5 or more tasks were completed and Isamara Ordonez remained in play, one investigator may add Isamara Ordonez (The Torch Singer) to their deck. If 6 or more tasks were completed, one investigator may add Deck of Possibilities to their deck."
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "If no resolution was reached: if at least one investigator resigned, proceed to Resolution 2; otherwise proceed to Resolution 3."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "Together with Isamara, you examine the strange ancient coin that warps probability around it and slip out of Monte Carlo before Abarran can rally the Fortune's Chosen. Record that the cell meddled in Abarran's affairs, choose a bearer for The Wellspring of Fortune, earn victory experience, and claim Additional Rewards."
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "You barely escape the monsters and security swarming the casino, but the Wellspring of Fortune eluded your grasp. The casino shuts its doors forever and Abarran vanishes with the relic. Record that Fortune's Chosen have bound you with bad luck, earn victory experience, and check Additional Rewards."
+        },
+        {
+          "id": "resolution3",
+          "title": "Resolution 3",
+          "text": "You awaken in an utterly silent, abandoned casino with no trace of patrons, cultists, or the relic. Abarran and the Fortune's Chosen have disappeared without a lead. Record that Fortune's Chosen have bound you with bad luck, earn victory experience, and check Additional Rewards."
+        }
+      ]
+    }
+  }
+}

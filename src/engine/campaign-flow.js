@@ -412,11 +412,21 @@ function finishScenario(state, resolutionKey, events) {
   const current = graph.nodes[campaign.flow?.nodeId]
   const node = current?.type === 'scenario' && current.scenarioId === sc.id ? current
     : Object.values(graph.nodes).find(item => item.type === 'scenario' && item.scenarioId === sc.id)
-  // 批次 2 支线插入：独立关卡结算后不回主战役 flow，而是回到插入前的关间节点，
-  // 由 hubContinue 重新打开关间窗口，再由席位确认推进到原定下一章。
+  // 批次 2 支线插入：独立关卡结算后不回主战役 flow；若为多章支线则衔接下一章，
+  // 全部章节结束后再回到插入前的关间节点，由席位确认推进到原定下一章。
   if (campaign.sideStoryReturn?.scenarioId === sc.id) {
-    campaign.pendingNode = campaign.sideStoryReturn.nodeId
-    delete campaign.sideStoryReturn
+    const remaining = campaign.sideStoryReturn.remainingScenarioIds || []
+    if (remaining.length > 0) {
+      campaign.sideStoryReturn = {
+        ...campaign.sideStoryReturn,
+        nextScenarioId: remaining[0],
+        remainingScenarioIds: remaining.slice(1),
+      }
+      campaign.pendingNode = campaign.sideStoryReturn.nodeId
+    } else {
+      campaign.pendingNode = campaign.sideStoryReturn.nodeId
+      delete campaign.sideStoryReturn
+    }
   } else {
     campaign.pendingNode = node?.next
   }

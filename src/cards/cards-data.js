@@ -8,7 +8,7 @@ export const META = {
     "playerCards": 1683,
     "weaknesses": 147
   },
-  "resourceVersion": "49bc76fbb6d057d380866e41616a14f246e0405abeeceb07b05d4c7f847db9b9",
+  "resourceVersion": "1b8cc63f71ade9aed49ff2416fca63b1e4db399787a3adedab3e7ef851da1966",
   "schemaVersion": 2,
   "source": "参考资源/ArkhamHorror-main/frontend/public/cards_en.json",
   "sources": [
@@ -118,7 +118,7 @@ export const META = {
       "status": "valid"
     }
   ],
-  "strictAccepted": 2926,
+  "strictAccepted": 2956,
   "total": 5930,
   "types": {
     "act": 374,
@@ -50909,6 +50909,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12104"
   },
   "12105": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -50922,7 +50923,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 1,
@@ -50958,6 +50959,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12105"
   },
   "12106": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The wind carries the scent of smoke from across campus. A plume of flame rises from a nearby building.",
     "backFlavorZh": "穿过校园的风中有烟味，附近一栋楼升起了烈火。",
@@ -50974,7 +50976,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "doom": 3,
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 2,
@@ -51013,6 +51015,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12106"
   },
   "12107": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Cinders fly through the air above Miskatonic University. The wail of a fire alarm resounds across the quad as dozens of frightened students flee the scene.",
     "backFlavorZh": "米大的天上飞扬着灰烬。火警报警器的哀嚎遍布校园，几十个担惊受怕的学生夺路而逃。",
@@ -51029,7 +51032,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "doom": 5,
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 3,
@@ -51068,6 +51071,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12107"
   },
   "12108": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Thick, black smoke fills the air around you as you fall to your knees, coughing. Hazy dark shapes move somewhere beyond the roaring flames. Try as you might, you cannot pull yourself to safety. Your vision swims as you lose consciousness.",
     "backFlavorZh": "你周围全是浓浓黑烟，你跪倒在地，咳嗽不止。咆哮的烈火远方闪过朦胧的黑影。你竭尽全力，也无法将自己带到安全之处。天旋地转，你失去了意识。",
@@ -51084,7 +51088,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "doom": 10,
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 4,
@@ -51123,6 +51127,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12108"
   },
   "12109": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "You find your friend's satchel, scorched with a stylized emblem of an open palm. Wherever your friend is, you imagine they didn't go willingly. As you turn to leave, you are confronted by a masked figure wreathed in flame. As the room erupts into flames around you, they let out a chilling wail.",
     "backFlavorZh": "你找到了朋友的背包，背包被灼烧，上面留有一个张开手掌的图案。无论朋友身在何处，你想他们都不是自愿离开。你转身离开时，一个周身缠绕火焰的蒙面身影挡住去路。房间在你周围燃起火焰时，对方发出一声令人毛骨悚然的哀号。",
@@ -51139,7 +51144,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 5,
@@ -51178,6 +51183,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12109"
   },
   "12110": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "You emerge from the dormitories, lungs bursting, into the crisp autumn evening. Looking behind, there is no trace of your pursuer. You remember your friend planned to consult Miskatonic University's head librarian, Dr. Henry Armitage. He may be able to help you understand what is going on.",
     "backFlavorZh": "你冲出宿舍，在清朗的秋夜中感觉肺都要炸开了。回过头，已经没有追兵的身影。你想起朋友打算咨询米大图书馆的负责人，亨利·阿米蒂奇博士。他或许能帮助你理清发生了什么。",
@@ -51193,7 +51199,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 6,
@@ -51232,6 +51238,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12110"
   },
   "12111": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "You find Dr. Armitage barricaded in one of Orne Library's lecture halls.\n\"Some on campus have been acting strange lately, your friend among them. But all of that can wait. We must confront your pursuer and stop them before the entire campus burns!\" Dr. Armitage says.",
     "backFlavorZh": "你发现阿米蒂奇博士困守在奥恩图书馆的讲堂里。\n“校园里近来有人行事古怪，你的朋友也是。但这些事情都不是最紧急的。现在我们要直面你的追兵，阻止此人烧毁整个校园！”阿米蒂奇博士说道。",
@@ -51248,7 +51255,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 7,
@@ -51287,6 +51294,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12111"
   },
   "12112": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Your nightmarish pursuer reels back, clutching both hands to their head, as if trying to pry their mask off. The sound of sirens in the distance grows louder. You turn to see a gaggle of terrified students rush past you. When you turn your attention back to your flaming nemesis, they have vanished into thin air.",
     "backFlavorZh": "你那噩梦般的追兵倒退一步，双手抱头，仿佛要把面具扯下来。远方的警报声越来越响。你转身，一大群惊慌失措的学生跑过身边。等你再把注意力转回燃烧的敌人，却发现对方已经消失无踪。",
@@ -51302,7 +51310,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 8,
@@ -51341,6 +51349,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12112"
   },
   "12113": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Your friend's room is in utter disarray. But are these signs of a weary mind, or of some kind of struggle?",
     "backFlavorZh": "朋友的房间一团糟。但这到底是因为屋主心烦意乱，还是因为这里发生过一场打斗？",
@@ -51357,7 +51366,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 9,
@@ -51400,6 +51409,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12113"
   },
   "12114": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -51413,7 +51423,7 @@ export const ALL_CARDS = {
     "damage": 2,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 10,
@@ -51462,6 +51472,7 @@ export const ALL_CARDS = {
     "victory": 2
   },
   "12115": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -51476,7 +51487,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 1,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "spreading_flames",
     "encounterName": "Spreading Flames",
     "encounterPosition": 11,
@@ -51531,6 +51542,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12115"
   },
   "12116": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The quad is the central crossroads of Miskatonic University.",
     "backFlavorZh": "广场位于米大正中心，连接着校园各处。",
@@ -51546,7 +51558,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "miskatonic_university",
     "encounterName": "Miskatonic University",
     "encounterPosition": 1,
@@ -51590,6 +51602,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12116"
   },
   "12117": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Recently renovated, the dormitories boast some of the best modern conveniences, including air conditioning, flush toilets, and a communal ice box.",
     "backFlavorZh": "最近翻修过的宿舍有了很多值得夸耀的现代顶尖便利设施，比如空调，抽水马桶和共享冰箱。",
@@ -51605,7 +51618,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "miskatonic_university",
     "encounterName": "Miskatonic University",
     "encounterPosition": 2,
@@ -51648,6 +51661,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12117"
   },
   "12118": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The construction of the West Memorial Science Hall at the northern end of campus is confusing, to say the least. However, students nevertheless are more than happy for the modern facilities and state-of-the-art science equipment.",
     "backFlavorZh": "西部纪念科技馆建立在校园北部的举措令很多人摸不着头脑。但学生们还是非常乐于见到现代的设备和顶尖的科技仪器。",
@@ -51663,7 +51677,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "miskatonic_university",
     "encounterName": "Miskatonic University",
     "encounterPosition": 3,
@@ -51707,6 +51721,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12119": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A generous grant from Tillinghast Endeavors has allowed the university to bring the storied observatory back, bigger and better than ever.",
     "backFlavorZh": "蒂林哈斯特产业的一笔捐款让大学得以重建著名的天文台，规模更胜往昔。",
@@ -51722,7 +51737,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "miskatonic_university",
     "encounterName": "Miskatonic University",
     "encounterPosition": 4,
@@ -51765,6 +51780,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12119"
   },
   "12120": {
+    "acceptanceProfile": "core2026-player-c-2026-11",
     "availability": "catalog-only",
     "backFlavor": "To take every precaution since the flood, the Orne librarians have cleared out the basement archives and worked to waterproof the building.",
     "backFlavorZh": "在洪水之后，为了做好一切防范手段，奥恩图书馆的管理员清空了底下的档案，并正在为图书馆增设防水措施。",
@@ -51780,7 +51796,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "miskatonic_university",
     "encounterName": "Miskatonic University",
     "encounterPosition": 5,
@@ -51824,6 +51840,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12121": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -51837,7 +51854,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "ashen_pilgrims",
     "encounterName": "Ashen Pilgrims",
     "encounterPosition": 1,
@@ -51885,6 +51902,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12121"
   },
   "12122": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -51898,7 +51916,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "ashen_pilgrims",
     "encounterName": "Ashen Pilgrims",
     "encounterPosition": 3,
@@ -51945,6 +51963,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12122"
   },
   "12123": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -51958,7 +51977,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "bystanders",
     "encounterName": "Bystanders",
     "encounterPosition": 1,
@@ -52006,6 +52025,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12123"
   },
   "12124": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52018,7 +52038,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "cosmic_evils",
     "encounterName": "Cosmic Evils",
     "encounterPosition": 1,
@@ -52059,6 +52079,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12124"
   },
   "12125": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52071,7 +52092,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "eldritch_lore",
     "encounterName": "Eldritch Lore",
     "encounterPosition": 1,
@@ -52112,6 +52133,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12125"
   },
   "12126": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52124,7 +52146,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "eldritch_lore",
     "encounterName": "Eldritch Lore",
     "encounterPosition": 3,
@@ -52166,6 +52188,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12126"
   },
   "12127": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52178,7 +52201,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "hallucinations",
     "encounterName": "Hallucinations",
     "encounterPosition": 1,
@@ -52219,6 +52242,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12127"
   },
   "12128": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52231,7 +52255,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "hallucinations",
     "encounterName": "Hallucinations",
     "encounterPosition": 3,
@@ -52275,6 +52299,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12128"
   },
   "12129": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52287,7 +52312,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "fire_ch2",
     "encounterName": "Fire!",
     "encounterPosition": 1,
@@ -52328,6 +52353,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12129"
   },
   "12130": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52340,7 +52366,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "fire_ch2",
     "encounterName": "Fire!",
     "encounterPosition": 6,
@@ -52382,6 +52408,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12130"
   },
   "12131": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52394,7 +52421,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "mad_science",
     "encounterName": "Mad Science",
     "encounterPosition": 1,
@@ -52435,6 +52462,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12131"
   },
   "12132": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52448,7 +52476,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "mad_science",
     "encounterName": "Mad Science",
     "encounterPosition": 3,
@@ -52495,6 +52523,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12132"
   },
   "12133": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "灰烬女王",
@@ -52508,7 +52537,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "smoke_and_mirrors",
     "encounterName": "Smoke and Mirrors",
     "encounterPosition": 1,
@@ -52544,6 +52573,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12133"
   },
   "12134": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "An itch you've done your best to ignore becomes unbearable. Pulling back your sleeve reveals a patch of peeling gray skin. Gingerly, you scratch the dead skin to reveal a smooth scar, almost as though you were branded. The scar resembles a hand with an unblinking eye inset into it. Touching it gives you a warm, heady feeling, like being drunk.",
     "backFlavorZh": "你极力忽视的瘙痒越来越无法忍受。你拉开袖子，发现一块灰皮正在剥落。你小心翼翼地刮开死皮，露出一块光滑的疤，仿佛有人在你身上烙下了印记。疤的样子像是一只手，中间嵌着一颗张开的眼。你摸了摸，只觉得温暖，又有点头重脚轻，跟喝醉了似的。",
@@ -52560,7 +52590,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "doom": 10,
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "smoke_and_mirrors",
     "encounterName": "Smoke and Mirrors",
     "encounterPosition": 2,
@@ -52599,6 +52629,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12134"
   },
   "12135": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "You check your watch and realize it is already half past 11. Cursing, you hail a cab to make your way to Easttown.",
     "backFlavorZh": "你看了看表，发现时间已经过了11点半。你咒骂着叫了辆车，往东城区而去。",
@@ -52615,7 +52646,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "doom": 8,
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "smoke_and_mirrors",
     "encounterName": "Smoke and Mirrors",
     "encounterPosition": 3,
@@ -52654,6 +52685,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12135"
   },
   "12136": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Your search has turned up some interesting results. With all that you've learned, you and Dr. Armitage should have enough clues to find your friend's whereabouts. You hail a cab back to Easttown to discuss your findings.",
     "backFlavorZh": "你调查的结果耐人寻味。现在你和阿米蒂奇博士应该有足够的线索，能找到你朋友的下落了。你叫了辆车，回东城区讨论自己的发现。",
@@ -52669,7 +52701,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "smoke_and_mirrors",
     "encounterName": "Smoke and Mirrors",
     "encounterPosition": 4,
@@ -52708,6 +52740,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12136"
   },
   "12137": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52721,7 +52754,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 1,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "smoke_and_mirrors",
     "encounterName": "Smoke and Mirrors",
     "encounterPosition": 5,
@@ -52763,6 +52796,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12137"
   },
   "12138": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52776,7 +52810,7 @@ export const ALL_CARDS = {
     "damage": 2,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "smoke_and_mirrors",
     "encounterName": "Smoke and Mirrors",
     "encounterPosition": 9,
@@ -52827,6 +52861,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12139": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52840,7 +52875,7 @@ export const ALL_CARDS = {
     "damage": 0,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "people_of_arkham",
     "encounterName": "People of Arkham",
     "encounterPosition": 1,
@@ -52891,6 +52926,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12140": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52904,7 +52940,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "people_of_arkham",
     "encounterName": "People of Arkham",
     "encounterPosition": 2,
@@ -52955,6 +52991,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12141": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -52968,7 +53005,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "people_of_arkham",
     "encounterName": "People of Arkham",
     "encounterPosition": 3,
@@ -53019,6 +53056,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12142": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -53032,7 +53070,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "people_of_arkham",
     "encounterName": "People of Arkham",
     "encounterPosition": 4,
@@ -53083,6 +53121,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12143": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -53096,7 +53135,7 @@ export const ALL_CARDS = {
     "damage": 0,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "people_of_arkham",
     "encounterName": "People of Arkham",
     "encounterPosition": 5,
@@ -53147,6 +53186,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12144": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -53160,7 +53200,7 @@ export const ALL_CARDS = {
     "damage": 0,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "people_of_arkham",
     "encounterName": "People of Arkham",
     "encounterPosition": 6,
@@ -53211,6 +53251,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12145": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "There's never a quiet night in Downtown. Arkham's busiest district is home to glamorous new theaters, hotels, high-rises, and the finest dining in all of Massachusetts (or so they say).",
     "backFlavorZh": "商业区是座不夜城。这里是阿卡姆最繁忙的城区，有着崭新华丽的剧场、酒店、高楼大厦，还有马萨诸塞州最好的餐厅（至少他们自己是这么说的）。",
@@ -53225,7 +53266,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 1,
@@ -53270,6 +53311,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12146": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "There's never a quiet night in Downtown. Arkham's busiest district is home to glamorous new theaters, hotels, high-rises, and the finest dining in all of Massachusetts (or so they say).",
     "backFlavorZh": "商业区是座不夜城。这里是阿卡姆最繁忙的城区，有着崭新华丽的剧场、酒店、高楼大厦，还有马萨诸塞州最好的餐厅（至少他们自己是这么说的）。",
@@ -53284,7 +53326,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 2,
@@ -53329,6 +53371,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12147": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The newest district in Arkham is filled with fashionable shops, swinging jazz music, and a growing population of students and young newcomers.",
     "backFlavorZh": "阿卡姆最新的街区满是时髦的商店、摇摆的爵士乐，以及越来越多的学生和年轻外来居民。",
@@ -53343,7 +53386,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 3,
@@ -53387,6 +53430,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12147"
   },
   "12148": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The newest district in Arkham is filled with fashionable shops, swinging jazz music, and a growing population of students and young newcomers.",
     "backFlavorZh": "阿卡姆最新的街区满是时髦的商店、摇摆的爵士乐，以及越来越多的学生和年轻外来居民。",
@@ -53401,7 +53445,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 4,
@@ -53445,6 +53489,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12148"
   },
   "12149": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Northside is an industrial hub, boasting modern factories, cheap housing for migrant workers, and the newly restored Arkham Advertiser.",
     "backFlavorZh": "北区是工业区，现代工厂拔地而起，移民工人的廉价住房如雨后春笋。这里还有最近重建的阿卡姆报社。",
@@ -53459,7 +53504,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 5,
@@ -53501,6 +53546,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12149"
   },
   "12150": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The oldest district in Arkham, Easttown hasn't aged well. While Hibb's Roadhouse and Velma's Diner are well-frequented establishments, newcomers find very little else inviting.",
     "backFlavorZh": "东城区是阿卡姆历史最悠久的城区，却已显得破败不堪。希伯特路边酒馆和维尔玛小餐馆虽然门庭若市，但除此之外，新来的人很难觉得这里还有什么吸引力。",
@@ -53515,7 +53561,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 6,
@@ -53557,6 +53603,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12150"
   },
   "12151": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Since the flood, the Merchant District has become a focal point for business and development in Arkham. Each day seems to bring in more and more construction, workers, and industry.",
     "backFlavorZh": "洪水之后，商人区成了阿卡姆商业和发展的焦点。这里每天都见证着越来越多的建筑、工人和产业兴起。",
@@ -53571,7 +53618,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 7,
@@ -53614,6 +53661,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12151"
   },
   "12152": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "With its streets perpetually flooded, the former Rivertown district is a ghost town. Only dour factories, with their heavy cement foundations, are able to stand among the waterlogged shanties.",
     "backFlavorZh": "先前的河岸城街道被永久淹没，成了一片鬼镇。只有采用厚重混凝土地基的阴沉工厂，还屹立在洪水浸过的棚户区中。",
@@ -53628,7 +53676,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 8,
@@ -53672,6 +53720,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12153": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Situated on the southern slope of French Hill, Southside is perhaps the most welcoming and quiet of Arkham's districts.",
     "backFlavorZh": "南区位于法兰西山南麓，兴许是阿卡姆最宁静、最有魅力的区域。",
@@ -53686,7 +53735,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 9,
@@ -53728,6 +53777,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12153"
   },
   "12154": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The stately homes of French Hill have fallen into disrepair as the old families slowly die out.",
     "backFlavorZh": "古老世家逐渐凋零，法兰西山的大宅也就随之变得年久失修。",
@@ -53742,7 +53792,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 10,
@@ -53785,6 +53835,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12155": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Arkham's own Miskatonic University is often a source of rumors and gossip. The university's restricted archives are a subject of great interest, and the campus is often awash with chatter about the strange findings of its curious faculty.",
     "backFlavorZh": "阿卡姆的米斯卡塔尼克大学经常成为流言蜚语的源头。大学的封闭档案是各方关注的焦点，好奇的教职工的各种发现也常常成为校园中的热门话题。",
@@ -53799,7 +53850,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 11,
@@ -53843,6 +53894,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12156": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Arkham's own Miskatonic University is often a source of rumors and gossip. The university's restricted archives are a subject of great interest, and the campus is often awash with chatter about the strange findings of its curious faculty.",
     "backFlavorZh": "阿卡姆的米斯卡塔尼克大学经常成为流言蜚语的源头。大学的封闭档案是各方关注的焦点，好奇的教职工的各种发现也常常成为校园中的热门话题。",
@@ -53857,7 +53909,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_ch2",
     "encounterName": "Arkham",
     "encounterPosition": 12,
@@ -53901,6 +53953,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12157": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -53913,7 +53966,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arcane_lock",
     "encounterName": "Arcane Lock",
     "encounterPosition": 1,
@@ -53956,6 +54009,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12157"
   },
   "12158": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -53968,7 +54022,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "bad_weather",
     "encounterName": "Bad Weather",
     "encounterPosition": 1,
@@ -54010,6 +54064,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12158"
   },
   "12159": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -54022,7 +54077,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "bad_weather",
     "encounterName": "Bad Weather",
     "encounterPosition": 3,
@@ -54063,6 +54118,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12159"
   },
   "12160": {
+    "acceptanceProfile": "core2026-campaign-a-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -54075,7 +54131,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "dead_ends",
     "encounterName": "Dead Ends",
     "encounterPosition": 1,
@@ -54117,6 +54173,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12160"
   },
   "12161": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -54129,7 +54186,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "dead_ends",
     "encounterName": "Dead Ends",
     "encounterPosition": 3,
@@ -54170,6 +54227,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12161"
   },
   "12162": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -54183,7 +54241,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "flying_terrors",
     "encounterName": "Flying Terrors",
     "encounterPosition": 1,
@@ -54229,6 +54287,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12162"
   },
   "12163": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -54241,7 +54300,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "flying_terrors",
     "encounterName": "Flying Terrors",
     "encounterPosition": 3,
@@ -54282,6 +54341,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12163"
   },
   "12164": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -54295,7 +54355,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "gangs_of_arkham",
     "encounterName": "Gangs of Arkham",
     "encounterPosition": 1,
@@ -54342,6 +54402,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12164"
   },
   "12165": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -54354,7 +54415,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "gangs_of_arkham",
     "encounterName": "Gangs of Arkham",
     "encounterPosition": 3,
@@ -54513,6 +54574,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12167"
   },
   "12168": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "灰烬女王",
@@ -54526,7 +54588,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 1,
@@ -54562,6 +54624,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12168"
   },
   "12169": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "From somewhere deep within the bowels of the city, a searing flame grows in intensity. Those who bear the mark of the queen arise to herald her return.",
     "backFlavorZh": "城市深处的某个地方，灼热的火焰越烧越旺。戴着女王印记的信徒纷纷起立，宣告着她的重生。",
@@ -54578,7 +54641,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "doom": 6,
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 2,
@@ -54617,6 +54680,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12169"
   },
   "12170": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backName": "The Mother Arrives",
@@ -54632,7 +54696,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "doom": 10,
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 3,
@@ -54671,6 +54735,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12170"
   },
   "12171": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A knotted, claw-like hand grabs your arm as dozens more wrap around you, embracing you. The touch burns. You scream as a horrifying, toothy maw opens in Elokoss' belly.\n\"Don't worry. She only wants to honor you,\" says a familiar voice.\nYou look behind you to see your friend wearing the same black and red robes as the rest of the Brethren of Ash. They grin at you as tongues of flame billow out from the burning maw, enveloping you in a cocoon of fire. The last thing you hear as you are pulled into the white-hot inferno in Elokoss' chest is your friend - along with the rest of the cult - singing a lilting, off-key hymn for your rebirth.",
     "backFlavorZh": "先是一只长满节疤，爪子一样的手抓住了你，接着又是十几只将你围抱。碰着的地方火烧一样痛。俄洛寇斯的腹部张开骇人的尖牙利口，你失声尖叫。\n别担心，她只是想赐予你荣耀。一个熟悉的声音说道。\n你回头一看，发现了你的朋友，和灰烬同袍会的其他人一样，穿着黑红两色的长袍。你的朋友朝你狞笑，燃烧的巨口中火舌腾起，将你裹住。你被拉入俄洛寇斯腹中白热的炼狱，你所听到的最后一句话，是你朋友——和整个教派——在吟唱抑扬顿挫，全无调性的颂歌，歌颂你的重生。",
@@ -54686,7 +54751,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 4,
@@ -54724,6 +54789,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12171"
   },
   "12172": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "The chanting leads you through a labyrinth of tunnels to a dry cistern. Several dozen robed figures kneel before a burning birch tree, chanting. Your friend is among them. You must stop them before they sacrifice themselves for Elokoss!",
     "backFlavorZh": "你循着吟唱声穿过迷宫，来到一座已经干涸的水库。几十个穿着长袍的身影跪在燃烧的桦树前，吟唱着。你的朋友就在其中。你必须阻止他们把自己献祭给俄洛寇斯！",
@@ -54739,7 +54805,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 5,
@@ -54778,6 +54844,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12172"
   },
   "12173": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "As you chop the burning tree to tinder, an unearthly howl fills the room. Ignoring it, you continue your attack, placing well-timed strike after well-timed strike to destroy the ancient evil. Eventually, the former effigy of the Brethren's goddess lies in pieces.",
     "backFlavorZh": "你把教派的燃烧桦树砍成了柴薪，顿时一阵诡异的嚎叫响彻四周。你充耳不闻，继续攻击，一下下精准的打击彻底摧毁着远古的恶魔。终于，同袍会女神的昔日肖像化为了碎屑。",
@@ -54793,7 +54860,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 6,
@@ -54832,6 +54899,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12173"
   },
   "12174": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "Strange chants echo through the tunnels, hinting at the location of the cult's lair.",
     "backFlavorZh": "隧道中传来奇怪的吟唱，暗示着教派的老巢就在此处。",
@@ -54848,7 +54916,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 7,
@@ -54890,6 +54958,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12174"
   },
   "12175": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A narrow passage leads out of the cistern up to a locked door. Although the sluice gate hasn't been opened in years, the ensuing flood might be enough to wipe out everything in the sewers - including you.",
     "backFlavorZh": "一条狭窄的通道从水库通往一道锁着的门。水闸的大门已经几年没打开过了，但它能产生的水流还是足够扫清下水道里的一切——也包括你。",
@@ -54906,7 +54975,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 8,
@@ -54949,6 +55018,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12175"
   },
   "12176": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -54961,7 +55031,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 9,
@@ -55003,6 +55073,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12176"
   },
   "12177": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55016,7 +55087,7 @@ export const ALL_CARDS = {
     "damage": 2,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 11,
@@ -55064,6 +55135,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12178": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55077,7 +55149,7 @@ export const ALL_CARDS = {
     "damage": 0,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 12,
@@ -55123,6 +55195,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12179": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55136,7 +55209,7 @@ export const ALL_CARDS = {
     "damage": 3,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 13,
@@ -55190,6 +55263,7 @@ export const ALL_CARDS = {
     "victory": 5
   },
   "12180": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55203,7 +55277,7 @@ export const ALL_CARDS = {
     "damage": 2,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 14,
@@ -55254,6 +55328,7 @@ export const ALL_CARDS = {
     "victory": 2
   },
   "12181": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55267,7 +55342,7 @@ export const ALL_CARDS = {
     "dataStatus": "validated",
     "deckLimit": 1,
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 15,
@@ -55308,6 +55383,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12181"
   },
   "12182": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "If you go in, you might never come out.",
     "backFlavorZh": "如果你进去，可能就永远出不来了。",
@@ -55323,7 +55399,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_sewers",
     "encounterName": "Sewers",
     "encounterPosition": 1,
@@ -55367,6 +55443,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12182"
   },
   "12183": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A fetid, putrescent stench fills the labyrinthine network of tunnels beneath the city.",
     "backFlavorZh": "城市地下的隧道网络如重重迷宫，遍布腐臭之气。",
@@ -55382,7 +55459,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_sewers",
     "encounterName": "Sewers",
     "encounterPosition": 2,
@@ -55426,6 +55503,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12183"
   },
   "12184": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A fetid, putrescent stench fills the labyrinthine network of tunnels beneath the city.",
     "backFlavorZh": "城市地下的隧道网络如重重迷宫，遍布腐臭之气。",
@@ -55441,7 +55519,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_sewers",
     "encounterName": "Sewers",
     "encounterPosition": 3,
@@ -55485,6 +55563,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12184"
   },
   "12185": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A fetid, putrescent stench fills the labyrinthine network of tunnels beneath the city.",
     "backFlavorZh": "城市地下的隧道网络如重重迷宫，遍布腐臭之气。",
@@ -55500,7 +55579,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_sewers",
     "encounterName": "Sewers",
     "encounterPosition": 4,
@@ -55545,6 +55624,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12186": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A fetid, putrescent stench fills the labyrinthine network of tunnels beneath the city.",
     "backFlavorZh": "城市地下的隧道网络如重重迷宫，遍布腐臭之气。",
@@ -55560,7 +55640,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_sewers",
     "encounterName": "Sewers",
     "encounterPosition": 5,
@@ -55604,6 +55684,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12186"
   },
   "12187": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavor": "A fetid, putrescent stench fills the labyrinthine network of tunnels beneath the city.",
     "backFlavorZh": "城市地下的隧道网络如重重迷宫，遍布腐臭之气。",
@@ -55619,7 +55700,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": true,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "arkham_sewers",
     "encounterName": "Sewers",
     "encounterPosition": 6,
@@ -55664,6 +55745,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12188": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55677,7 +55759,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "cultists_ch2",
     "encounterName": "Cultists",
     "encounterPosition": 1,
@@ -55724,6 +55806,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12188"
   },
   "12189": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55737,7 +55820,7 @@ export const ALL_CARDS = {
     "damage": 1,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "cultists_ch2",
     "encounterName": "Cultists",
     "encounterPosition": 4,
@@ -55785,6 +55868,7 @@ export const ALL_CARDS = {
     "victory": 1
   },
   "12190": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55797,7 +55881,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "cultists_ch2",
     "encounterName": "Cultists",
     "encounterPosition": 5,
@@ -55838,6 +55922,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12190"
   },
   "12191": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55850,7 +55935,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "reeking_decay",
     "encounterName": "Reeking Decay",
     "encounterPosition": 1,
@@ -55892,6 +55977,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12191"
   },
   "12192": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55904,7 +55990,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "reeking_decay",
     "encounterName": "Reeking Decay",
     "encounterPosition": 3,
@@ -55946,6 +56032,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12192"
   },
   "12193": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -55958,7 +56045,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "torment",
     "encounterName": "Torment",
     "encounterPosition": 1,
@@ -56001,6 +56088,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12193"
   },
   "12194": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56013,7 +56101,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "torment",
     "encounterName": "Torment",
     "encounterPosition": 3,
@@ -56056,6 +56144,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/12194"
   },
   "12195": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -56068,7 +56157,7 @@ export const ALL_CARDS = {
     "customizationTextZh": "",
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "torment",
     "encounterName": "Torment",
     "encounterPosition": 5,
@@ -67165,7 +67254,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/52078"
   },
   "53001": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67223,7 +67312,7 @@ export const ALL_CARDS = {
     "xp": 1
   },
   "53002": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67286,7 +67375,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "53003": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67342,7 +67431,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "53004": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67404,7 +67493,7 @@ export const ALL_CARDS = {
     "xp": 4
   },
   "53005": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67469,7 +67558,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "53006": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67535,7 +67624,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "53007": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67594,7 +67683,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "53008": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67659,7 +67748,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "53009": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67718,7 +67807,7 @@ export const ALL_CARDS = {
     "xp": 1
   },
   "53010": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67779,7 +67868,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "53011": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67839,7 +67928,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "53012": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67900,7 +67989,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/53012"
   },
   "53013": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -67952,7 +68041,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/53013"
   },
   "53014": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -68005,7 +68094,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/53014"
   },
   "53015": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -71709,7 +71798,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/53080"
   },
   "54001": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -71767,7 +71856,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54002": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -71838,7 +71927,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54003": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -71896,7 +71985,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54004": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -71965,7 +72054,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54005": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72023,7 +72112,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54006": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72082,7 +72171,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54007": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72140,7 +72229,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54008": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72202,7 +72291,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54009": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72260,7 +72349,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54010": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72316,7 +72405,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54011": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72374,7 +72463,7 @@ export const ALL_CARDS = {
     "xp": 3
   },
   "54012": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72433,7 +72522,7 @@ export const ALL_CARDS = {
     "xp": 2
   },
   "54013": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72485,7 +72574,7 @@ export const ALL_CARDS = {
     "xp": 4
   },
   "54014": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -72539,7 +72628,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/54014"
   },
   "54015": {
-    "availability": "catalog-only",
+    "availability": "strict",
     "backFlavorZh": "",
     "backNameZh": "",
     "backText": "",
@@ -347037,6 +347126,7 @@ export const ALL_CARDS = {
     "url": "https://arkhamdb.com/card/11760b"
   },
   "12179b": {
+    "acceptanceProfile": "core2026-campaign-b-2026-11",
     "availability": "catalog-only",
     "backFlavorZh": "",
     "backNameZh": "",
@@ -347050,7 +347140,7 @@ export const ALL_CARDS = {
     "damage": 3,
     "dataStatus": "validated",
     "doubleSided": false,
-    "effectStatus": "unverified",
+    "effectStatus": "verified",
     "encounterCode": "queen_of_ash",
     "encounterName": "Queen of Ash",
     "encounterPosition": 13,

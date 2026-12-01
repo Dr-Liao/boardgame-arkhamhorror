@@ -1381,7 +1381,7 @@
   "sources": [
     {
       "path": "content/registered.js",
-      "sha256": "8eb2bcf2e753aec716974676d6c7758a323a8cdb6f6a45480c4794b613594b9f"
+      "sha256": "0760a2a1ce27b82d2e82f1e09dfe613c3d5fd589198de38b053f4f97c89a6c68"
     },
     {
       "path": "content/registry.js",
@@ -1453,11 +1453,11 @@
     },
     {
       "path": "web/ui-cards.js",
-      "sha256": "bf8a736695661803cbeff14701acfc15914cb1b7d1988d1bb992d51fe4a6c808"
+      "sha256": "c554c2feca47afc7e3ab3c1a2ef82ee284b9c1346984d7180e127810b8b06884"
     },
     {
       "path": "src/cards/cards-data.js",
-      "sha256": "5c3c37e3e89c3c3bb18d3ed4b1118d7701707b9e73c126c817bea48c1b9d60ec"
+      "sha256": "882486824851bcf834f78f58e6d0983ffe1c8c29c8ad7664c03c46abaa2f8f9d"
     },
     {
       "path": "src/cards/tde-player-acceptance.js",
@@ -1469,7 +1469,7 @@
     },
     {
       "path": "src/deck/availability.js",
-      "sha256": "e865a733c178b7ae56345da23ffdebf60a8cf4741cb746669ba4539b182a7079"
+      "sha256": "2c2d90ff77fcd5ce28d65e9ba6bc0d319daffc079448486b7c85c602da987d30"
     },
     {
       "path": "src/campaign/epilogue-matrix.js",

@@ -23,6 +23,7 @@ export const REPRINT_ALIASES = Object.freeze({
   '12062': Object.freeze(['60460']),
   '12059': Object.freeze(['60459']),
   '12019': Object.freeze(['60155']),
+  '54006': Object.freeze(['60381']),
   '60305': Object.freeze(['60361']),
   '08073': Object.freeze(['12073']),
   '08058': Object.freeze(['60384']),

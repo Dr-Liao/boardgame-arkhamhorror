@@ -2788,6 +2788,77 @@ import e50027 from './returnToNightOfTheZealot/returnToTheMidnightMasks/50027.js
 import e50030 from './returnToNightOfTheZealot/returnToTheMidnightMasks/50030.js'
 import e51043 from './returnToTheDunwichLegacy/returnToUndimensionedAndUnseen/51043.js'
 import e51044 from './returnToTheDunwichLegacy/returnToUndimensionedAndUnseen/51044.js'
+import e72005 from './filmFatale/filmFatale/72005.js'
+import e72006 from './filmFatale/filmFatale/72006.js'
+import e72007 from './filmFatale/filmFatale/72007.js'
+import e72024 from './filmFatale/filmFatale/72024.js'
+import e88043 from './fortuneAndFolly/_shared/fortune_and_folly/88043.js'
+import e88044 from './fortuneAndFolly/_shared/fortune_and_folly/88044.js'
+import e88045 from './fortuneAndFolly/_shared/fortune_and_folly/88045.js'
+import e71016 from './theMidwinterGala/theMidwinterGala/71016.js'
+import e71022 from './theMidwinterGala/theMidwinterGala/71022.js'
+import e71028 from './theMidwinterGala/theMidwinterGala/71028.js'
+import e71034 from './theMidwinterGala/theMidwinterGala/71034.js'
+import e71040 from './theMidwinterGala/theMidwinterGala/71040.js'
+import e71046 from './theMidwinterGala/theMidwinterGala/71046.js'
+import e71052 from './theMidwinterGala/theMidwinterGala/71052.js'
+import e54061 from './returnToTheCircleUndone/returnToBeforeTheBlackThrone/54061.js'
+import e54041 from './returnToTheCircleUndone/returnToTheWagesOfSin/54041.js'
+import e53037 from './returnToTheForgottenAge/returnToThreadsOfFate/53037.js'
+import e12181 from './brethrenOfAsh/queenOfAsh/12181.js'
+import e12115 from './brethrenOfAsh/spreadingFlames/12115.js'
+import e13118 from './childrenOfBlood/_shared/infected/13118.js'
+import e13093a from './childrenOfBlood/bloodMoney/13093a.js'
+import e13093b from './childrenOfBlood/bloodMoney/13093b.js'
+import e13105 from './childrenOfBlood/bloodMoney/13105.js'
+import e13066 from './childrenOfBlood/newHorizons/13066.js'
+import e13067 from './childrenOfBlood/newHorizons/13067.js'
+import e13029 from './childrenOfBlood/riverOfBlood/13029.js'
+import e13030 from './childrenOfBlood/riverOfBlood/13030.js'
+import e12122 from './brethrenOfAsh/_shared/ashen_pilgrims/12122.js'
+import e12124 from './brethrenOfAsh/_shared/cosmic_evils/12124.js'
+import e12127 from './brethrenOfAsh/_shared/hallucinations/12127.js'
+import e12128 from './brethrenOfAsh/_shared/hallucinations/12128.js'
+import e12183 from './brethrenOfAsh/queenOfAsh/12183.js'
+import e12185 from './brethrenOfAsh/queenOfAsh/12185.js'
+import e12186 from './brethrenOfAsh/queenOfAsh/12186.js'
+import e12187 from './brethrenOfAsh/queenOfAsh/12187.js'
+import e12188 from './brethrenOfAsh/queenOfAsh/12188.js'
+import e12189 from './brethrenOfAsh/queenOfAsh/12189.js'
+import e12190 from './brethrenOfAsh/queenOfAsh/12190.js'
+import e12191 from './brethrenOfAsh/queenOfAsh/12191.js'
+import e12192 from './brethrenOfAsh/queenOfAsh/12192.js'
+import e12193 from './brethrenOfAsh/queenOfAsh/12193.js'
+import e12194 from './brethrenOfAsh/queenOfAsh/12194.js'
+import e12195 from './brethrenOfAsh/queenOfAsh/12195.js'
+import e12145 from './brethrenOfAsh/smokeAndMirrors/12145.js'
+import e12146 from './brethrenOfAsh/smokeAndMirrors/12146.js'
+import e12147 from './brethrenOfAsh/smokeAndMirrors/12147.js'
+import e12148 from './brethrenOfAsh/smokeAndMirrors/12148.js'
+import e12149 from './brethrenOfAsh/smokeAndMirrors/12149.js'
+import e12150 from './brethrenOfAsh/smokeAndMirrors/12150.js'
+import e12151 from './brethrenOfAsh/smokeAndMirrors/12151.js'
+import e12152 from './brethrenOfAsh/smokeAndMirrors/12152.js'
+import e12153 from './brethrenOfAsh/smokeAndMirrors/12153.js'
+import e12154 from './brethrenOfAsh/smokeAndMirrors/12154.js'
+import e12156 from './brethrenOfAsh/smokeAndMirrors/12156.js'
+import e12157 from './brethrenOfAsh/smokeAndMirrors/12157.js'
+import e12158 from './brethrenOfAsh/smokeAndMirrors/12158.js'
+import e12159 from './brethrenOfAsh/smokeAndMirrors/12159.js'
+import e12160 from './brethrenOfAsh/smokeAndMirrors/12160.js'
+import e12161 from './brethrenOfAsh/smokeAndMirrors/12161.js'
+import e12163 from './brethrenOfAsh/smokeAndMirrors/12163.js'
+import e12164 from './brethrenOfAsh/smokeAndMirrors/12164.js'
+import e12165 from './brethrenOfAsh/smokeAndMirrors/12165.js'
+import e12113 from './brethrenOfAsh/spreadingFlames/12113.js'
+import e12118 from './brethrenOfAsh/spreadingFlames/12118.js'
+import e12119 from './brethrenOfAsh/spreadingFlames/12119.js'
+import e12120 from './brethrenOfAsh/spreadingFlames/12120.js'
+import e12125 from './brethrenOfAsh/spreadingFlames/12125.js'
+import e12126 from './brethrenOfAsh/spreadingFlames/12126.js'
+import e12131 from './brethrenOfAsh/spreadingFlames/12131.js'
+import e12132 from './brethrenOfAsh/spreadingFlames/12132.js'
+import e12180 from './brethrenOfAsh/queenOfAsh/12180.js'
 
 export const NON_PLAYER_ENTRY_LIST = [
   ewolfManDrew,
@@ -5575,6 +5646,77 @@ export const NON_PLAYER_ENTRY_LIST = [
   e50030,
   e51043,
   e51044,
+  e72005,
+  e72006,
+  e72007,
+  e72024,
+  e88043,
+  e88044,
+  e88045,
+  e71016,
+  e71022,
+  e71028,
+  e71034,
+  e71040,
+  e71046,
+  e71052,
+  e54061,
+  e54041,
+  e53037,
+  e12181,
+  e12115,
+  e13118,
+  e13093a,
+  e13093b,
+  e13105,
+  e13066,
+  e13067,
+  e13029,
+  e13030,
+  e12122,
+  e12124,
+  e12127,
+  e12128,
+  e12183,
+  e12185,
+  e12186,
+  e12187,
+  e12188,
+  e12189,
+  e12190,
+  e12191,
+  e12192,
+  e12193,
+  e12194,
+  e12195,
+  e12145,
+  e12146,
+  e12147,
+  e12148,
+  e12149,
+  e12150,
+  e12151,
+  e12152,
+  e12153,
+  e12154,
+  e12156,
+  e12157,
+  e12158,
+  e12159,
+  e12160,
+  e12161,
+  e12163,
+  e12164,
+  e12165,
+  e12113,
+  e12118,
+  e12119,
+  e12120,
+  e12125,
+  e12126,
+  e12131,
+  e12132,
+  e12180,
 ]
 
 registerNonPlayerEntries(NON_PLAYER_ENTRY_LIST)

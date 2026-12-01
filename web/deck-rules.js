@@ -422,6 +422,9 @@ export const CAMPAIGN_CYCLES = Object.freeze({
   // P7（九循环 M3 战役）：铁杉谷盛宴 10 段是第十循环，已注册进生产组合根并在大厅可启动。
   theFeastOfHemlockVale: 10,
   theDrownedCity: 11,
+  // 第二季：2026 核心盒战役《灰烬同袍会》（12）与《血之子》（13）。
+  brethrenOfAsh: 12,
+  childrenOfBlood: 13,
   // 批次 2：重返战役沿用被重返战役的循环编号（渐进牌池与基础战役同口径解锁；
   // 50xxx–52xxx 重返玩家卡段号超出 1–11，按「未知循环不限制」处理）。
   returnToNightOfTheZealot: 1,

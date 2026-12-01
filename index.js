@@ -28,6 +28,7 @@ import { laneBalance } from './src/campaign/campaign-modes.js'
 // 真实 TDE 要等 P9.5 的 4 人 2+2 / 2 人 1+1 矩阵验收后再打开。
 import { contentRegistry as campaignRegistry } from './content/registered.js'
 import { deckBuilderData } from './src/deck/deckbuilding.js'
+import { personalCollection } from './src/integration/personal-collection.js'
 import {
   createGameState, applyMove, validateMove, describeParts, legalMoves, moveToText, decisionSeat, actingSeats, seatLocalMove,
   decisionSeed, moveCost, autoHubMove,
@@ -514,12 +515,13 @@ export default {
   staticTables,
 
   // —— 规则 ——
+  personalCollection,
   createState(settings, players, context) {
     return createGameState({
       ...settings,
       campaignHub: settings.legacyAutoStart !== true,
       autoReactionHosted: context?.autoReactionHosted,
-    }, players)
+    }, players, { creationRewards: context?.creationRewards })
   },
   validateMove: hostedValidateMove,
   applyMove: hostedApplyMove,

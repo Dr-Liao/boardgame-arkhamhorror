@@ -1,0 +1,211 @@
+{
+  "id": "returnToTheWitchingHour",
+  "campaignId": "returnToTheCircleUndone",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "本关按重返剧本参考卡 54017 布置，使用 9 选 5 女巫作祟之林、新版阿卡姆密林与双版本场景 4，并衔接战役命运塔罗占卜。",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "冒险 I：重返巫异时刻",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "十一月的阿卡姆细雨连绵，安娜·卡斯洛在你面前摊开塔罗牌阵，破旧的「高塔·十六」宣告命运正在逼近。雷鸣骤起，你在漆黑潮湿的树林小径上醒来，同伴各自失散，而林深处的咒歌正随风回荡。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "重返设置差异",
+          "text": "遵循万象无终剧本手册布置本关，将罪恶之城替换为诅咒之城，巫法替换为邪术，远古恶魔替换为迫近之邪，并加入重返巫异时刻遭遇组。将阿卡姆密林（静谧空地）移出游戏；把巫树（54019）与无名墓地（54020）加入女巫作祟之林池中，从 9 张中随机放置 5 张到调查员面前；把隐秘路径（54021）、力量之地（54022）与私酿活动（54023）加入放在一边的阿卡姆密林。"
+        },
+        {
+          "id": "tarotSetup",
+          "title": "安娜的战役占卜与通用塔罗",
+          "text": "保留原版安娜·卡斯洛的引言抉择（接受命运或拒绝命运，对应混乱袋与高塔/权杖王牌）与 8 张固定顺序战役占卜表。若进行战役占卜，8 张牌将自动映射至重返万象无终 8 章主线的战役命运槽位，并作为本章通用塔罗占卜生效。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "card-54018",
+          "title": "双版本场景 4：未毁之环（05056 与 54018）",
+          "text": "创建场景牌库时同时包含两张场景 4。推进至场景 4a 时两张牌同时入场并生效：除原版击败安妮特或清空女巫圆环线索外，若女巫圆环上有超过每人 1 个的横置女巫敌人，在场调查员可共同花费线索推进 54018 前往结局 5。"
+        },
+        {
+          "id": "cards-54019-54023",
+          "title": "新版森林与密林地点（54019–54023）",
+          "text": "巫树允许以直接伤恐跨林治疗队友；无名墓地清空线索后将触发巫术诡计。隐秘路径使重整女巫向全员发起不横置攻击；力量之地封锁取消效果并赋予遭遇卡险境；私酿活动随调查超额弃牌并在空牌库时造成伤害。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "若所有调查员均被击败或撤退且未达成特定结局：当前处于场景 4 时转至结局 4；否则转至结局 3。"
+            }
+          ]
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "children": [
+            {
+              "id": "resolution1-0",
+              "text": "你击败了安妮特·梅森，女巫集会从暗处现身却悄然散去。记录「女巫的法术被破坏」，在遗留记忆下记录「催眠长笛」与「仪式道具」，每位调查员获得 1 点奖励经验与胜利区经验。"
+            }
+          ]
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "children": [
+            {
+              "id": "resolution2-0",
+              "text": "你瓦解了女巫圆环的法阵，狂暴的魔力反噬了施法者。记录「女巫的法术被破坏」，在遗留记忆下记录「催眠长笛」与「残影碎片」，每位调查员获得 1 点奖励经验与胜利区经验。"
+            }
+          ]
+        },
+        {
+          "id": "resolution3",
+          "title": "结局 3",
+          "children": [
+            {
+              "id": "resolution3-0",
+              "text": "你在异界笛声中倒下。记录「女巫的法术成功施放」；若结束时已达场景 3，在遗留记忆下记录「催眠长笛」并各获 1 点奖励经验。"
+            }
+          ]
+        },
+        {
+          "id": "resolution4",
+          "title": "结局 4",
+          "children": [
+            {
+              "id": "resolution4-0",
+              "text": "安妮特下令将你拖至林缘，你在绞刑者河畔苏醒。记录「女巫的法术成功施放」与遗留记忆「催眠长笛」，每位调查员获得 1 点奖励经验与胜利区经验。"
+            }
+          ]
+        },
+        {
+          "id": "resolution5",
+          "title": "结局 5",
+          "children": [
+            {
+              "id": "resolution5-0",
+              "text": "女巫们完成了仪式，唯有伊琳驻足低语，邀你前往祖先长眠之地相见。记录「女巫的法术成功施放」「伊琳想要见面」，在遗留记忆下记录「催眠长笛」与「奇异咒文」，每位调查员获得 3 点奖励经验与胜利区经验。"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "Scenario I: Return to The Witching Hour",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "In the cold November rain of Arkham, Anna Kaslow lays out a tarot spread ending with a worn Tower XVI. Thunder cracks overhead, and you awaken alone on a dark forest path while chanting echoes from the trees."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "Return to Setup Changes",
+          "text": "Perform setup as in The Circle Undone Campaign Guide, replacing City of Sins with City of the Damned, Witchcraft with Hexcraft, and Ancient Evils with Impending Evils, plus Return to The Witching Hour. Remove Arkham Woods (Quiet Glade); mix Witch Tree (54019) and Unmarked Graveyard (54020) into the Witch-Haunted Woods pool (pick 5 of 9); set aside Hidden Path (54021), Place of Power (54022), and Bootlegging Operation (54023)."
+        },
+        {
+          "id": "tarotSetup",
+          "title": "Anna's Campaign Reading and Universal Tarot",
+          "text": "Preserve Anna Kaslow's intro choices (accepting or rejecting fate) and the 8-card campaign divination table. When chosen, the 8 cards bridge directly into Return to The Circle Undone's campaign destiny reading for all eight main scenarios."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "card-54018",
+          "title": "Dual Act 4: A Circle Unbroken (05056 and 54018)",
+          "text": "Include both versions of Act 4 in the act deck. When advancing to Act 4a, put both into play with active text: in addition to defeating Anette or clearing Witches' Circle, investigators at Witches' Circle may spend clues when more than 1 per investigator exhausted Witch enemies are there to advance 54018 to Resolution 5."
+        },
+        {
+          "id": "cards-54019-54023",
+          "title": "New Woods Locations (54019-54023)",
+          "text": "Witch Tree trades direct harm to heal an ally at another Witch-Haunted Woods; Unmarked Graveyard draws a Hex when cleared. Hidden Path makes ready Witches attack all investigators without exhausting; Place of Power blocks cancellation and grants peril; Bootlegging Operation mills the encounter deck on investigation."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "If each investigator resigned or was defeated without reaching a resolution: proceed to Resolution 4 if on Act 4, otherwise proceed to Resolution 3."
+            }
+          ]
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "children": [
+            {
+              "id": "resolution1-0",
+              "text": "You defeat Anette Mason and the coven withdraws into the woods. Record that the witches' spell was broken, list Mesmerizing Flute and Ritual Components under Mementos Discovered, and earn 1 bonus experience plus victory display."
+            }
+          ]
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "children": [
+            {
+              "id": "resolution2-0",
+              "text": "You shatter the Witches' Circle and the spell recoils on the casters. Record that the witches' spell was broken, list Mesmerizing Flute and Scrap of Torn Shadow under Mementos Discovered, and earn 1 bonus experience plus victory display."
+            }
+          ]
+        },
+        {
+          "id": "resolution3",
+          "title": "Resolution 3",
+          "children": [
+            {
+              "id": "resolution3-0",
+              "text": "Otherworldly piping overwhelms your senses. Record that the witches' spell was cast; if the scenario ended on Act 3, list Mesmerizing Flute under Mementos Discovered and earn 1 bonus experience."
+            }
+          ]
+        },
+        {
+          "id": "resolution4",
+          "title": "Resolution 4",
+          "children": [
+            {
+              "id": "resolution4-0",
+              "text": "Anette orders the coven to drag you to the forest edge, and you wake beside Hangman's Brook. Record that the witches' spell was cast and Mesmerizing Flute under Mementos Discovered; earn 1 bonus experience plus victory display."
+            }
+          ]
+        },
+        {
+          "id": "resolution5",
+          "title": "Resolution 5",
+          "children": [
+            {
+              "id": "resolution5-0",
+              "text": "The witches finish their rite, and Erynn lingers to ask that you meet her where her ancestors sleep. Record that the witches' spell was cast, Erynn wants to meet, Mesmerizing Flute and Strange Incantation, and earn 3 bonus experience plus victory display."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

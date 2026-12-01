@@ -976,6 +976,8 @@ export function registerCardAbilities(entries) {
     if (entry.treacheryRule?.extraTokenOnAttackAtFlooded != null && typeof entry.treacheryRule.extraTokenOnAttackAtFlooded !== 'boolean') throw new TypeError('Invalid flooded attack token rule')
     if (entry.treacheryRule?.suppressesHostActions != null && typeof entry.treacheryRule.suppressesHostActions !== 'boolean') throw new TypeError('Invalid host action suppression rule')
     if (entry.treacheryRule?.blocksMovementWhileReady != null && typeof entry.treacheryRule.blocksMovementWhileReady !== 'boolean') throw new TypeError('Invalid ready movement block rule')
+    const movementActionCost = entry.treacheryRule?.movementActionCost
+    if (movementActionCost != null && (!Number.isInteger(movementActionCost) || movementActionCost < 1)) throw new TypeError('Invalid attachment movement action cost')
     if (entry.treacheryRule?.attachToNearestVehicleStoryAsset != null && typeof entry.treacheryRule.attachToNearestVehicleStoryAsset !== 'boolean') throw new TypeError('Invalid vehicle story asset attachment rule')
     if (entry.assetRule?.ignoreAgendaForced != null && typeof entry.assetRule.ignoreAgendaForced !== 'boolean') throw new TypeError('Invalid agenda forced ignore rule')
     // 07338 潜水服：伤害转移读点在 enemies.js#applyHarm（每次结算最多 1 点）。

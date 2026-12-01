@@ -1,0 +1,231 @@
+{
+  "id": "returnToBeforeTheBlackThrone",
+  "campaignId": "returnToTheCircleUndone",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "本关按重返剧本参考卡 54056 布置，替换新版场景 3（54057）、新增 3 张宇宙地点（54058–54060）与夜魇坐骑（54061），并自动结算关前通用塔罗占卜。",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "冒险 VIII：重返黑色王座",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "跨越现世与群星之间的裂口，你们骑乘异界坐骑驰向宇宙尽头的黑色王座。在盲目痴愚之神阿撒托斯苏醒并吞噬万物之前，你们必须穿越梦魇裂口与星际深渊，亲手书写万象无终的终章。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "重返设置差异",
+          "text": "遵循万象无终剧本手册布置本关，将在劫难逃替换为难言命运，远古恶魔替换为迫近之邪，并加入重返黑色王座遭遇组。用新版场景 3a「必竟之事（版本二）」（54057）替换原版场景 3；将梦魇裂口（54058）、星际深渊（54059）与曲折深壑（54060）加入宇宙牌库（共 15 张）。游戏开始时，调查员可从冒险参考卡移除 2 个资源，使每位调查员开局即控制 1 张夜魇坐骑（54061）剧情支援，将其余夜魇坐骑移出游戏。"
+        },
+        {
+          "id": "tarotSetup",
+          "title": "关前通用塔罗占卜",
+          "text": "本关在开局布置阶段自动结算通用塔罗占卜，优先读取战役命运牌阵中的本章大阿卡纳，否则按当前牌阵模式抽取并结算正逆位效果。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "card-54057",
+          "title": "新版场景 3a：必竟之事（版本二）（54057）",
+          "text": "调查员队长位于黑色王座且其上无线索时推进场景。背面除支持原版结局 2、结局 3 与结局 4 外，若剧本日志的遗留记忆下同时列有「怪异咒语」与「血树雕刻」，可直接前往结局 6（逆转咒语）。"
+        },
+        {
+          "id": "cards-54058-54061",
+          "title": "三张新宇宙地点与夜魇坐骑（54058–54061）",
+          "text": "梦魇裂口（54058）必须放置在虚空格子位置并将该虚空卡移出游戏；星际深渊（54059）朝黑色王座方向连接且在场时禁止花费线索；曲折深壑（54060）接在最靠左的已揭示地点并附带 1 伤 1 恐闹鬼。夜魇坐骑（54061）允许调查员直接进入虚空格子（每次进入对坐骑造成 1 点直接伤害），离场时移出游戏并将骑手送回最近的已揭示地点。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "盲目痴愚之神从黑色王座上升起，宇宙在轰鸣中归于寂静（转至结局 1）。"
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "结局 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "原初混沌苏醒并吞食了整个宇宙，随后在虚无中央再度入眠。每位调查员阵亡，记录「阿撒托斯吞食了宇宙」。"
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "结局 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "调查员队长加入阿撒托斯的吹笛人行列，以永不停歇的新乐曲让混沌重归沉眠。队长发疯，每位调查员承受 2 点精神创伤，记录「阿撒托斯暂时沉睡」。"
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "结局 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "你们以女巫斗篷的残影与鬼灵迷雾织成封印壁障，使阿撒托斯再度沉睡。每位调查员承受 2 点物理创伤，记录「阿撒托斯暂时沉睡」。"
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "title": "结局 4",
+          "children": [
+            {
+              "id": "r4-0",
+              "text": "面对无可匹敌的黑色王座，你们翻开凯夏的黑书，必须抉择是否以鲜血签下姓名（前往结局 5 或结局 1）。"
+            }
+          ]
+        },
+        {
+          "id": "r5",
+          "title": "结局 5",
+          "children": [
+            {
+              "id": "r5-0",
+              "text": "你以鲜血在阿撒托斯的黑书上签下名字，换取片刻安宁。每位调查员承受 2 点物理创伤与 2 点精神创伤，记录「调查员在阿撒托斯的黑书上签名」。"
+            }
+          ]
+        },
+        {
+          "id": "r6",
+          "title": "结局 6",
+          "children": [
+            {
+              "id": "r6-0",
+              "text": "你们凭借怪异咒语与血树雕刻逆转了古老咒文，将阿撒托斯重新送回深沉梦境。每位调查员承受 1 点物理创伤与 1 点精神创伤，记录「调查员逆转了咒语」。"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "Scenario VIII: Return to Before the Black Throne",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "Beyond the rift between reality and the stars, you ride into the void toward the Black Throne. Before Azathoth wakes to devour all creation, you must cross Nightmare Breaches and Interstellar Abysses to write the final verse."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "Return to Setup Changes",
+          "text": "Perform setup as in The Circle Undone Campaign Guide, replacing Inexorable Fate with Unspeakable Fate and Ancient Evils with Impending Evils, plus Return to Before the Black Throne. Replace Act 3 with What Must Be Done (v. II) (54057); add Nightmare Breach (54058), Interstellar Abyss (54059), and Winding Gulf (54060) to the Cosmos deck (15 cards). When the game begins, investigators may remove 2 resources from the scenario reference card so each investigator starts with a Nightgaunt Steed (54061) in play, removing remaining copies."
+        },
+        {
+          "id": "tarotSetup",
+          "title": "Universal Tarot Reading",
+          "text": "Before play begins, automatically perform the universal tarot reading, revealing this chapter's campaign destiny card if active or drawing under the selected spread mode."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "card-54057",
+          "title": "New Act 3a: What Must Be Done (v. II) (54057)",
+          "text": "Advance when the lead investigator is at The Black Throne with no clues on it. In addition to Resolutions 2, 3, and 4, if Strange Incantation and Bloody Tree Carvings are both listed under Mementos Discovered, you may proceed directly to Resolution 6."
+        },
+        {
+          "id": "cards-54058-54061",
+          "title": "New Cosmos Locations and Nightgaunt Steed (54058-54061)",
+          "text": "Nightmare Breach (54058) replaces an empty space and removes its card from the game; Interstellar Abyss (54059) connects toward The Black Throne and forbids spending clues; Winding Gulf (54060) connects to the leftmost revealed location with Haunted damage and horror. Nightgaunt Steed (54061) lets its controller enter empty space (taking 1 direct damage per entry) and returns them to the nearest revealed location when it leaves play."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "The blind idiot god rises from the Black Throne and swallows reality into silence (proceed to Resolution 1)."
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "Resolution 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "Primal chaos awakens and devours the universe before slumbering anew. Each investigator is killed; record that Azathoth devoured the universe."
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "Resolution 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "The lead investigator joins the pipers of Azathoth to lull the god back to sleep. The lead goes insane, each investigator suffers 2 mental trauma, and Azathoth slumbers for now."
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "Resolution 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "You weave a ward of shadow and spectral mist to return Azathoth to slumber. Each investigator suffers 2 physical trauma, and Azathoth slumbers for now."
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "title": "Resolution 4",
+          "children": [
+            {
+              "id": "r4-0",
+              "text": "Standing before the unconquerable Black Throne, you open Keziah's Black Book and must decide whether to sign your name in blood (Resolution 5 or Resolution 1)."
+            }
+          ]
+        },
+        {
+          "id": "r5",
+          "title": "Resolution 5",
+          "children": [
+            {
+              "id": "r5-0",
+              "text": "You sign the Black Book of Azathoth in blood to buy the world another reprieve. Each investigator suffers 2 physical and 2 mental trauma; record that the investigators signed the Black Book."
+            }
+          ]
+        },
+        {
+          "id": "r6",
+          "title": "Resolution 6",
+          "children": [
+            {
+              "id": "r6-0",
+              "text": "Using the Strange Incantation and Bloody Tree Carvings, you reverse the ancient spell and send Azathoth back to sleep. Each investigator suffers 1 physical and 1 mental trauma; record that the investigators reversed the incantation."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -3,7 +3,7 @@
   "unit": "12-a-5",
   "profile": {
     "id": "core2026-campaign-b-2026-11",
-    "scope": "2026 核心盒 12 段战役侧（12161–12195，含 12179b）36 条目录记录。两张跨战役重印通过，34 张 Brethren of Ash 战役卡缺少本地关卡实现。",
+    "scope": "2026 核心盒 12 段战役侧（12161–12195，含 12179b）36 条目录记录。",
     "basis": "独立复核（不采信既有账本）：卡面 → 本地读点 → 原语 → 交互 → 真实执行测试逐卡核对；证据为验收测试与既有回归的真实用例标题。近似与缺口逐条披露，未声称等价。",
     "houseRules": [
       "保留项目既有的自动奖励反应与协作请求规则",
@@ -17,15 +17,23 @@
   },
   "summary": {
     "total": 36,
-    "verified": 2,
-    "unverified": 34,
+    "verified": 36,
+    "unverified": 0,
     "unimplemented": 0,
-    "testsPassed": 6
+    "testsPassed": 50
   },
   "testFiles": [
     {
       "file": "games/arkhamhorror/tests/reprint-aliases.test.mjs",
       "sha256": "d9a99f4137ca1129569168f42fa8101317144545ef0c3ac7993e24959581f6db"
+    },
+    {
+      "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+      "sha256": "711147753ec39efdb737f0a29462a356ca8fbfbc4ecff0f83514c4515882061a"
+    },
+    {
+      "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+      "sha256": "32fc1fb61860e93e9b1a879a5dac6b9fc97a88d42bdf809bc327897bec851237"
     }
   ],
   "entries": [
@@ -33,41 +41,61 @@
       "code": "12161",
       "name": "障眼诱饵",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12158 12159 12161 12165 遭遇检定兑现行动与线索损失，洪水可叠加且轮末弃置"
+        }
+      ]
     },
     {
       "code": "12162",
       "name": "蝙蝠恐魔",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12162 蝙蝠恐魔：真实遭遇生成猎手，被攻击后脱离交战、逃离并横置"
+        }
+      ]
     },
     {
       "code": "12163",
       "name": "空中追击",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12160 12163 12164 最近敌人的毁灭与移动攻击、涌动及资源猎物按真实遭遇结算"
+        }
+      ]
     },
     {
       "code": "12164",
       "name": "独行无赖",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12160 12163 12164 最近敌人的毁灭与移动攻击、涌动及资源猎物按真实遭遇结算"
+        }
+      ]
     },
     {
       "code": "12165",
       "name": "交火",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12158 12159 12161 12165 遭遇检定兑现行动与线索损失，洪水可叠加且轮末弃置"
+        }
+      ]
     },
     {
       "code": "12166",
@@ -97,233 +125,361 @@
       "code": "12168",
       "name": "灰烬女王",
       "type": "scenario",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12168 灰烬女王：两档真实标记结果、攻击及躲避异教徒额外揭示、失败后抽取弃牌堆的火"
+        }
+      ]
     },
     {
       "code": "12169",
       "name": "聚集于此",
       "type": "agenda",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12169 聚集于此防止着火地点的敌人受伤，翻面生成搁置的仆从并令检定失败者受直接恐惧"
+        }
+      ]
     },
     {
       "code": "12170",
       "name": "重生",
       "type": "agenda",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12170 重生在两种幕进度下均以同一卡替换幕与密谋，并消耗或翻转唯一首领副本"
+        }
+      ]
     },
     {
       "code": "12171",
       "name": "灰烬同袍会",
       "type": "agenda",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12171 密谋与场上卡的毁灭均实际替换为全员直接伤害"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12171 最后在场的调查员被毁灭替换的直接伤害击败，真实翻面并记录战役失败"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12171 神话阶段自动放置毁灭同样实际替换为直接伤害"
+        }
+      ]
     },
     {
       "code": "12172",
       "name": "搜查下水道",
       "type": "act",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12172 进入水库后由进入者抽取一张搁置的火，其余火与两名敌人洗入遭遇牌库"
+        }
+      ]
     },
     {
       "code": "12173",
       "name": "阻止仪式",
       "type": "act",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12173 12174 水库进入和轮末异教徒移动，耗尽线索立即补满，调查阶段末只弃重整非精英异教徒"
+        }
+      ]
     },
     {
       "code": "12174",
       "name": "地下水库",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12173 12174 水库进入和轮末异教徒移动，耗尽线索立即补满，调查阶段末只弃重整非精英异教徒"
+        }
+      ]
     },
     {
       "code": "12175",
       "name": "水闸控制台",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12175 水闸跨席付费，亲自选择检定，失败保留敌人，成功正常击败首领并结算撤退者"
+        }
+      ]
     },
     {
       "code": "12176",
       "name": "灰烬重生",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12176 真实抽到灰烬重生发起意志 4，失败按较多的伤害或恐惧造成 2 点直接伤害或恐惧"
+        }
+      ]
     },
     {
       "code": "12177",
       "name": "*女王的骑士",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12177 伤害骑士经正常伤害入口连带俄洛寇斯，火势保护仍生效且致命时走结局 1"
+        }
+      ]
     },
     {
       "code": "12178",
       "name": "*烈焰兆使",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12178 烈焰兆使攻击后治疗自己和同地点敌人各 1 点，异处敌人不受影响"
+        }
+      ]
     },
     {
       "code": "12179",
       "name": "*俄洛寇斯",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12179 正面俄洛寇斯固定在水库且不借机攻击，用本人线索五次破坏仪式"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12179b 躲避烈焰主母后立即重整，本轮只保护躲避者且次轮可再次攻击"
+        }
+      ]
     },
     {
       "code": "12179b",
       "name": "*俄洛寇斯",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12179b 躲避烈焰主母后立即重整，本轮只保护躲避者且次轮可再次攻击"
+        }
+      ]
     },
     {
       "code": "12180",
       "name": "*烈焰仆从",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12180 击败后六个抄本分支逐席结算并进入胜利区"
+        }
+      ]
     },
     {
       "code": "12181",
       "name": "收藏家",
       "type": "asset",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12181 灰烬女王胜利授予个人收藏，访客换房后可在建档买入，未获奖席位与关间购买被拒"
+        }
+      ]
     },
     {
       "code": "12182",
       "name": "下水道涵洞",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12182 下水道涵洞与五条隧道双向连接，撤退消耗行动且免借机攻击"
+        }
+      ]
     },
     {
       "code": "12183",
       "name": "下水道隧道",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12183 12185 12186 12187 入隧道从遭遇堆弃至敌人并抽出，三个回合末地点各自结算"
+        }
+      ]
     },
     {
       "code": "12184",
       "name": "下水道隧道",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12184 第一次和再次进入杂草隧道时各失去 1 个额外行动，离开时不扣"
+        }
+      ]
     },
     {
       "code": "12185",
       "name": "下水道隧道",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12183 12185 12186 12187 入隧道从遭遇堆弃至敌人并抽出，三个回合末地点各自结算"
+        }
+      ]
     },
     {
       "code": "12186",
       "name": "下水道隧道",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12183 12185 12186 12187 入隧道从遭遇堆弃至敌人并抽出，三个回合末地点各自结算"
+        }
+      ]
     },
     {
       "code": "12187",
       "name": "下水道隧道",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12183 12185 12186 12187 入隧道从遭遇堆弃至敌人并抽出，三个回合末地点各自结算"
+        }
+      ]
     },
     {
       "code": "12188",
       "name": "狂信徒",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12188 12189 生成毁灭适用替换，轮末在同距离无毁灭敌人之间选择"
+        }
+      ]
     },
     {
       "code": "12189",
       "name": "黑暗魔术师",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12188 12189 生成毁灭适用替换，轮末在同距离无毁灭敌人之间选择"
+        }
+      ]
     },
     {
       "code": "12190",
       "name": "亵渎祝祷",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12190 12191 12192 显现失败逐个放置毁灭、无目标时搜索抽取，并结算支援选择和伤害"
+        }
+      ]
     },
     {
       "code": "12191",
       "name": "异常腐败",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12190 12191 12192 显现失败逐个放置毁灭、无目标时搜索抽取，并结算支援选择和伤害"
+        }
+      ]
     },
     {
       "code": "12192",
       "name": "腐臭蒸汽",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12190 12191 12192 显现失败逐个放置毁灭、无目标时搜索抽取，并结算支援选择和伤害"
+        }
+      ]
     },
     {
       "code": "12193",
       "name": "力竭",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12193 威胁不重复，回合开始真实弃牌或揭示弱点，打出和投入限制持续到轮末"
+        }
+      ]
     },
     {
       "code": "12194",
       "name": "不谐",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12194 12195 丢弃选定类型，险境仅抽牌者选类型且每席各自完成弃牌"
+        }
+      ]
     },
     {
       "code": "12195",
       "name": "折磨",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-queen-runtime.test.mjs",
+          "test": "12194 12195 丢弃选定类型，险境仅抽牌者选类型且每席各自完成弃牌"
+        }
+      ]
     }
   ]
 }

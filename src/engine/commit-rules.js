@@ -3,7 +3,7 @@ import { commitProfile } from './lifecycle.js'
 import { handCommitBlocker } from './tarot-slot.js'
 import { availableResources, spendFromPool } from './resource-bank.js'
 import { payTokenCost, tokenCostAvailable } from './token-cost.js'
-import { capabilityBlocked } from './modifiers.js'
+import { capabilityBlocked, typedCardActionBlocked } from './modifiers.js'
 
 export function commitBaseSkillValue(state, test, baseStatValue, performer = state.investigators[test.seat]) {
   return test.explicitBaseValue ?? [test.skill].flat().reduce((sum, skill) => sum + baseStatValue(state, performer, skill), 0)
@@ -36,6 +36,7 @@ export function canCommitToTest(state, owner, code, deps, options = {}) {
   const { cardDef, commitIcons, registeredEntry } = deps
   const profile = commitProfile(code) || {}
   const card = cardDef(code)
+  if (typedCardActionBlocked(state, owner, 'commit', card?.type)) return false
   if (!options.ignoreAdditionalCosts && !tokenCostAvailable(state, owner, registeredEntry(code)?.additionalTokenCost)) return false
   if (!options.ignoreAdditionalCosts && availableResources(owner) < commitResourceCost(state, owner, code, deps)) return false
   if (!card || handCommitBlocker(owner, registeredEntry) || hiddenParityBlocks(state, owner, card, 'commit')) return false

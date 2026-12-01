@@ -153,7 +153,10 @@ export function assertCampaignManifest(campaign) {
     for (const [index, side] of campaign.sideStories.entries()) {
       const entry = object(side, `campaign.sideStories[${index}]`)
       for (const key of Object.keys(entry)) {
-        if (!['campaignId', 'cost', 'scenarioId'].includes(key)) fail(`campaign.sideStories[${index}].${key}`, '未知字段')
+        if (!['campaignId', 'cost', 'scenarioId', 'multiChapter'].includes(key)) fail(`campaign.sideStories[${index}].${key}`, '未知字段')
+      if (entry.multiChapter !== undefined && typeof entry.multiChapter !== 'boolean') {
+        fail(`campaign.sideStories[${index}].multiChapter`, '必须是布尔值')
+      }
       }
       const sideCampaignId = id(entry.campaignId, `campaign.sideStories[${index}].campaignId`)
       if (sideIds.has(sideCampaignId)) fail('campaign.sideStories', `重复支线 ${sideCampaignId}`)
@@ -346,8 +349,8 @@ export function assertContentBundle(bundle, currentRulesVersion) {
         fail(`campaign.${campaign.id}`, `支线 ${side.campaignId} 的关卡 ${scenarioId} 未注册`)
       }
       if (campaign.scenarioIds.includes(scenarioId)) fail(`campaign.${campaign.id}`, `支线关卡 ${scenarioId} 不能同时是本战役章节`)
-      if (side.scenarioId === undefined && target.scenarioIds.length !== 1) {
-        fail(`campaign.${campaign.id}`, `支线 ${side.campaignId} 有多关，必须显式声明 scenarioId`)
+      if (side.scenarioId === undefined && target.scenarioIds.length !== 1 && !side.multiChapter) {
+        fail(`campaign.${campaign.id}`, `支线 ${side.campaignId} 有多关，必须显式声明 scenarioId 或 multiChapter: true`)
       }
     }
   }

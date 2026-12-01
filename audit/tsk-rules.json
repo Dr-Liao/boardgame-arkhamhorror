@@ -9,11 +9,11 @@
   "sources": [
     {
       "path": "audit/tsk-mechanism-scan.json",
-      "sha256": "f6ca5d11b84e705090ee76f356fe1b5f518ca954cfdae516c1d32c9bcbddc317"
+      "sha256": "e805e845bd1871ceb0e22a4d52c404162735910a53c60f601878187dd2fe49d1"
     },
     {
       "path": "audit/tsk-primitive-plan.json",
-      "sha256": "71c4775cb5b6b39573ddb96c240ce5b062e57d7b31ec45cb1001b794b96a4110"
+      "sha256": "3a75e61d0d7b80dc1992cd9d6f3234787d25195c1f788959c3df60371d4f26ec"
     },
     {
       "path": "web/tsk-rules.js",

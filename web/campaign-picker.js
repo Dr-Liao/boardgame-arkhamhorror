@@ -4,9 +4,13 @@ import { getLocale, t } from './i18n.js'
 import { tableIcon } from './table-components.js'
 
 const CATEGORY_LABELS = {
-  seasonOne: 'hub.campaignPicker.seasonOne', returnTo: 'hub.campaignPicker.returnTo', sideStories: 'hub.campaignPicker.sideStories',
+  seasonOne: 'hub.campaignPicker.seasonOne',
+  seasonTwo: 'hub.campaignPicker.seasonTwo',
+  returnTo: 'hub.campaignPicker.returnTo',
+  sideStories: 'hub.campaignPicker.sideStories',
 }
 const CATEGORIES = Object.keys(CATEGORY_LABELS)
+const SEASON_TWO_CAMPAIGNS = new Set(['brethrenOfAsh', 'childrenOfBlood'])
 const modeLabel = mode => t(mode === 'draft' ? 'hub.campaignPicker.draft' : 'draft.standard')
 const tabId = category => `ah-campaign-tab-${category}`
 
@@ -17,7 +21,7 @@ export function campaignChoices(game) {
     const campaign = campaigns.get(id)
     const baseId = id.replace(/^returnTo([A-Z])/, (_, first) => first.toLowerCase())
     const sideStory = campaign?.sideStory ?? (campaign?.scenarios?.length === 1 && campaign.scenarios[0].id === id)
-    const category = baseId !== id ? 'returnTo' : sideStory ? 'sideStories' : 'seasonOne'
+    const category = baseId !== id ? 'returnTo' : sideStory ? 'sideStories' : SEASON_TWO_CAMPAIGNS.has(id) ? 'seasonTwo' : 'seasonOne'
     const theme = campaignPresentation(baseId)
     return {
       id, category, name: (getLocale() === 'en' ? campaign?.nameEn : campaign?.name) || label,

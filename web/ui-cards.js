@@ -147,6 +147,10 @@ export const UI_CARDS = Object.freeze({
     sepulchreOfTheSleeper: '11673',
     theDoomOfArkhamPartI: '11682',
     theDoomOfArkhamPartII: '11688a',
+    // 灰烬同袍会
+    spreadingFlames: '12105',
+    smokeAndMirrors: '12133',
+    queenOfAsh: '12168',
     // 批次 2 重返战役：各章桌面上的重返版剧本参考卡。
     returnToTheGathering: '50011',
     returnToTheMidnightMasks: '50025',

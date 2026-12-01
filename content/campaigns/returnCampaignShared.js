@@ -14,6 +14,9 @@ export const INSERTABLE_SIDE_STORIES = Object.freeze([
   Object.freeze({ campaignId: 'curseOfTheRougarou', cost: 1 }),
   Object.freeze({ campaignId: 'carnevaleOfHorrors', cost: 3 }),
   Object.freeze({ campaignId: 'murderAtTheExcelsiorHotel', cost: 3 }),
+  Object.freeze({ campaignId: 'fortuneAndFolly', cost: 3, multiChapter: true }),
+  Object.freeze({ campaignId: 'theMidwinterGala', cost: 2 }),
+  Object.freeze({ campaignId: 'filmFatale', cost: 3 }),
 ])
 
 function remapValue(value, scenarioIdMap) {

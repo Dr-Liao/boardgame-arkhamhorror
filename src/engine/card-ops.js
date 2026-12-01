@@ -45,6 +45,7 @@ export function createCardOps(deps) {
     highestCombat: (state, inv) => -getStat(state, inv, 'combat'),
     lowestHealth: (state, inv) => remainingHealth(inv),
     mostClues: (state, inv) => -invClues(inv),
+    mostResources: (state, inv) => -(inv.resources || 0),
     mostHorror: (state, inv) => -inv.horror,
     lowestSanity: (state, inv) => getMaxSanity(inv) - inv.horror,
     // 「猎物 - 剩余神智值最高」：数值越小越优先，所以取负。
@@ -292,6 +293,7 @@ export function createCardOps(deps) {
       return
     }
     const searched = revealed.pile.filter(code => inv.deck.includes(code)).reverse()
+    const drawAllWeaknesses = effect.drawWeakness === 'all'
     const matches = searched.filter(code => {
       const def = cardDef(code)
       if (!def) return false
@@ -305,6 +307,26 @@ export function createCardOps(deps) {
       }
       return true
     })
+    if (drawAllWeaknesses) {
+      const candidates = searched.filter(code => matches.includes(code) || isWeaknessCode(code))
+      let selectedCard = false
+      while (candidates.length) {
+        const eligible = candidates.flatMap((code, index) => inv.deck.includes(code)
+          && (!selectedCard || isWeaknessCode(code)) ? [{ id: String(index), cardCode: code, label: cardName(code) }] : [])
+        if (!eligible.length) break
+        const answer = eligible.length === 1 ? eligible[0].id : requestChoice(state, {
+          kind: 'search', source: effect.source || 'search-top', seat,
+          prompt: selectedCard ? '选择下一张要抽取的弱点。' : effect.prompt || '选择要抽取的卡及弱点。',
+          options: eligible,
+        })
+        if (!eligible.some(option => option.id === answer)) break
+        const [code] = candidates.splice(Number(answer), 1)
+        drawDeckCard(state, inv, code, events)
+        if (!isWeaknessCode(code)) selectedCard = true
+      }
+      inv.deck = replacePlayerZoneCards(state, inv, shuffle(inv.deck, () => randomValue(state)), 'shuffle')
+      return
+    }
     if (!matches.length) {
       inv.deck = replacePlayerZoneCards(state, inv, shuffle(inv.deck, () => randomValue(state)), 'shuffle')
       info(state, events, `${inv.name} 查看了牌库顶 ${cards.length} 张，没有符合条件的卡牌，洗回牌库。`)

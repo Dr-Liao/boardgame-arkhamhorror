@@ -186,6 +186,7 @@ function buildInvestigatorsDeck(state, inv, def, events) {
     investigatorBuild: inv.investigatorBuild,
     seed: Math.floor(randomValue(state) * 4294967296),
     playerPool: corePlayerPool(state, inv.code),
+    creationRewards: state.setup?.creationRewards?.[state.laneRuntime?.roomSeats?.[inv.seat] ?? inv.seat],
     basicWeaknessPool: basicWeaknessPool(state, inv.code),
   }
   if (inv.seat === 0 && state.customPlayerDeck) {
@@ -529,13 +530,19 @@ function unknownCardCodes(state) {
   return [...missing].sort()
 }
 
-function createGameState(settings, players, { sharedFreeWindows = true, encounterRulesVersion } = {}) {
+function createGameState(settings, players, { sharedFreeWindows = true, encounterRulesVersion, creationRewards } = {}) {
   const manifest = contentRegistry.assertLaunchable(settings.campaignId || contentRegistry.listCampaigns()[0].id)
   const latestEncounterRules = manifest.encounterRulesVersion ?? 1
   const encounterRules = encounterRulesVersion ?? latestEncounterRules
   if (!Number.isInteger(encounterRules) || encounterRules < 1 || encounterRules > latestEncounterRules) throw new Error('未知的战役遭遇规则版本')
   const CAMPAIGN = { ...manifest, scenarioOrder: manifest.scenarioIds }
   registerCampaignContent(manifest.id)
+  const rewardsBySeat = Object.fromEntries(players.flatMap(player => {
+    const codes = creationRewards?.[player.seat]
+    if (player.role === 'ai' || !Array.isArray(codes)) return []
+    const rewards = [...new Set(codes.filter(code => registeredEntry(code)?.flags?.purchaseAtCreationOnly === true))]
+    return rewards.length ? [[player.seat, rewards]] : []
+  }))
   const rulesMode = settings.rulesMode || 'simplified'
   if (!['simplified', 'strict'].includes(rulesMode)) throw new Error('未知识别的规则模式')
   if (settings.playerDeck != null && !Array.isArray(settings.playerDeck)) throw new Error('自定义卡组必须是卡号数组')
@@ -638,6 +645,7 @@ function createGameState(settings, players, { sharedFreeWindows = true, encounte
       rulesMode,
       playerDeck: Array.isArray(settings.playerDeck) ? [...settings.playerDeck] : null,
       seatInvestigators: investigators.map(inv => inv.code),
+      ...(Object.keys(rewardsBySeat).length ? { creationRewards: rewardsBySeat } : {}),
       ...(encounterRules > 1 ? { encounterRulesVersion: encounterRules } : {}),
       ...(sharedFreeWindows ? { _sharedFreeWindows: true } : {}),
     },

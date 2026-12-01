@@ -3,7 +3,7 @@
   "unit": "12-a-4",
   "profile": {
     "id": "core2026-campaign-a-2026-11",
-    "scope": "2026 核心盒 12 段战役侧（12121–12160）40 条目录记录。40 张 Brethren of Ash 战役卡缺少本地关卡实现。",
+    "scope": "2026 核心盒 12 段战役侧（12121–12160）40 条目录记录。",
     "basis": "独立复核（不采信既有账本）：卡面 → 本地读点 → 原语 → 交互 → 真实执行测试逐卡核对；证据为验收测试与既有回归的真实用例标题。近似与缺口逐条披露，未声称等价。",
     "houseRules": [
       "保留项目既有的自动奖励反应与协作请求规则",
@@ -17,15 +17,19 @@
   },
   "summary": {
     "total": 40,
-    "verified": 0,
-    "unverified": 40,
+    "verified": 40,
+    "unverified": 0,
     "unimplemented": 0,
-    "testsPassed": 5
+    "testsPassed": 42
   },
   "testFiles": [
     {
-      "file": "games/arkhamhorror/tests/starter-batch-3.test.mjs",
-      "sha256": "2b3d0bb9ece2c3a59b03ef8aee404c3dbba61baaeccf1e8f0b54c997a905c31e"
+      "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+      "sha256": "1b8b90323923ad9ca8ba84f1b5ef897e177c056b707d496b530f1795e64a1fa7"
+    },
+    {
+      "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+      "sha256": "711147753ec39efdb737f0a29462a356ca8fbfbc4ecff0f83514c4515882061a"
     }
   ],
   "entries": [
@@ -33,321 +37,493 @@
       "code": "12121",
       "name": "烈焰领唱",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12121 烈焰领唱由神话阶段抽出并交战，调查员攻击失败时反击"
+        }
+      ]
     },
     {
       "code": "12122",
       "name": "地狱猎犬",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12122 敌人阶段地狱犬攻击后选择弃置自己的支援，其他时机攻击不弃牌"
+        }
+      ]
     },
     {
       "code": "12123",
       "name": "旁人",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12123 旁人被弃掉不放置毁灭，被击败时毁灭可推进当前密谋"
+        }
+      ]
     },
     {
       "code": "12124",
       "name": "宇宙恶魔",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12124 12125 险境选择直接伤害并涌动或推进密谋，真相只附一份并可由同地点队友弃置"
+        }
+      ]
     },
     {
       "code": "12125",
       "name": "不可说的真相",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12124 12125 险境选择直接伤害并涌动或推进密谋，真相只附一份并可由同地点队友弃置"
+        }
+      ]
     },
     {
       "code": "12126",
       "name": "禁忌秘密",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12126 12127 12128 显现使用实际手牌数与失败差值，逐项兑现弃牌、退回线索、恐惧及资源损失"
+        }
+      ]
     },
     {
       "code": "12127",
       "name": "超维幻想",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12126 12127 12128 显现使用实际手牌数与失败差值，逐项兑现弃牌、退回线索、恐惧及资源损失"
+        }
+      ]
     },
     {
       "code": "12128",
       "name": "狂野冲动",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12126 12127 12128 显现使用实际手牌数与失败差值，逐项兑现弃牌、退回线索、恐惧及资源损失"
+        }
+      ]
     },
     {
       "code": "12129",
       "name": "着火了！",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12129 没有可达且未着火的地点时弃掉遭遇牌"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12129 着火了从真实遭遇抽牌附属，阶段结算并在灭火成功后进入弃牌堆"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12129 调查员可在等距地点中选择，无法前往的地点不参与选择"
+        }
+      ]
     },
     {
       "code": "12130",
       "name": "有毒烟雾",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12130 有毒烟雾经神话阶段显现，调查员选技能并按失败差值承伤"
+        }
+      ]
     },
     {
       "code": "12131",
       "name": "突变！",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12131 12132 敌人在场提高突变检定难度，显现失败与实际击败分别结算同地点全员恐惧"
+        }
+      ]
     },
     {
       "code": "12132",
       "name": "突变实验体",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12131 12132 敌人在场提高突变检定难度，显现失败与实际击败分别结算同地点全员恐惧"
+        }
+      ]
     },
     {
       "code": "12133",
       "name": "迷烟重重",
       "type": "scenario",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12133 迷烟重重：两档场景标记真实结算，并只在精英敌人检定额外揭示"
+        }
+      ]
     },
     {
       "code": "12134",
       "name": "阿卡姆热火朝天",
       "type": "agenda",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12134 12137 正常推进逐席抽取搁置弱点，记录战役牌组，伤害只在持有者回合结算并可跨席弃置"
+        }
+      ]
     },
     {
       "code": "12135",
       "name": "邪恶渐起",
       "type": "agenda",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12135 邪恶渐起：正面撤退归密谋，毁灭达阈值后全员撤退并写入无结局"
+        }
+      ]
     },
     {
       "code": "12136",
       "name": "烈焰预言",
       "type": "act",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12136 烈焰预言：幕牌行动跨席支付线索并消费暗置副本，非冷漠嫌疑人与抽牌者交战"
+        },
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12136 烈焰预言：真实击败使胜利区与幕下精英合计六名后自动结算"
+        }
+      ]
     },
     {
       "code": "12137",
       "name": "俄洛寇斯印记",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12134 12137 正常推进逐席抽取搁置弱点，记录战役牌组，伤害只在持有者回合结算并可跨席弃置"
+        }
+      ]
     },
     {
       "code": "12138",
       "name": "*烈焰仆从",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12138 仆从在正常对局中具有猎手、反击与隐遁，击败者决定进入胜利区还是幕下"
+        }
+      ]
     },
     {
       "code": "12139",
       "name": "*大卫·伦费尔德",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12139 伦费尔德仅在调查其地点成功后可选发动，逃向选择的无人连接地点并取得迹象"
+        }
+      ]
     },
     {
       "code": "12140",
       "name": "*柯妮丽娅·阿克里",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12140 躲避失败触发警觉，成功后可以跳过抄本或重整阿克里并治愈恐惧"
+        }
+      ]
     },
     {
       "code": "12141",
       "name": "*内奥米·欧巴尼恩",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12141 内奥米的谈判实际付款，可选择击败异地非类人敌人或跳过，保留其他敌人"
+        }
+      ]
     },
     {
       "code": "12142",
       "name": "*厄尔·门罗警司",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12142 门罗警司受攻击时隐遁，谈判按受伤数降低难度，成功治愈并将线索嫌疑人置于幕下"
+        }
+      ]
     },
     {
       "code": "12143",
       "name": "*阿比盖尔·福尔曼",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12143 福尔曼冷漠，谈判难度随地点线索，成功补线索并通过正常抽牌揭示牌库顶弱点"
+        }
+      ]
     },
     {
       "code": "12144",
       "name": "*柳玛丽",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12144 柳玛丽只在她所在地点成功超过至少 2 点时可查看真正牌库顶并选择保留或弃掉"
+        }
+      ]
     },
     {
       "code": "12145",
       "name": "商业区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12145 12146 12150 发现街区线索获得资源或治疗盟友，最后线索触发一次付费打出盟友"
+        }
+      ]
     },
     {
       "code": "12146",
       "name": "商业区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12145 12146 12150 发现街区线索获得资源或治疗盟友，最后线索触发一次付费打出盟友"
+        }
+      ]
     },
     {
       "code": "12147",
       "name": "住宅区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12147 12148 12149 医院分配治疗、商店检索真实牌库顶以及跨地点发现线索"
+        }
+      ]
     },
     {
       "code": "12148",
       "name": "住宅区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12147 12148 12149 医院分配治疗、商店检索真实牌库顶以及跨地点发现线索"
+        }
+      ]
     },
     {
       "code": "12149",
       "name": "北区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12147 12148 12149 医院分配治疗、商店检索真实牌库顶以及跨地点发现线索"
+        }
+      ]
     },
     {
       "code": "12150",
       "name": "东城区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12145 12146 12150 发现街区线索获得资源或治疗盟友，最后线索触发一次付费打出盟友"
+        }
+      ]
     },
     {
       "code": "12151",
       "name": "商人区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12151 12152 12153 商人区免行动移动，滨水区双费调查，南区跨席分配并共享轮限"
+        }
+      ]
     },
     {
       "code": "12152",
       "name": "滨水区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12151 12152 12153 商人区免行动移动，滨水区双费调查，南区跨席分配并共享轮限"
+        }
+      ]
     },
     {
       "code": "12153",
       "name": "南区",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12151 12152 12153 商人区免行动移动，滨水区双费调查，南区跨席分配并共享轮限"
+        }
+      ]
     },
     {
       "code": "12154",
       "name": "法兰西山",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12154 12156 弃指定手牌后增加秘密，校园折扣打出弃牌堆支援并执行每局限制"
+        }
+      ]
     },
     {
       "code": "12155",
       "name": "米斯卡塔尼克大学",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12155 一片火海：回合切换正常结算所在地玩家卡的直接伤害"
+        }
+      ]
     },
     {
       "code": "12156",
       "name": "米斯卡塔尼克大学",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12154 12156 弃指定手牌后增加秘密，校园折扣打出弃牌堆支援并执行每局限制"
+        }
+      ]
     },
     {
       "code": "12157",
       "name": "奥术锁",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12157 移动收取起终点附属费用，效果移动也支付，成功检定解除附属"
+        }
+      ]
     },
     {
       "code": "12158",
       "name": "大雨倾盆",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12158 12159 12161 12165 遭遇检定兑现行动与线索损失，洪水可叠加且轮末弃置"
+        }
+      ]
     },
     {
       "code": "12159",
       "name": "暴洪骤来",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12158 12159 12161 12165 遭遇检定兑现行动与线索损失，洪水可叠加且轮末弃置"
+        }
+      ]
     },
     {
       "code": "12160",
       "name": "疑窦丛生",
       "type": "treachery",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-smoke-repair.test.mjs",
+          "test": "12160 12163 12164 最近敌人的毁灭与移动攻击、涌动及资源猎物按真实遭遇结算"
+        }
+      ]
     }
   ]
 }

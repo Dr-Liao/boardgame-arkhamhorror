@@ -1,0 +1,311 @@
+{
+  "id": "returnToUnionAndDisillusion",
+  "campaignId": "returnToTheCircleUndone",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "本关按重返剧本参考卡 54046 布置，新增场景 3a 版本五（54047）与诡计火盆附魔（54048），并自动结算关前通用塔罗占卜。",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "冒险 VI：重返聚合幻灭",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "浓雾笼罩密斯卡托尼克河上的未访之岛，银暮秘社与女巫集会的决战一触即发。岛上的火盆被古老巫术缠绕，而你与伊琳结下的渊源也可能彻底改写秘社仪式的最终走向。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "重返设置差异",
+          "text": "遵循万象无终剧本手册布置本关，将在劫难逃替换为难言命运，冥界替换为惘界，远古恶魔替换为迫近之邪，寒冷刺骨替换为寒意迷雾，并加入重返聚合幻灭遭遇组（含 2 张火盆附魔 54048）。决定场景 3 与场景 4 版本时，将以下条件置于最前：如果调查员支持秘社且「伊琳加入了调查员」，使用新版场景 3a「迷雾彼端（版本五）」（54047）与场景 4「咒缚仪式」（05247）。"
+        },
+        {
+          "id": "tarotSetup",
+          "title": "关前通用塔罗占卜",
+          "text": "本关在开局布置阶段自动结算通用塔罗占卜，优先读取战役命运牌阵中的本章大阿卡纳，否则按当前牌阵模式抽取并结算正逆位效果。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54046b",
+          "title": "看守人的攫噬强化规则（54046）",
+          "text": "本场冒险期间，结算「看守人的攫噬」诡计时，幽灵看守人在攻击后不会横置。将 54046 附属到冒险参考卡作为提醒。"
+        },
+        {
+          "id": "cards-54047-54048",
+          "title": "迷雾彼端版本五与火盆附魔（54047–54048）",
+          "text": "迷雾彼端（版本五）（54047）背面在揭示灵怪陷阱并集中调查员后，将带有每人 2 点伤害的安妮特·梅森直接生成在灵怪陷阱。火盆附魔（54048）留在密谋牌库旁使所有地点阵法检定难度提升 2 点，需通过最低与次低技能之和（6）的阵法行动移除。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "未达成特定结局时按原版流程转至结局 5，记录失踪者结局与势力归属并结算胜利区经验。"
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "结局 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "秘社仪式顺利完成，卡尔·桑福德掌控了宇宙之秘。按剧本日志记录选择进入结局 2 或结局 3。"
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "结局 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "你接受了银暮秘社的胜利，见证了秘社真正大业的开端。记录「银暮秘社的真正伟业已经开始」，整场战役在此告终。"
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "结局 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "你拒绝向桑福德屈服，带着残余同伴逃离未访之岛。记录「卡尔·桑福德掌握了宇宙之秘」，获得胜利区经验并进入重返混沌魔掌。"
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "title": "结局 4",
+          "children": [
+            {
+              "id": "r4-0",
+              "text": "你成功击破了秘社的计划，根据先前的隐藏与欺瞒记录进入结局 6 或结局 7。"
+            }
+          ]
+        },
+        {
+          "id": "r5",
+          "title": "结局 5",
+          "children": [
+            {
+              "id": "r5-0",
+              "text": "你未能在岛上阻止失控的力量，阿卡姆的裂缝随即扩大。按阵营记录相应恶果，获得胜利区经验并进入重返混沌魔掌。"
+            }
+          ]
+        },
+        {
+          "id": "r6",
+          "title": "结局 6",
+          "children": [
+            {
+              "id": "r6-0",
+              "text": "你在未访之岛上粉碎了敌对势力的仪式，但阿卡姆上空的裂口已经显现。记录相应状态，获得胜利区经验并进入重返混沌魔掌。"
+            }
+          ]
+        },
+        {
+          "id": "r7",
+          "title": "结局 7",
+          "children": [
+            {
+              "id": "r7-0",
+              "text": "仪式虽遭重创，邪恶之力仍寄生在安妮特·梅森体内。记录「安妮特·梅森被邪恶附身」，获得胜利区经验并进入重返混沌魔掌。"
+            }
+          ]
+        },
+        {
+          "id": "r8",
+          "title": "结局 8",
+          "children": [
+            {
+              "id": "r8-0",
+              "text": "女巫集会与秘社陷入剧烈冲突，你勉强从鬼雾中撤离。记录当前存活与阵亡的失踪者，获得胜利区经验并进入重返混沌魔掌。"
+            }
+          ]
+        },
+        {
+          "id": "r9",
+          "title": "结局 9",
+          "children": [
+            {
+              "id": "r9-0",
+              "text": "凯夏的女巫集会彻底掌控了局势，整个世界落入黑暗咒法的掌心。记录「凯夏的女巫集会掌控了世界」，整场战役在此终结。"
+            }
+          ]
+        },
+        {
+          "id": "r10",
+          "title": "结局 10",
+          "children": [
+            {
+              "id": "r10-0",
+              "text": "在伊琳的协助或最后的决断下，你阻止了最坏的结局并逃离岛屿。记录相应状态，获得胜利区经验并进入重返混沌魔掌。"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "Scenario VI: Return to Union and Disillusion",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "Fog blankets the Unvisited Isle in the Miskatonic River as the Lodge and the Coven clash for control. Ancient hexes cling to the braziers, and your alliance with Erynn may alter the course of the binding rite."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "Return to Setup Changes",
+          "text": "Perform setup as in The Circle Undone Campaign Guide, replacing Inexorable Fate with Unspeakable Fate, Realm of Death with Unstable Realm, Ancient Evils with Impending Evils, and Chilling Cold with Chilling Mists, plus Return to Union and Disillusion (including 2 Brazier Enchantment 54048). When choosing Acts 3 and 4, check first: if the investigators sided with the Lodge and Erynn joined the investigators, use Beyond the Mist (v. V) (54047) and The Binding Rite (05247)."
+        },
+        {
+          "id": "tarotSetup",
+          "title": "Universal Tarot Reading",
+          "text": "Before play begins, automatically resolve the universal tarot reading, revealing this chapter's campaign destiny card if active or drawing under the selected spread mode."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54046b",
+          "title": "The Watcher's Grasp Reminder (54046)",
+          "text": "For the duration of this scenario, while resolving The Watcher's Grasp treachery, The Spectral Watcher does not exhaust after it attacks. Attach card 54046 to the scenario reference card as a reminder."
+        },
+        {
+          "id": "cards-54047-54048",
+          "title": "Beyond the Mist v. V and Brazier Enchantment (54047-54048)",
+          "text": "Act 3b (54047) reveals The Geist-Trap, moves Unvisited Isle investigators there, and spawns Anette Mason with 2 damage per investigator. Brazier Enchantment (54048) remains next to the agenda deck and increases circle action difficulty on locations by 2 until cleared."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "If no resolution is reached, proceed to Resolution 5, recording missing persons outcomes and earning victory display experience."
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "Resolution 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "The Lodge completes the rite and Carl Sanford claims the secrets of the universe; choose between Resolution 2 and Resolution 3."
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "Resolution 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "You accept the Lodge's triumph. Record that the true work of the Silver Twilight Lodge has begun; the campaign ends here."
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "Resolution 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "You refuse to submit to Sanford and escape the isle. Record that Carl Sanford possesses the secrets of the universe, earn victory experience, and proceed to Return to In the Clutches of Chaos."
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "title": "Resolution 4",
+          "children": [
+            {
+              "id": "r4-0",
+              "text": "You disrupt the Lodge's scheme; check your earlier deceptions to proceed to Resolution 6 or Resolution 7."
+            }
+          ]
+        },
+        {
+          "id": "r5",
+          "title": "Resolution 5",
+          "children": [
+            {
+              "id": "r5-0",
+              "text": "Unchecked forces spill off the isle into Arkham. Record the faction outcome, earn victory experience, and proceed to Return to In the Clutches of Chaos."
+            }
+          ]
+        },
+        {
+          "id": "r6",
+          "title": "Resolution 6",
+          "children": [
+            {
+              "id": "r6-0",
+              "text": "You break the opposing ritual on the isle even as breaches tear open over Arkham. Record campaign results, earn victory experience, and proceed to Return to In the Clutches of Chaos."
+            }
+          ]
+        },
+        {
+          "id": "r7",
+          "title": "Resolution 7",
+          "children": [
+            {
+              "id": "r7-0",
+              "text": "Though the rite is interrupted, evil possesses Anette Mason. Record that Anette Mason is possessed by evil, earn victory experience, and proceed to Return to In the Clutches of Chaos."
+            }
+          ]
+        },
+        {
+          "id": "r8",
+          "title": "Resolution 8",
+          "children": [
+            {
+              "id": "r8-0",
+              "text": "The coven and the Lodge clash in chaos as you withdraw from the mist. Record surviving and fallen missing persons, earn victory experience, and proceed to Return to In the Clutches of Chaos."
+            }
+          ]
+        },
+        {
+          "id": "r9",
+          "title": "Resolution 9",
+          "children": [
+            {
+              "id": "r9-0",
+              "text": "Keziah's coven seizes dominion over the world. Record that the coven of Keziah holds the world in its grasp; the campaign ends here."
+            }
+          ]
+        },
+        {
+          "id": "r10",
+          "title": "Resolution 10",
+          "children": [
+            {
+              "id": "r10-0",
+              "text": "With Erynn's aid or your final stand, you avert total ruin and escape the isle. Record campaign results, earn victory experience, and proceed to Return to In the Clutches of Chaos."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

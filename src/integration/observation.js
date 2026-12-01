@@ -183,6 +183,8 @@ export function viewState(state, observerSeat = null, options = {}) {
   const catalogCards = state._scenarioCardTable && !options?.local
   const filterCards = state._scenarioCardTable && options?.local && (observer === null || state.investigators.length > 1)
   const view = pick(state, slim || catalogCards || filterCards ? PUBLIC_STATE_FIELDS_SLIM : PUBLIC_STATE_FIELDS, copyField)
+  const creationRewards = state.setup?.creationRewards?.[state.laneRuntime?.roomSeats?.[observer] ?? observer]
+  if (creationRewards?.length) view.creationRewardCodes = [...creationRewards]
   if (!slim && (catalogCards || filterCards)) {
     view.cards = catalogCards ? allCardDefs({ runtimeOnly: true, campaignId: state.campaign?.id })
       : copyField(embeddedCardDefs(state, state.campaign?.id, { observerSeat: observer }))

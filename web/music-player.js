@@ -183,6 +183,18 @@ export const MUSIC_TRACKS = [
   {"id":"tdcDarkDance","title":"Dark Dance","mood":"An accelerating nocturne","file":"common/dark-dance.mp3","isrc":"USUAN1100398"},
   {"id":"tdcUnlight","title":"Unlight","mood":"Abrasive cosmic dread","file":"common/unlight.mp3","isrc":"USUAN1100878"},
   {"id":"tdcColossus","title":"Colossus","mood":"Orchestral surge","file":"common/colossus.mp3","isrc":"USUAN1100358"},
+  {"id":"boaFirePrelude","title":"Fire Prelude","mood":"校园夜色、暗火初燃、诡谲蔓延","file":"common/fire-prelude.mp3","isrc":"USUAN1100228"},
+  {"id":"boaConstance","title":"Constance","mood":"火势加剧、校园搜寻、迫近危机","file":"common/constance.mp3","isrc":"USUAN1100850"},
+  {"id":"boaNightOnTheDocksTrumpet","title":"Night on the Docks - Trumpet","mood":"阿卡姆迷雾、深夜街巷、黑色侦探","file":"common/night-on-the-docks-trumpet.mp3","isrc":"USUAN1100136"},
+  {"id":"boaSpyGlass","title":"Spy Glass","mood":"盘问嫌疑人、暗线追踪、餐馆密谈","file":"common/spy-glass.mp3","isrc":"USUAN1500058"},
+  {"id":"boaThePyre","title":"The Pyre","mood":"地下火祭、焚烧仪式、远古余烬","file":"common/the-pyre.mp3","isrc":"USUAN1100846"},
+  {"id":"boaFinalCount","title":"Final Count","mood":"水闸奔涌、俄洛寇斯现身、终局决战","file":"common/final-count.mp3","isrc":"USUAN1100657"},
+  {"id":"cobScpX6xHopes","title":"SCP-x6x (Hopes)","mood":"滨水区疑案、悲凉追索、水街迷雾","file":"common/scp-x6x-hopes.mp3","isrc":"USUAN2000012"},
+  {"id":"cobRedletter","title":"Redletter","mood":"血月升空、暗巷捕食、紧迫危机","file":"common/redletter.mp3","isrc":"USUAN1100714"},
+  {"id":"cobIndustrialCinematic","title":"Industrial Cinematic","mood":"肉类加工厂、昼夜潜入、冷峻铁幕","file":"common/industrial-cinematic.mp3","isrc":"USUAN1600047"},
+  {"id":"cobGiantWyrm","title":"Giant Wyrm","mood":"地下深窟、血疫源头、畸形巨兽","file":"common/giant-wyrm.mp3","isrc":"USUAN1600035"},
+  {"id":"cobGrandDarkWaltzAllegro","title":"Grand Dark Waltz Allegro","mood":"北区顶层晚宴、暗流华尔兹、宾客试探","file":"common/grand-dark-waltz-allegro.mp3","isrc":"USUAN2100020"},
+  {"id":"cobNerves","title":"Nerves","mood":"门厅血夜、伏击爆发、终局突围","file":"common/nerves.mp3","isrc":"USUAN1100698"},
 ]
 export const MUSIC_PLAYLISTS = Object.freeze({
   common: Object.freeze(MUSIC_TRACKS.filter(track => track.file.startsWith('common/')).map(track => track.id)),

@@ -1,0 +1,63 @@
+{
+  "campaignId": "childrenOfBlood",
+  "created": "2026-12-01",
+  "source": "Original artwork generated using the Cursor built-in GenerateImage tool.",
+  "palette": "nocturnal slate blue, muted oxblood crimson, burgundy velvet and cold silver mist",
+  "assets": [
+    {
+      "id": "hub",
+      "title": "血之子",
+      "file": "hub/blood-moon-waterfront.webp",
+      "prompt": "Sweeping wide night view of a 1920s New England waterfront district with wet cobblestone quays, brick harbor warehouses, wooden pilings and dark river water beneath a huge low pale-crimson autumn full moon reflected in dark river ripples.",
+      "original": "artifacts/cob-media/originals/hub.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 195820,
+      "sha256": "47cecfff64accd48da3dadf079acd6fea9ed1c2ec879eb194ca3740e5875df10"
+    },
+    {
+      "id": "table",
+      "title": "血月调查桌",
+      "file": "table/investigation-desk.webp",
+      "prompt": "Strict orthographic top-down view of a dark polished near-black mahogany detective desk. Central 75% empty flat dark low-contrast wood grain suitable for cards, outer corners with folded vintage street map, tarnished silver pocket watch, fountain pen, burgundy wax-sealed case envelope and dim brass lamp rim.",
+      "original": "artifacts/cob-media/originals/table.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 147688,
+      "sha256": "15c66e20af5bea229337919ce62ce9580cb2445482019778c6a0adf1e9d539f5"
+    },
+    {
+      "id": "riverOfBlood",
+      "title": "血河",
+      "file": "scenarios/riverOfBlood/scene.webp",
+      "prompt": "Narrow 1920s New England waterfront cobblestone street and dark canal walkway on a cold autumn night beneath a crimson full moon, arched stone footbridge over dark reflective water, swirling river mist and lonely amber gaslamp.",
+      "original": "artifacts/cob-media/originals/riverOfBlood.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 218644,
+      "sha256": "91861410d2679a1421af667e03b4aca032274ab7e20d9b852e32ea288679d9b8"
+    },
+    {
+      "id": "newHorizons",
+      "title": "新地平线",
+      "file": "scenarios/newHorizons/scene.webp",
+      "prompt": "Looming 1920s red-brick industrial packing warehouse at night with towering chimneys, open heavy iron cellar doorway revealing rough wet stone steps descending into subterranean caverns glowing faintly with deep-red torchlight.",
+      "original": "artifacts/cob-media/originals/newHorizons.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 234188,
+      "sha256": "899513ddc3e4ff9809aa01ea4fd2cf46a0ef62015745a65b0acf4218907fbe08"
+    },
+    {
+      "id": "bloodMoney",
+      "title": "血钱",
+      "file": "scenarios/bloodMoney/scene.webp",
+      "prompt": "Lavish 1920s Art Deco fourth-floor penthouse foyer and grand banquet dining hall at night, tall arched windows overlooking moonlit rooftops beneath a huge ominous crimson full moon, crystal chandelier over dark marble and deep burgundy drapery.",
+      "original": "artifacts/cob-media/originals/bloodMoney.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 215666,
+      "sha256": "a853175e7f75b9f61b11eca1440007466bcaa956a3458db71bb0dd1d3b126830"
+    }
+  ]
+}

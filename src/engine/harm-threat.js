@@ -137,7 +137,8 @@ export function createHarmThreat(deps) {
     removeOne(inv.threat, threatCard)
     if (!shouldDiscard) return true
     if (!routeDiscardToScenarioDeck(state, threatCard.code, threatCard.discardToScenarioDeck)) {
-      const discard = ALL_TREACHERIES[threatCard.code] ? state.encounterDiscard : inv.discard
+      const playerOwned = getThreatEffect(threatCard, state)?.discardToOwner === true
+      const discard = ALL_TREACHERIES[threatCard.code] && !playerOwned ? state.encounterDiscard : inv.discard
       discard.push(threatCard.code)
     }
     if (Number.isSafeInteger(seat) && cardDef(threatCard.originalCode || threatCard.code)?.type === 'treachery') {
@@ -147,7 +148,7 @@ export function createHarmThreat(deps) {
     return true
   }
 
-  const HARM_STRATEGIES = Object.freeze(['distribute', 'self', 'assetsFirst', 'soakFirst', 'assetsOnly', 'fillOne'])
+  const HARM_STRATEGIES = Object.freeze(['distribute', 'self', 'assetsFirst', 'soakFirst', 'assetsOnly', 'fillOne', 'controlledAssetFirst'])
 
   function assignHarm(state, inv, amount, kind, events, direct, assetsFirst = false, strategy = null, priorAssignments = null,
     playerEffect = effectSourceIsPlayer(state) && !state._enemyAttackResolving) {
@@ -234,14 +235,16 @@ export function createHarmThreat(deps) {
         || (kind === 'damage' && composureDamage(asset)))
       // 2026-10-25 第七轮修复 05236：不再把候选收窄到「沉静」支援本身——其他己方支援也可先承接，
       // 只需保证在调查员卡之前（mandatory 存在时不提供「由调查员承受」选项）。
-        const availableSoaks = (forcedFirst.length ? [] : soaks).filter(({ asset }) => harmAssignable(asset)
-          && assetCapacityValue(asset, capacity, state) > (asset[kind] || 0) + (assignments.get(asset) || 0))
-        const availableInvestigators = forcedFirst.length ? [] : investigators.filter(other =>
-          (kind === 'damage' ? getMaxHealth(other) : getMaxSanity(other)) > (other[kind] || 0) + (assignments.get(other) || 0))
-        const candidates = assets.length || availableSoaks.length || availableInvestigators.length
+      const needsControlledAsset = strategy === 'controlledAssetFirst' && assets.length > 0
+      const ownAssetsOnly = forcedFirst.length > 0 || needsControlledAsset
+      const availableSoaks = (ownAssetsOnly ? [] : soaks).filter(({ asset }) => harmAssignable(asset)
+        && assetCapacityValue(asset, capacity, state) > (asset[kind] || 0) + (assignments.get(asset) || 0))
+      const availableInvestigators = ownAssetsOnly ? [] : investigators.filter(other =>
+        (kind === 'damage' ? getMaxHealth(other) : getMaxSanity(other)) > (other[kind] || 0) + (assignments.get(other) || 0))
+      const candidates = assets.length || availableSoaks.length || availableInvestigators.length
         ? requestChoice(state, { kind: 'assign-' + kind, source: 'harm', seat: inv.seat,
           prompt: `分配 1 点${kind === 'damage' ? '伤害' : '恐惧'}（剩余 ${amount - i}）。`,
-          options: [...(preferAssets || mandatory?.length ? [] : [{ id: 'self', label: '由调查员承受' }]),
+          options: [...(preferAssets || needsControlledAsset || mandatory?.length ? [] : [{ id: 'self', label: '由调查员承受' }]),
             ...assets.map(asset => ({ id: asset.id, label: cardName(asset.code) })),
               ...availableSoaks.map(({ asset, owner }) => ({ id: asset.id, label: `${cardName(asset.code)}（${owner.name}）` })),
               ...availableInvestigators.map(other => ({ id: `seat:${other.seat}`, label: other.name }))] })
@@ -464,6 +467,7 @@ export function createHarmThreat(deps) {
     // 场景/密谋推进到尽头时由各自的 reveal 处理结局（resolutionChoice / agenda reveal）。
     // 这里只兜底处理「全体调查员均败退/撤退」的无结局情况（按剧本差异结算）。
     if (aliveInvestigators(state).length === 0) {
+      if (scenarioBehavior(state).beforeNoSurvivors?.(state, scenarioRuntime(state, events)) === true) return
       finishScenario(state, 'noResolution', events)
     }
   }

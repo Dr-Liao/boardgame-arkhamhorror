@@ -1,0 +1,171 @@
+{
+  "id": "returnToAtDeathsDoorstep",
+  "campaignId": "returnToTheCircleUndone",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "本关按重返剧本参考卡 54024 布置，新增酒窖双面地点、纳撒尼尔参议员与德米特里敌人，并自动结算关前通用塔罗占卜。",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "冒险 II：重返死亡门前",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "四名宾客在慈善晚会上凭空失踪。你持邀请函步入法兰西山约瑟夫·梅吉尔的豪华庄园，不仅要面对银暮秘社的政客与密探，更要在通往幽灵国度的薄雾彻底吞没宅邸前查明真相。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "重返设置差异",
+          "text": "遵循万象无终剧本手册布置本关，将被困的灵魂替换为嗜血魂灵，在劫难逃替换为难言命运，寒冷刺骨替换为寒意迷雾，并把放在一边的冥界组替换为惘界组（场景 1b 改洗入惘界组），再加入重返死亡门前遭遇组。放置普通版酒窖（54027）入场并与维多利亚式宴会厅相连，把幽灵版酒窖（54028）放在一边；在入口大厅生成纳撒尼尔·罗兹参议员（54025），其上放置每人 1 个线索。"
+        },
+        {
+          "id": "tarotSetup",
+          "title": "关前通用塔罗占卜",
+          "text": "本关在开局布置阶段自动结算通用塔罗占卜。若此前已在《重返巫异时刻》建立战役命运牌阵，则自动翻出本章对应的命运大阿卡纳；否则按当前占卜模式（单张命运、平衡或混沌）抽取并结算正逆位效果。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54024b",
+          "title": "看守人的攫噬强化规则（54024）",
+          "text": "本场冒险期间，结算「看守人的攫噬」诡计时，幽灵看守人在攻击后不会横置。将 54024 附属到冒险参考卡作为提醒。"
+        },
+        {
+          "id": "cards-54025-54028",
+          "title": "重返新敌人与双面酒窖（54025–54028）",
+          "text": "纳撒尼尔·罗兹参议员（54025）具有冷漠，可通过意志谈判取得线索或翻转其上毁灭标记。德米特里·康斯坦丁诺夫（54026）入场携带 2 个毁灭标记，超额躲避可移除其毁灭。酒窖（54027）可弃牌寻找怪物换取 2 个线索，翻至幽灵面（54028）后具备闹鬼与移除银暮敌人毁灭的反应。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "若所有调查员均撤退或被击败且未达成结局：结束时在场景 1 转至结局 2；场景 2 转至结局 3；场景 3 转至结局 1。"
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "结局 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "你们逃出庄园庭院却被银暮秘社的护卫团团围住，卡尔·桑福德现身邀请你们商谈。记录「调查员逃出了幽灵国度」，获得胜利区经验，并进入幕间故事二：进步的代价。"
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "结局 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "你独自离开庄园，未能发现任何秘社阴谋。记录「调查员没有发现秘社的阴谋」，获得胜利区经验，跳过幕间故事二并进入重返隐秘之名。"
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "结局 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "鬼灵迷雾堵死了入口大厅，看守人从雾中伸出手将你的意识彻底吞噬。记录「调查员就此音讯全无」，未撤退的调查员阵亡，跳过幕间故事二并进入重返隐秘之名。"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "Scenario II: Return to At Death's Doorstep",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "Four guests vanished from the French Hill charity gala. Carrying an invitation into Josef Meiger's estate, you must navigate Silver Twilight politicians and agents before the mist of the spectral realm swallows the mansion."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "Return to Setup Changes",
+          "text": "Perform setup as in The Circle Undone Campaign Guide, replacing Trapped Spirits with Bloodthirsty Spirits, Inexorable Fate with Unspeakable Fate, Chilling Cold with Chilling Mists, and the set-aside Realm of Death with Unstable Realm (shuffled in on Act 1b), plus Return to At Death's Doorstep. Put Wine Cellar (54027) into play connected to Victorian Halls, set aside Spectral Wine Cellar (54028), and spawn Senator Nathaniel Rhodes (54025) in Entry Hall with 1 clue per investigator."
+        },
+        {
+          "id": "tarotSetup",
+          "title": "Universal Tarot Reading",
+          "text": "Before play begins, automatically perform the universal tarot reading. If a campaign destiny spread was established in Return to The Witching Hour, reveal this chapter's destined arcana; otherwise draw according to the active spread mode (Single, Balance, or Chaos)."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54024b",
+          "title": "The Watcher's Grasp Reminder (54024)",
+          "text": "For the duration of this scenario, while resolving The Watcher's Grasp treachery, The Spectral Watcher does not exhaust after it attacks. Attach card 54024 to the scenario reference card as a reminder."
+        },
+        {
+          "id": "cards-54025-54028",
+          "title": "New Enemies and Wine Cellar (54025-54028)",
+          "text": "Senator Nathaniel Rhodes (54025) is Aloof and offers a Willpower (2) Parley to take clues or flip doom. Dmitri Konstantinov (54026) enters with 2 doom that can be removed via evading. Wine Cellar (54027) can discard for a Monster to gain 2 clues, and flips to Spectral Wine Cellar (54028) in the spectral realm."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "If each investigator resigned or was defeated without a resolution: proceed to Resolution 2 if on Act 1, Resolution 3 if on Act 2, or Resolution 1 if on Act 3."
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "Resolution 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "You flee the estate grounds into the waiting circle of Silver Twilight guards where Carl Sanford offers a parley. Record that the investigators escaped the spectral realm, earn victory experience, and proceed to Interlude II: The Price of Progress."
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "Resolution 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "You depart the estate empty-handed, wondering if anything sinister occurred at all. Record that the investigators learned nothing of the lodge's schemes, earn victory experience, skip Interlude II, and proceed to Return to The Secret Name."
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "Resolution 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "Spectral mist seals the Entry Hall as the Watcher emerges to claim your mind. Record that the investigators are never seen or heard from again; each non-resigned investigator is killed, skip Interlude II, and proceed to Return to The Secret Name."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

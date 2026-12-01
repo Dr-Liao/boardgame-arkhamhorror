@@ -50,7 +50,7 @@ import {
   CORE2026_BASIC_WEAKNESS_CODES, CORE2026_PLAYER_CARD_CODES,
 } from './core2026-packs.js'
 import { alternateDependencies, alternateInvestigatorCodes, alternateSignatureRequirements } from './alternate-investigator-build.js'
-import { returnBuildableCards, returnPlayerCards, returnResearchUpgrades, returnWeaknesses } from './return-packs.js'
+import { returnBuildableCards, returnDerivedWeaknesses, returnPlayerCards, returnResearchUpgrades, returnWeaknesses } from './return-packs.js'
 // P7（M2 玩家卡）：87 张逐卡验收后开放 strict 可用性；85 张可构筑，2 张基础弱点只作依赖。
 // 可构筑码表来自生成物（src/cards/tcu-player-acceptance.js → manifest），这里不手写卡号清单。
 import {
@@ -289,7 +289,7 @@ const cards = new Set([...SIMPLIFIED_CARD_CODES, ...CORE_UPGRADE_CODES, ...expan
   ...DUNWICH_BASIC_WEAKNESS_CODES, ...CARCOSA_BASIC_WEAKNESS_CODES,
   ...Object.values(starterSignatures).flat(), ...starterPlayerCards, ...starterWeaknesses,
   ...CORE2026_SIGNATURE_CODES, ...CORE2026_PLAYER_CARD_CODES, ...CORE2026_BASIC_WEAKNESS_CODES,
-  ...returnPlayerCards, ...returnWeaknesses, ...alternateDependencies, ...BATCH4_DEPENDENCY_CODES])
+  ...returnPlayerCards, ...returnWeaknesses, ...returnDerivedWeaknesses, ...alternateDependencies, ...BATCH4_DEPENDENCY_CODES])
 const strictAcceptedCodes = new Set([...investigators, ...cards])
 const strictScenarioCodes = new Set(Object.values(SCENARIO_CARD_IDENTITIES).flatMap(categories =>
   Object.values(categories).flatMap(entries => Object.values(entries).map(entry => entry.originalCode))))

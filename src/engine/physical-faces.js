@@ -21,6 +21,7 @@ export function planPhysicalFace(entity,nextCode,{kind,definitionFor}) {
     else remove.push(key)
   }
   if(kind==='enemy')for(const key of ENEMY_FLAGS)set[key]=next[key]===true
+  if (kind === 'enemy' && (own(current, 'immobile') || own(next, 'immobile'))) set.immobile = next.immobile === true
   return {kind,from:entity.originalCode||entity.code,to:nextCode,set,remove}
 }
 

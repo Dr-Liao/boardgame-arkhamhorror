@@ -281,3 +281,201 @@
 
 阿卡姆的毁灭 第二部分
   campaigns/theDrownedCity/theDoomOfArkhamPartII/
+
+烈火渐起
+  campaigns/brethrenOfAsh/spreadingFlames/
+
+迷烟重重
+  campaigns/brethrenOfAsh/smokeAndMirrors/
+
+灰烬女王
+  campaigns/brethrenOfAsh/queenOfAsh/
+
+血河
+  campaigns/childrenOfBlood/riverOfBlood/
+
+新地平线
+  campaigns/childrenOfBlood/newHorizons/
+
+血钱
+  campaigns/childrenOfBlood/bloodMoney/
+
+重返聚集于此
+  campaigns/returnToNightOfTheZealot/returnToTheGathering/
+
+重返午夜假面
+  campaigns/returnToNightOfTheZealot/returnToTheMidnightMasks/
+
+重返地底噬魔
+  campaigns/returnToNightOfTheZealot/returnToTheDevourerBelow/
+
+重返课外活动
+  campaigns/returnToTheDunwichLegacy/returnToExtracurricularActivities/
+
+重返百赌百胜
+  campaigns/returnToTheDunwichLegacy/returnToTheHouseAlwaysWins/
+
+重返博物馆之夜
+  campaigns/returnToTheDunwichLegacy/returnToTheMiskatonicMuseum/
+
+重返疯狂列车
+  campaigns/returnToTheDunwichLegacy/returnToTheEssexCountyExpress/
+
+重返血色祭坛
+  campaigns/returnToTheDunwichLegacy/returnToBloodOnTheAltar/
+
+重返无人知晓
+  campaigns/returnToTheDunwichLegacy/returnToUndimensionedAndUnseen/
+
+重返毁灭之地
+  campaigns/returnToTheDunwichLegacy/returnToWhereDoomAwaits/
+
+重返迷失时空
+  campaigns/returnToTheDunwichLegacy/returnToLostInTimeAndSpace/
+
+重返谢幕
+  campaigns/returnToThePathToCarcosa/returnToCurtainCall/
+
+重返最后的王者
+  campaigns/returnToThePathToCarcosa/returnToTheLastKing/
+
+重返往事回声
+  campaigns/returnToThePathToCarcosa/returnToEchoesOfThePast/
+
+重返邪秽誓约
+  campaigns/returnToThePathToCarcosa/returnToTheUnspeakableOath/
+
+重返真相幻影
+  campaigns/returnToThePathToCarcosa/returnToAPhantomOfTruth/
+
+重返苍白面具
+  campaigns/returnToThePathToCarcosa/returnToThePallidMask/
+
+重返黑星升起
+  campaigns/returnToThePathToCarcosa/returnToBlackStarsRise/
+
+重返卡城幽影
+  campaigns/returnToThePathToCarcosa/returnToDimCarcosa/
+
+重返荒莽密林
+  campaigns/returnToTheForgottenAge/returnToTheUntamedWilds/
+
+重返埃兹特里的覆灭
+  campaigns/returnToTheForgottenAge/returnToTheDoomOfEztli/
+
+重返命运之线
+  campaigns/returnToTheForgottenAge/returnToThreadsOfFate/
+
+重返界限彼端
+  campaigns/returnToTheForgottenAge/returnToTheBoundaryBeyond/
+
+重返久远腹地（上）
+  campaigns/returnToTheForgottenAge/returnToHeartOfTheEldersPart1/
+
+重返久远腹地（下）
+  campaigns/returnToTheForgottenAge/returnToHeartOfTheEldersPart2/
+
+重返天机之城
+  campaigns/returnToTheForgottenAge/returnToTheCityOfArchives/
+
+重返幽嘶深渊
+  campaigns/returnToTheForgottenAge/returnToTheDepthsOfYoth/
+
+重返破碎永世
+  campaigns/returnToTheForgottenAge/returnToShatteredAeons/
+
+重返时间倒流
+  campaigns/returnToTheForgottenAge/returnToTurnBackTime/
+
+重返暮色庄园失踪事件
+  campaigns/returnToTheCircleUndone/returnToDisappearanceAtTheTwilightEstate/
+
+重返巫异时刻
+  campaigns/returnToTheCircleUndone/returnToTheWitchingHour/
+
+重返死亡门前
+  campaigns/returnToTheCircleUndone/returnToAtDeathsDoorstep/
+
+重返隐秘之名
+  campaigns/returnToTheCircleUndone/returnToTheSecretName/
+
+重返恶罪报应
+  campaigns/returnToTheCircleUndone/returnToTheWagesOfSin/
+
+重返崇高利益
+  campaigns/returnToTheCircleUndone/returnToForTheGreaterGood/
+
+重返聚合幻灭
+  campaigns/returnToTheCircleUndone/returnToUnionAndDisillusion/
+
+重返混沌魔掌
+  campaigns/returnToTheCircleUndone/returnToInTheClutchesOfChaos/
+
+重返黑色王座
+  campaigns/returnToTheCircleUndone/returnToBeforeTheBlackThrone/
+
+狼人诅咒
+  campaigns/curseOfTheRougarou/curseOfTheRougarou/
+
+恐怖狂欢节
+  campaigns/carnevaleOfHorrors/carnevaleOfHorrors/
+
+精益酒店谋杀案
+  campaigns/murderAtTheExcelsiorHotel/murderAtTheExcelsiorHotel/
+
+读书至死
+  campaigns/readOrDie/readOrDie/
+
+破釜沉舟
+  campaigns/allOrNothing/allOrNothing/
+
+血海深仇
+  campaigns/badBlood/badBlood/
+
+循规蹈矩
+  campaigns/byTheBook/byTheBook/
+
+吞噬万物
+  campaigns/theBlobThatAteEverything/theBlobThatAteEverything/
+
+吞噬万物 · ELSE! 变体
+  campaigns/theBlobThatAteEverything/theBlobThatAteEverythingElse/
+
+永恒沉睡
+  campaigns/guardiansOfTheAbyss/theEternalSlumber/
+
+夜之篡位者
+  campaigns/guardiansOfTheAbyss/theNightsUsurper/
+
+外神之战
+  campaigns/warOfTheOuterGods/warOfTheOuterGods/
+
+疯狂迷宫
+  campaigns/theLabyrinthsOfLunacy/theLabyrinthsOfLunacy/
+
+时间阴谋
+  campaigns/machinationsThroughTime/machinationsThroughTime/
+
+安魂镇息
+  campaigns/laidToRest/laidToRest/
+
+惑人返场
+  campaigns/enthrallingEncore/enthrallingEncore/
+
+红潮涌起
+  campaigns/redTideRising/redTideRising/
+
+往昔遗物
+  campaigns/relicsOfThePast/relicsOfThePast/
+
+时运与愚行（上）
+  campaigns/fortuneAndFolly/fortuneAndFollyPartI/
+
+时运与愚行（下）
+  campaigns/fortuneAndFolly/fortuneAndFollyPartII/
+
+仲冬晚会
+  campaigns/theMidwinterGala/theMidwinterGala/
+
+致命电影
+  campaigns/filmFatale/filmFatale/

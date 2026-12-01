@@ -183,7 +183,7 @@ export function resolveElusive(state, enemy, enabled, deps) {
 
 export function resolveElusiveAfterAttack(state, enemy, entryOf, runtime, blanked, ignore = () => false) {
   if (!enemy || enemy.exhausted || !state.enemies.includes(enemy) || blanked(enemy)) return false
-  const printed = entryOf(enemy.originalCode || enemy.code)?.enemyRule?.elusive === true
+  const printed = enemy.elusive === true || entryOf(enemy.originalCode || enemy.code)?.enemyRule?.elusive === true
   if (!enemyHasAttackKeyword(state, enemy, 'elusive', printed, entryOf) || ignore()) return false
   const api = runtime()
   return resolveElusive(state, enemy, true, { blanked, choice: api.choose, move: api.moveEnemy,

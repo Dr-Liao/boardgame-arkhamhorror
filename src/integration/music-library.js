@@ -25,9 +25,20 @@ const previousDrownedCityChapters = {
   'theDrownedCity/theDoomOfArkhamPartI': ['eoteDespairAndTriumph', 'eoteDayOfChaos', 'eoteDarkeningDevelopments'],
   'theDrownedCity/theDoomOfArkhamPartII': ['tskGhostpocalypse6CrossingTheThreshold', 'tskNightmareMachine', 'tskTrepidation'],
 }
-const previousDrownedCityPlaylists = {
+const previousSeasonTwoChapters = {
+  'brethrenOfAsh/spreadingFlames': ['darkestChild', 'chasePulse', 'controlledChaos'],
+  'brethrenOfAsh/smokeAndMirrors': ['darkWalk', 'tskNightOnTheDocksSax', 'penumbra'],
+  'brethrenOfAsh/queenOfAsh': ['enterTheMaze', 'ritual', 'eoteBlackVortex'],
+  'childrenOfBlood/riverOfBlood': ['ticDarkFog', 'onTheGround', 'rightBehindYou'],
+  'childrenOfBlood/newHorizons': ['eoteShadowlands3Machine', 'tcuInnerSanctum', 'unseenHorrors'],
+  'childrenOfBlood/bloodMoney': ['danseMacabre', 'gatheringDarkness', 'thunderDreams'],
+}
+const previousDefaultPlaylists = {
   ...previousDrownedCityChapters,
   theDrownedCity: Object.values(previousDrownedCityChapters).flat(),
+  ...previousSeasonTwoChapters,
+  brethrenOfAsh: ['darkestChild', 'chasePulse', 'controlledChaos', 'darkWalk', 'tskNightOnTheDocksSax', 'penumbra', 'enterTheMaze', 'ritual', 'eoteBlackVortex'],
+  childrenOfBlood: ['ticDarkFog', 'onTheGround', 'rightBehindYou', 'eoteShadowlands3Machine', 'tcuInnerSanctum', 'unseenHorrors', 'danseMacabre', 'gatheringDarkness', 'thunderDreams'],
 }
 
 export function createMusicLibrary({ root = DEFAULT_ROOT } = {}) {
@@ -85,7 +96,7 @@ export function createMusicLibrary({ root = DEFAULT_ROOT } = {}) {
     if (!own(MUSIC_PLAYLISTS, id)) throw new RangeError('未知音乐歌单')
     const warnings = []
     const config = readConfig(warnings)
-    const previousTracks = previousDrownedCityPlaylists[id]
+    const previousTracks = previousDefaultPlaylists[id]
     const saved = config.playlists[id]
     const usesPreviousDefault = previousTracks && isDeepStrictEqual(saved, { tracks: previousTracks, includeCustom: true })
     const configured = own(config.playlists, id) && !usesPreviousDefault ? saved : defaults().playlists[id]

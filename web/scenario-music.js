@@ -123,6 +123,18 @@ const BASE_SCENARIO_MUSIC = Object.freeze({
     theDoomOfArkhamPartI: chapter('阿卡姆的毁灭 第一部分', '幽灵商店、暴雨、街区失守', ['tdcDisquiet', 'tdcDarkDance', 'eoteDayOfChaos']),
     theDoomOfArkhamPartII: chapter('阿卡姆的毁灭 第二部分', '克苏鲁降临、终局鏖战、尾声抉择', ['tdcUnlight', 'tdcColossus', 'eoteDespairAndTriumph']),
   }),
+  // 第二季 · 2026 核心盒战役《灰烬同袍会》（Brethren of Ash · 3 章）：6 首新曲 + 3 首旧曲（33.3%），9 个位置无重复。
+  brethrenOfAsh: Object.freeze({
+    spreadingFlames: chapter('烈火渐起', '米斯卡塔尼克校园、夜间火势蔓延、寻找阿米蒂奇博士', ['boaFirePrelude', 'boaConstance', 'controlledChaos']),
+    smokeAndMirrors: chapter('迷烟重重', '阿卡姆迷雾、六位市民疑踪、烈焰印记', ['boaNightOnTheDocksTrumpet', 'boaSpyGlass', 'darkWalk']),
+    queenOfAsh: chapter('灰烬女王', '阿卡姆下水道、水闸机关、灰烬女王俄洛寇斯', ['boaThePyre', 'boaFinalCount', 'enterTheMaze']),
+  }),
+  // 第二季 · 战役 13《血之子》（Children of Blood · 3 章）：6 首新曲 + 3 首旧曲（33.3%），9 个位置无重复。
+  childrenOfBlood: Object.freeze({
+    riverOfBlood: chapter('血河', '滨水区血案、昼夜交替、朱莉娅·斯特恩疑踪', ['cobScpX6xHopes', 'cobRedletter', 'ticDarkFog']),
+    newHorizons: chapter('新地平线', '工厂日夜轮转、幽暗洞窟、血疫源头', ['cobIndustrialCinematic', 'cobGiantWyrm', 'eoteShadowlands3Machine']),
+    bloodMoney: chapter('血钱', '威尔克斯庄园晚宴、血月异变、终局对决', ['cobGrandDarkWaltzAllegro', 'cobNerves', 'gatheringDarkness']),
+  }),
 })
 
 const returnChapters = (campaignId, overrides = {}) => Object.freeze(Object.fromEntries(
@@ -183,6 +195,16 @@ export const SIDE_STORY_MUSIC = Object.freeze({
   relicsOfThePast: Object.freeze({
     relicsOfThePast: chapter('往昔遗物', '密林探险、古墓机关、尘封遗物', ['magicForest', 'truthInTheStones', 'ancientRite']),
   }),
+  fortuneAndFolly: Object.freeze({
+    fortuneAndFollyPartI: chapter('时运与愚行（上）', '蒙特卡洛赌场、筹备踩点、隐秘试探', ['deadlyRoulette', 'iKnewAGuy', 'dancesAndDames']),
+    fortuneAndFollyPartII: chapter('时运与愚行（下）', '警铃大作、潜入金库、夺宝突围', ['chasePulse', 'ticHitman', 'eveningOfChaos']),
+  }),
+  theMidwinterGala: Object.freeze({
+    theMidwinterGala: chapter('仲冬晚会', '冬夜庄园、五方阵营、面具舞会与暗流', ['danseMacabre', 'fhvDuetMusette', 'tcuThisHouse']),
+  }),
+  filmFatale: Object.freeze({
+    filmFatale: chapter('致命电影', '好莱坞片场、三重布景、现实交错', ['tskNightOnTheDocksSax', 'eoteTheComplex', 'controlledChaos']),
+  }),
 })
 
 export const SCENARIO_MUSIC = Object.freeze({
@@ -196,6 +218,8 @@ export const SCENARIO_MUSIC = Object.freeze({
     whereDoomAwaits: { tracks: [...BASE_SCENARIO_MUSIC.theDunwichLegacy.whereDoomAwaits.tracks, 'ritual'] },
   }),
   returnToThePathToCarcosa: returnChapters('thePathToCarcosa'),
+  returnToTheForgottenAge: returnChapters('theForgottenAge'),
+  returnToTheCircleUndone: returnChapters('theCircleUndone'),
   ...SIDE_STORY_MUSIC,
 })
 

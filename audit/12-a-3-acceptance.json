@@ -3,7 +3,7 @@
   "unit": "12-a-3",
   "profile": {
     "id": "core2026-player-c-2026-11",
-    "scope": "2026 核心盒 12 段（12081–12120）40 条目录记录。24 张玩家卡通过，16 张 Brethren of Ash 战役卡缺少本地关卡实现。",
+    "scope": "2026 核心盒 12 段（12081–12120）40 条目录记录。",
     "basis": "独立复核（不采信既有账本）：卡面 → 本地读点 → 原语 → 交互 → 真实执行测试逐卡核对；证据为验收测试与既有回归的真实用例标题。近似与缺口逐条披露，未声称等价。",
     "houseRules": [
       "保留项目既有的自动奖励反应与协作请求规则",
@@ -17,15 +17,19 @@
   },
   "summary": {
     "total": 40,
-    "verified": 24,
-    "unverified": 16,
+    "verified": 40,
+    "unverified": 0,
     "unimplemented": 0,
-    "testsPassed": 36
+    "testsPassed": 57
   },
   "testFiles": [
     {
       "file": "games/arkhamhorror/tests/acceptance-12-a-shard3.test.mjs",
       "sha256": "d4a8de117a8bccc2c12b2ec664212367fa04b4806cff3ee7cfb3c5dc3ab6d3ba"
+    },
+    {
+      "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+      "sha256": "1b8b90323923ad9ca8ba84f1b5ef897e177c056b707d496b530f1795e64a1fa7"
     },
     {
       "file": "games/arkhamhorror/tests/starter-batch-3.test.mjs",
@@ -333,129 +337,193 @@
       "code": "12105",
       "name": "烈火渐起",
       "type": "scenario",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12105 烈火渐起的两档标记数值、石碑额外揭示和旧神失败阈值从技能检定结算"
+        }
+      ]
     },
     {
       "code": "12106",
       "name": "宵禁时分",
       "type": "agenda",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12106 密谋正面谈判选择旁人遣散，推进后按席位结算失败后果并保留遭遇牌区域守恒"
+        }
+      ]
     },
     {
       "code": "12107",
       "name": "火起",
       "type": "agenda",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12107 密谋正面谈判选择旁人遣散，推进后按席位结算失败后果并保留遭遇牌区域守恒"
+        }
+      ]
     },
     {
       "code": "12108",
       "name": "野火遍地",
       "type": "agenda",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12108 野火遍地仅在密谋放置毁灭时由领队抽火，翻面仅击败仍在游戏的调查员并记肉体创伤"
+        }
+      ]
     },
     {
       "code": "12109",
       "name": "有烟处……",
       "type": "act",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12109 12110 12111 12112 烈火渐起按真实回合与行动推进四幕，守恒移动火势、仆从和剧情支援"
+        }
+      ]
     },
     {
       "code": "12110",
       "name": "逃出宿舍",
       "type": "act",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12109 12110 12111 12112 烈火渐起按真实回合与行动推进四幕，守恒移动火势、仆从和剧情支援"
+        }
+      ]
     },
     {
       "code": "12111",
       "name": "寻找阿米蒂奇博士",
       "type": "act",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12109 12110 12111 12112 烈火渐起按真实回合与行动推进四幕，守恒移动火势、仆从和剧情支援"
+        }
+      ]
     },
     {
       "code": "12112",
       "name": "炽热辉煌",
       "type": "act",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12109 12110 12111 12112 烈火渐起按真实回合与行动推进四幕，守恒移动火势、仆从和剧情支援"
+        }
+      ]
     },
     {
       "code": "12113",
       "name": "朋友的房间",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12113 从连接地点引入指定敌人并实际交战，保留其他敌人且免借机攻击"
+        }
+      ]
     },
     {
       "code": "12114",
       "name": "*烈焰仆从",
       "type": "enemy",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12114 烈焰仆从按人数设置生命，猎手移动后优先交战敏捷最低的调查员并反击"
+        }
+      ]
     },
     {
       "code": "12115",
       "name": "*亨利·阿米蒂奇博士",
       "type": "asset",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12115 阿米蒂奇只能从获奖牌组打出，提升意志和智识，每轮仅首个行动免借机攻击"
+        }
+      ]
     },
     {
       "code": "12116",
       "name": "大学广场",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12116 大学广场仅两人以内的本人回合可零行动移动，跨席共享每轮一次限制"
+        }
+      ]
     },
     {
       "code": "12117",
       "name": "宿舍",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12117 宿舍行动各治愈一点伤害与恐惧，每位调查员每局限一次"
+        }
+      ]
     },
     {
       "code": "12118",
       "name": "科技馆",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12118 12119 12120 发现线索触发实际弃牌和每轮抽牌，图书馆双行动且各席每局限一次"
+        }
+      ]
     },
     {
       "code": "12119",
       "name": "沃伦天文台",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12118 12119 12120 发现线索触发实际弃牌和每轮抽牌，图书馆双行动且各席每局限一次"
+        }
+      ]
     },
     {
       "code": "12120",
       "name": "奥恩图书馆",
       "type": "location",
-      "status": "pending",
-      "dimension": "实现完整性",
-      "reason": "Brethren of Ash 对应关卡缺少本地实现，目前缺少可执行的章节结算证据。"
+      "status": "verified",
+      "evidence": [
+        {
+          "file": "games/arkhamhorror/tests/acceptance-12-a-flames.test.mjs",
+          "test": "12118 12119 12120 发现线索触发实际弃牌和每轮抽牌，图书馆双行动且各席每局限一次"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,214 @@
+{
+  "id": "fortuneAndFollyPartI",
+  "campaignId": "fortuneAndFolly",
+  "locales": {
+    "en": {
+      "intro": [
+        {
+          "id": "intro1",
+          "title": "Fortune and Folly, Part I",
+          "text": "MAN STRUCK BY LIGHTNING TWICE MINUTES AFTER WINNING BIG! This sensational headline first grabbed your attention, followed by more improbable tragedies centered on a Monte Carlo casino called Defis de la Roulette. The casino appeared unexpectedly and Monaco authorities remain tight-lipped about its owner. You travel there to investigate whether these events are coincidence or something far more sinister."
+        },
+        {
+          "id": "intro2",
+          "title": "A Secret Meeting with Isamara",
+          "text": "In the casino lounge, singer Isamara Ordonez quietly slips you the address of a nearby cafe. When you meet an hour later, she warns that a deadly cult called Fortune's Chosen runs the casino under its leader, Abarran Arrigorriagakoa. Deep inside the vault lies the Wellspring of Fortune, a relic that manipulates probability and luck. Isamara urges you to steal the Wellspring and get it far away from Abarran before its power triggers an unthinkable catastrophe."
+        },
+        {
+          "id": "intro3",
+          "title": "Preparing the Stakeout",
+          "text": "Several days later, you plan a stakeout before the Saturday night heist. You will not have time to accomplish everything, so choose your leads carefully: impersonate a high roller, lift an employee uniform, convince Isamara to join the crew, win enough money to bring out cash carts, locate a vent into the staff area, pickpocket Abarran's office keys, stash gear beneath the Casino Floor, and weaken the Wellspring of Fortune by playing games of chance."
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "Gather all cards from the Fortune and Folly encounter set. Set aside the Fortune's Chosen and Plan in Shambles encounter sets out of play."
+        },
+        {
+          "id": "agendaAndActDecks",
+          "text": "Build the agenda deck using only Agenda 1 (The House Always Watches) and the act deck using only Act 1 (Casing the Joint). Set aside the remaining agenda and act cards."
+        },
+        {
+          "id": "placeLocations",
+          "text": "Put Casino Floor, Casino Lounge, and High Roller's Table into play with their Calm Night sides faceup, along with Poker Table, Roulette Wheel, Baccarat Table, and Slot Machines. Set all 7 Restricted locations aside out of play."
+        },
+        {
+          "id": "startAndStakeout",
+          "text": "Place The Stakeout story card next to Casino Floor. Each investigator begins play at Casino Floor (Calm Night)."
+        },
+        {
+          "id": "charactersAndEnemies",
+          "text": "Put Isamara Ordonez (Lounge Singer, Inconspicuous) into play at Baccarat Table. Spawn Abarran Arrigorriagakoa (The Man with the Ruby Ring) at High Roller's Table. Spawn 1 copy of Casino Guard at Roulette Wheel and attach the If the Uniform Fits story card to it."
+        },
+        {
+          "id": "roles",
+          "text": "Each investigator chooses 1 Unpracticed Role story asset (The Face, The Muscle, The Thief, or The Grifter) and takes control of it. In a solo game, that investigator chooses 2 Role assets. Remove unchosen Role assets from the game."
+        },
+        {
+          "id": "wellspringAndSetAside",
+          "text": "Attach The Wellspring of Fortune (Stable side) to the act deck with 7 clues per investigator on it; treat its text box as blank during this scenario. Set aside the three Fortune's Disfavor story cards, Cash Cart, Deck of Possibilities, and Isamara Ordonez (The Torch Singer)."
+        },
+        {
+          "id": "alarmLevel",
+          "text": "Set each investigator's initial alarm level to 1, shuffle the encounter deck, and begin the stakeout."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "checkpoint",
+          "title": "Checkpoint",
+          "text": "This scenario is split into two parts connected by Checkpoint: The Plan. Investigators cannot spend experience or alter their decks between Part I and Part II; instead, all remembered tasks, alarm levels, roles, stashed assets, and remaining clues on The Wellspring of Fortune carry directly into Part II."
+        },
+        {
+          "id": "alarmLevel",
+          "title": "Alarm Level",
+          "text": "Alarm levels range from 1 to 10 and do not count toward the agenda's doom threshold. Each Casino enemy at the location of an investigator with an alarm level of 6 or higher loses the aloof keyword."
+        },
+        {
+          "id": "patrol",
+          "title": "Patrol",
+          "text": "During the enemy phase, each ready, unengaged enemy with patrol moves one location clockwise or counterclockwise around its hub (Public or Restricted). Enemies do not cross between hubs via patrol."
+        },
+        {
+          "id": "gameIconsAndMulligans",
+          "title": "Game Icons and Mulligans",
+          "text": "When instructed to check game icons, discard cards from the encounter deck and inspect their color (red or black), suit, and rank (4 through K, with J, Q, and K worth 10). If an ability allows a mulligan, you may set aside any discarded cards and replace them from the top of the deck before resolving."
+        },
+        {
+          "id": "theWellspringOfFortune",
+          "title": "The Wellspring of Fortune",
+          "text": "The Wellspring of Fortune is a key card whose text box is treated as blank for the duration of Fortune and Folly. Clues placed on it represent the magical wards you weaken by playing games of chance."
+        }
+      ],
+      "story": [
+        {
+          "id": "checkpointThePlan",
+          "title": "Checkpoint: The Plan",
+          "text": "With the stakeout complete, Saturday night approaches. Record every remembered stakeout task, each investigator's Role assets, alarm levels, stashed assets beneath Casino Floor, and remaining clues on The Wellspring of Fortune. If any investigator ended with 6 or more combined damage and horror, record that the investigators need time to rest. For each per-investigator clue on The Stakeout, choose to either reduce each investigator's alarm level by 1 or upgrade one controlled Role asset to its Practiced side."
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "If no resolution was reached because each investigator was defeated, proceed immediately to Resolution 1."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "You are forcefully escorted out of the casino after drawing too much attention, and your description will soon circulate among the staff. Each investigator who did not resign raises their alarm level by 2. Do not spend experience or alter decks; proceed to Checkpoint: The Plan."
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "You slip out of the casino without drawing undue suspicion, hoping what you uncovered tonight will be enough for the real heist. Do not spend experience or alter decks; proceed to Checkpoint: The Plan."
+        }
+      ]
+    },
+    "zh": {
+      "intro": [
+        {
+          "id": "intro1",
+          "title": "时运与愚行（第一部分）",
+          "text": "「男子赢得大奖数分钟后连遭两次雷击！」这则耸动的新闻标题最先引起你们的注意，随后更多离奇惨剧接连指向蒙特卡洛一家名为「轮盘之惑」的赌场。这家赌场凭空出现，摩纳哥当局对其幕后老板讳莫如深。你们决定亲自前往查明这究竟是巧合，还是某种更阴险的力量在作祟。"
+        },
+        {
+          "id": "intro2",
+          "title": "与伊萨玛拉的秘密会面",
+          "text": "在赌场交谊厅中，驻唱歌姬伊萨玛拉·奥多涅斯不动声色地递来附近咖啡馆的地址。一小时后，她在会面时透露：真正掌控赌场的是一支名为「时运选民」的致命教团，首领正是赌场老板阿巴兰·阿里戈里亚加。金库深处藏着能操纵概率与运气的神秘遗物「时运泉源」。她恳请你们在它酿成更大灾难前将其盗走。"
+        },
+        {
+          "id": "intro3",
+          "title": "筹备踩点方案",
+          "text": "数日后，你们开始规划周六正式劫案前的踩点行动。一晚的时间不足以完成所有准备，你们必须权衡优先级：冒充豪客、弄到员工制服、说服伊萨玛拉入伙、在赌桌赢空庄家引出现金推车、找到通往后勤禁区的通风管道、摸走阿巴兰的办公室钥匙、在赌场大厅下方藏匿装备，并通过参与赌局削弱时运泉源的防护。"
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "收集《时运与愚行》主遭遇组的全部卡牌；将《时运选民》与《计划泡汤》两个遭遇组放到一边（场外）。"
+        },
+        {
+          "id": "agendaAndActDecks",
+          "text": "仅用议程 1（警觉的庄家）组成议程牌库，仅用幕 1（编织计划）组成幕牌库；将其余议程与幕牌放到一边。"
+        },
+        {
+          "id": "placeLocations",
+          "text": "将赌场大厅、赌场交谊厅、高注赌桌（平静之夜面朝上）以及扑克赌桌、轮盘赌桌、百家乐、拉霸机共 7 张公共区地点放入场；将全部 7 张员工禁区地点放到一边。"
+        },
+        {
+          "id": "startAndStakeout",
+          "text": "将「事前准备」故事卡置于赌场大厅旁。每位调查员从赌场大厅（平静之夜）开始游戏。"
+        },
+        {
+          "id": "charactersAndEnemies",
+          "text": "将伊萨玛拉·奥多涅斯（交谊厅歌姬，隐秘面）置于百家乐；将阿巴兰·阿里戈里亚加（戴红宝石戒指的男子面）生成在高注赌桌；在轮盘赌桌生成 1 名赌场警卫并附属「制服合身的话……」故事卡。"
+        },
+        {
+          "id": "roles",
+          "text": "每位调查员选择 1 张生疏面角色故事支援（万人迷、打手、神偷或老千）并控制之；若为单人游戏，该调查员改为选择 2 张角色卡。未被选择的角色卡移出游戏。"
+        },
+        {
+          "id": "wellspringAndSetAside",
+          "text": "将「时运泉源」（稳定面朝上）附属在幕牌库旁并放置每名调查员 7 个线索；本支线期间视其文本框为空白。将 3 张「时运不济」故事卡、现金推车、命运牌库以及伊萨玛拉·奥多涅斯（火红歌姬）放到一边。"
+        },
+        {
+          "id": "alarmLevel",
+          "text": "将每位调查员的初始警戒等级设为 1，洗混遭遇牌库，正式开始踩点。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "checkpoint",
+          "title": "检查点",
+          "text": "本剧本分为两部分，中间通过「检查点：计划」衔接。在第一部分与第二部分之间不能花费经验值或修改牌组；已完成的筹备任务、警戒等级、角色分工、藏匿于赌场大厅的支援以及时运泉源上的剩余线索都会直接继承到第二部分。"
+        },
+        {
+          "id": "alarmLevel",
+          "title": "警戒等级",
+          "text": "警戒等级范围为 1 至 10，不计入议程毁灭阈值。只要调查员的警戒等级达到 6 或更高，其所在地点的所有赌场敌人就会失去冷漠关键字。"
+        },
+        {
+          "id": "patrol",
+          "title": "巡逻",
+          "text": "在敌人阶段，每个未横置且未交战的巡逻敌人会沿所属区块（公共区或禁区）顺时针或逆时针移动一格。敌人不会经由常规巡逻跨越两个区块。"
+        },
+        {
+          "id": "gameIconsAndMulligans",
+          "title": "游戏图标与重抽",
+          "text": "当效果指示检查游戏图标时，从遭遇牌库顶弃牌并核对颜色（红或黑）、花色与点数（4 至 K，其中 J、Q、K 均计为 10 点）。若赌桌效果允许重抽，可将任意已翻出的牌先放一边，再从牌库顶补弃等量卡牌替换后再行结算。"
+        },
+        {
+          "id": "theWellspringOfFortune",
+          "title": "时运泉源",
+          "text": "时运泉源是一张密钥卡，在《时运与愚行》进行期间视其文本框为空白。其上的线索代表保护遗物的概率结界，参与赌局即可逐步削减。"
+        }
+      ],
+      "story": [
+        {
+          "id": "checkpointThePlan",
+          "title": "检查点：计划",
+          "text": "踩点告一段落，周六的正式劫案迫在眉睫。在战役日志中记录所有记住的筹备任务、每位调查员控制的角色卡、警戒等级、藏匿在赌场大厅下方的支援以及时运泉源上的剩余线索。若任意调查员累计伤害与恐惧之和达到 6 点或以上，记录「调查员需要时间休整」。事前准备故事卡上每有 1 份按人数计的线索，团队可选择将全员警戒等级降低 1 级，或将一张角色卡翻至老练面。"
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "无结局",
+          "text": "若所有调查员均被击败而未达成结局，直接按结局 1 结算。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "你们因引人注目而被保安强行请出赌场，你们的长相很快就会在员工之间传开，这无疑会让正式劫案更加棘手。每位未撤退的调查员警戒等级提高 2 级。第一部分与第二部分之间不能花费经验或修改牌组，直接进入「检查点：计划」。"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "你们在未引起保安额外怀疑的前提下顺利离场，祈祷今晚收集的情报与布置足以撑过真正的劫案。第一部分与第二部分之间不能花费经验或修改牌组，直接进入「检查点：计划」。"
+        }
+      ]
+    }
+  }
+}

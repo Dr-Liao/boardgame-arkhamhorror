@@ -25,7 +25,7 @@
   "testFiles": [
     {
       "file": "games/arkhamhorror/tests/acceptance-12-a-shard1.test.mjs",
-      "sha256": "859affbb6d264238a33bdc5db6f9910786401c699e403a47470fc2c078fffc97"
+      "sha256": "ec0f4e0ad9d80f04347071b2420240c74c3fd3fee1d5553c9d87bbdc5685e740"
     },
     {
       "file": "games/arkhamhorror/tests/starter-batch-3.test.mjs",
@@ -521,7 +521,7 @@
         },
         {
           "file": "games/arkhamhorror/tests/acceptance-12-a-shard1.test.mjs",
-          "test": "TDC 12040 神秘魔典：4 秘密；横置花 1/2 秘密查找牌库顶 3/6 张抽 1（弱点也抽，已披露近似）"
+          "test": "TDC 12040 神秘魔典：本人回合横置并花秘密，从指定深度抽一张普通牌及全部弱点"
         }
       ]
     }

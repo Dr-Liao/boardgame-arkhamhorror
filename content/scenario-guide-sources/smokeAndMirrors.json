@@ -1,0 +1,210 @@
+{
+  "id": "smokeAndMirrors",
+  "campaignId": "brethrenOfAsh",
+  "locales": {
+    "en": {
+      "intro": [
+        {
+          "id": "intro",
+          "title": "Scenario II: Smoke and Mirrors",
+          "text": "You follow Dr. Armitage back to his apartment. A veil of black smoke obscures the moon and stars as a warm breeze carries ash and embers through the familiar city streets. Armitage reveals that several students vanished after attending secret meetings held by an organization calling itself the \"Brethren of Ash.\" Before vanishing, your friend left a list of citizens who attended and warned of another gathering tonight. You resolve to interrogate the list of suspects before meeting at Velma's Diner in Easttown before midnight. Add 2 cultist tokens to the chaos bag for the remainder of the campaign."
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "Gather all cards from the following encounter sets: Smoke and Mirrors, Arcane Lock, Arkham, Bad Weather, Dead Ends, Flying Terrors, Gangs of Arkham, People of Arkham, and Whippoorwills."
+        },
+        {
+          "id": "placeLocations",
+          "text": "Choose one of the two Downtown locations and one of the two Uptown locations at random and put them into play, removing the unused versions from the game. Put Northside, Easttown, Merchant District, Waterfront District, Southside, and French Hill into play."
+        },
+        {
+          "id": "setOutOfPlay",
+          "text": "Gather all 6 cards in the People of Arkham encounter set. Set one aside facedown at random without looking at it. Shuffle the remaining 5 cards together with the Servant of Flame enemy and place 1 card facedown beneath Northside, Downtown, Southside, French Hill, Uptown, and Waterfront District."
+        },
+        {
+          "id": "checkCampaignLog",
+          "text": "Check the campaign log: if Miskatonic University burned, put Miskatonic University (In Flames) into play; if the investigators saved Miskatonic University, put Miskatonic University (Quiet Campus) into play and place 1 doom on the agenda. Each investigator begins play at Miskatonic University. Place 1 doom on the agenda per investigator."
+        },
+        {
+          "id": "armitageAndMarks",
+          "text": "If an investigator is the bearer of Dr. Henry Armitage, search their deck for him and put him into play under their control; he does not take up an ally slot during this scenario. Set all 4 copies of the Mark of Elokoss weakness aside, out of play. Shuffle the remaining encounter cards to create the encounter deck."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "codex",
+          "title": "The Codex and Interrogations",
+          "text": "Each of the six Arkham suspects has a numbered Codex entry (1 through 6). Investigators may either defeat suspects in combat (sending them to the victory display) or trigger their Codex entries to place leads on them until reaching 1 lead per investigator, placing them beneath the act."
+        },
+        {
+          "id": "elusiveAlertAloof",
+          "title": "Alert, Aloof, and Elusive",
+          "text": "Alert enemies attack if you fail to evade them while ready. Aloof enemies do not automatically engage investigators and must be engaged before attacking or evading. Ready Elusive enemies disengage, move to a connecting location without investigators if able, and exhaust after attacking or being attacked."
+        },
+        {
+          "id": "markOfElokoss",
+          "title": "Mark of Elokoss",
+          "text": "When Agenda 1 advances, each investigator draws a set-aside Mark of Elokoss into their threat area and adds it to their deck. At the end of their turn, the bearer takes 1 damage (assigned to an asset if able), and may spend 2 actions to discard it."
+        }
+      ],
+      "story": [
+        {
+          "id": "codex1",
+          "title": "Codex 1: David Renfield",
+          "text": "Mr. Renfield flees at the mention of the Brethren of Ash. Move him to a connecting location (empty if able) and place 1 lead on him. Once he has 1 lead per investigator, he admits the Brethren worship an ancient fire devil named Elokoss and is placed beneath the act."
+        },
+        {
+          "id": "codex2",
+          "title": "Codex 2: Cornelia Akely",
+          "text": "Ms. Akely hardens at the mention of the Brethren. Heal 1 horror and place 1 lead on her. Once she has 1 lead per investigator, she reveals her three missing coworkers attended the meetings preaching a \"glorious rebirth\" and is placed beneath the act."
+        },
+        {
+          "id": "codex3",
+          "title": "Codex 3: Naomi O'Bannion",
+          "text": "Naomi offers to handle trouble for a price. You may automatically defeat a non-Humanoid enemy at any location and place 1 lead on her. Once she has 1 lead per investigator, she reports strange hypnotized cultists snooping around her gin joints and is placed beneath the act."
+        },
+        {
+          "id": "codex4",
+          "title": "Codex 4: Sgt. Earl Monroe",
+          "text": "Monroe brandishes his nightstick when pressed. Heal 1 damage and place 1 lead on him. Once he has 1 lead per investigator, he confesses the cult bribed him after a dockside gathering of hypnotized followers and is placed beneath the act."
+        },
+        {
+          "id": "codex5",
+          "title": "Codex 5: Abigail Foreman",
+          "text": "Abigail is buried in research over her missing roommate. Draw 1 card and place 1 lead on her. Once she has 1 lead per investigator, she shows you an Akkadian book depicting fiery sacrifices and a birch tree with flowering eyes, and is placed beneath the act."
+        },
+        {
+          "id": "codex6",
+          "title": "Codex 6: Margaret Liu",
+          "text": "The lounge singer is engrossed in her set. Look at the top card of the encounter deck (you may discard it) and place 1 lead on her. Once she has 1 lead per investigator, she sketches the hooded figures' hand-and-eye sigil on a napkin and is placed beneath the act."
+        },
+        {
+          "id": "codexPhi",
+          "title": "Codex Phi: Servant of Flame",
+          "text": "Your masked nemesis lies incapacitated at your feet. Choose one: add the Servant of Flame to the victory display and each investigator draws 3 cards, or place the Servant of Flame beneath the act for questioning and each investigator gains 1 clue."
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "If no resolution was reached (each investigator resigned or was defeated): On the cab ride to Velma's Diner, you review your scattered leads. Reveal the set-aside People of Arkham enemy and record that this suspect is the harbinger of Elokoss. Shuffle that harbinger facedown with each remaining Elite enemy in play or beneath a location and draw one at random: if the harbinger is drawn, record that the investigators discovered the cult's whereabouts; otherwise, record that the investigators failed in their search. If the Servant of Flame is in the victory display, record that the investigators killed the Servant of Flame. Earn victory X experience plus 1 bonus experience per enemy beneath the act. If the Servant of Flame was beneath the act, proceed to Resolution 2; otherwise proceed to Scenario III: Queen of Ash."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "You hail a cab bound for Easttown and reflect on all you have uncovered. Despite their secrecy, you have sussed out the true culprit. Record that the investigators discovered the cult's whereabouts, and reveal the set-aside People of Arkham enemy to record that suspect as the harbinger of Elokoss. If the Servant of Flame is in the victory display, record that the investigators killed the Servant of Flame. If there are 6 Elite enemies beneath the act, record that the investigators scoured Arkham for answers. If there are 6 Elite enemies in the victory display, record that the investigators stirred up trouble. Earn victory X experience plus 1 bonus experience per enemy beneath the act. If the Servant of Flame was beneath the act, proceed to Resolution 2; otherwise proceed to Scenario III: Queen of Ash."
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "On your way to meet Dr. Armitage, you ask the cab to swing by the secure location where you kept your unconscious nemesis. The smell of smoke greets you and the floors are black with soot. The handcuffs were smashed rather than melted—someone helped the servant escape. In your campaign log, record that the Servant of Flame escaped. Each investigator earns 1 bonus experience. Proceed to Scenario III: Queen of Ash."
+        }
+      ]
+    },
+    "zh": {
+      "intro": [
+        {
+          "id": "intro",
+          "title": "冒险 II：迷烟重重",
+          "text": "你跟着阿米蒂奇博士回到了他的公寓。黑烟笼罩了星月，烘热的风吹着灰烬掠过阿卡姆熟悉的街道。阿米蒂奇告诉你，近几周已有多名学生在参加名为「灰烬同袍会」的神秘集会后失踪；你的朋友在失踪前留下了一份参与者名单，并警告今晚将举行全体信徒齐聚的集会。你们决心在午夜前盘问名单上的嫌疑人，并于东城区的维尔玛小餐馆碰头。往混乱袋永久加入 2 个异教徒标记。"
+        }
+      ],
+      "setup": [
+        {
+          "id": "gatherSets",
+          "text": "收齐以下遭遇组的所有卡牌：迷烟重重、奥术锁、阿卡姆、坏天气、死路、飞天恐怖、阿卡姆帮派、阿卡姆居民、夜鹰。"
+        },
+        {
+          "id": "placeLocations",
+          "text": "在两张「商业区」地点和两张「住宅区」地点中各随机选择一张放置入场，将未使用的另一版本从游戏中移除。将北区、东城区、商人区、滨水区、南区、法兰西山放置入场。"
+        },
+        {
+          "id": "setOutOfPlay",
+          "text": "收齐「阿卡姆居民」遭遇组的全部 6 张卡牌，随机挑选 1 张面朝下放在场外且不要查看。将剩余 5 张与「烈焰仆从」敌人混洗后，在北区、商业区、南区、法兰西山、住宅区与滨水区底下各面朝下分发 1 张。"
+        },
+        {
+          "id": "checkCampaignLog",
+          "text": "检查剧本日志：如果「米斯卡塔尼克大学化为火海」，将「米斯卡塔尼克大学（一片火海）」放置入场；如果「调查员拯救了米斯卡塔尼克大学」，将「米斯卡塔尼克大学（宁静校园）」放置入场并在密谋上放置 1 个毁灭标记。每位调查员从米斯卡塔尼克大学开局，并按调查员人数在密谋上放置等量毁灭标记。"
+        },
+        {
+          "id": "armitageAndMarks",
+          "text": "若某名调查员持有「亨利·阿米蒂奇博士」剧情支援，从其牌库中搜寻并将其放置入场（本关不占盟友槽）。将 4 张「俄洛寇斯印记」弱点放在场外。将剩余遭遇牌洗混构成遭遇牌库。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "codex",
+          "title": "抄本与盘问嫌疑人",
+          "text": "六位阿卡姆市民分别对应编号 1 至 6 的抄本条目。调查员既可以用武力击败他们送入胜利区，也可以借由各自的抄本能力累积迹象，达到每位调查员 1 个迹象后即成功盘问并将其置于场景底下。"
+        },
+        {
+          "id": "elusiveAlertAloof",
+          "title": "警戒、冷漠与逃逸",
+          "text": "警戒敌人在你躲避失败且其处于重整状态时会发动攻击。冷漠敌人不会自动交战，必须先交战才能攻击或躲避。重整状态的逃逸敌人在攻击或被攻击结算后，会立刻解除交战、移至无调查员的连接地点并横置。"
+        },
+        {
+          "id": "markOfElokoss",
+          "title": "俄洛寇斯印记",
+          "text": "密谋 1 推进时，每位调查员抽取 1 张场外的「俄洛寇斯印记」置于威胁区域并加入牌组。持有者在回合结束时受到 1 点伤害（如可能须分配给支援），可花费 2 个行动将其弃置。"
+        }
+      ],
+      "story": [
+        {
+          "id": "codex1",
+          "title": "抄本 1：大卫·伦费尔德",
+          "text": "一提到灰烬同袍会，伦费尔德便逃往相邻街道。将其移至连接地点（优先无调查员地点）并放置 1 个迹象；集齐所需迹象后，他透露教派崇拜远古火焰恶魔「俄洛寇斯」，并将其置于场景底下。"
+        },
+        {
+          "id": "codex2",
+          "title": "抄本 2：柯妮丽娅·阿克里",
+          "text": "听到灰烬同袍会后阿克里神情冷峻。治愈 1 点恐惧并在她身上放置 1 个迹象；集齐所需迹象后，她坦白自己三名失踪的同事曾参加宣扬「辉煌重生」的集会，并将其置于场景底下。"
+        },
+        {
+          "id": "codex3",
+          "title": "抄本 3：内奥米·欧巴尼恩",
+          "text": "内奥米只对实打实的报酬感兴趣。你可自动击败任意地点一名非类人敌人并在她身上放置 1 个迹象；集齐所需迹象后，她提起几名神情恍惚的异教徒曾在酒吧外窥探，并将其置于场景底下。"
+        },
+        {
+          "id": "codex4",
+          "title": "抄本 4：厄尔·门罗警司",
+          "text": "警司听到教派之名便挥起警棍。治愈 1 点伤害并在他身上放置 1 个迹象；集齐所需迹象后，他羞愧地承认教派收买自己隐瞒码头集会与失踪案，并将其置于场景底下。"
+        },
+        {
+          "id": "codex5",
+          "title": "抄本 5：阿比盖尔·福尔曼",
+          "text": "年轻的图书馆员正埋头追查室友失踪的真相。抽取 1 张牌并在她身上放置 1 个迹象；集齐所需迹象后，她展示了一本绘有长满眼睛的桦树与火祭仪式的阿卡德语古籍，并将其置于场景底下。"
+        },
+        {
+          "id": "codex6",
+          "title": "抄本 6：柳玛丽",
+          "text": "酒吧驻唱全神贯注于舞台演出。查看遭遇牌库顶牌（可弃置）并在她身上放置 1 个迹象；集齐所需迹象后，她在餐巾纸上画出了兜帽人长袍上「手掌嵌眼」的诡异符记，并将其置于场景底下。"
+        },
+        {
+          "id": "codexPhi",
+          "title": "抄本 Φ：烈焰仆从",
+          "text": "戴面具的宿敌倒在脚边不省人事。调查员选择一项：将「烈焰仆从」加入胜利区且每位调查员抽 3 张牌；或将「烈焰仆从」置于场景底下留待审问且每位调查员获得 1 个线索。"
+        }
+      ],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "text": "若未达成结局（每位调查员均撤退或被击败）：在回维尔玛小餐馆的车上，你整理着零散却不够确凿的线索。揭示游戏开始时放在场外的「阿卡姆居民」敌人，在剧本日志中记录该嫌疑人是俄洛寇斯的使者。收集仍在场或位于地点底下的所有精英敌人，与使者面朝下混洗并随机抽取 1 张：若抽到使者，记录「调查员发现了教派的藏身之处」；否则记录「调查员搜查失败」。若烈焰仆从在胜利区，记录「调查员杀死了烈焰仆从」。每位调查员获得胜利区经验值外加场景底下每名敌人各 1 点额外经验值。若烈焰仆从位于场景底下，跳至结局 2；否则进入冒险 III：灰烬女王。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "你叫了辆车往东城区驶去，回味着查明的一切真相。尽管异教徒极力掩饰身份，你们仍把幕后真凶揪了出来。在剧本日志中记录「调查员发现了教派的藏身之处」，并揭示放在场外的「阿卡姆居民」敌人，记录该嫌疑人是俄洛寇斯的使者。若烈焰仆从在胜利区，记录「调查员杀死了烈焰仆从」；若场景底下有 6 名精英敌人，记录「调查员搜遍了阿卡姆寻找答案」；若胜利区有 6 名精英敌人，记录「调查员捅了篓子」。每位调查员获得胜利区经验值外加场景底下每名敌人各 1 点额外经验值。若烈焰仆从位于场景底下，进入结局 2；否则进入冒险 III：灰烬女王。"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "在去见阿米蒂奇博士的路上，你让出租车顺道绕去关押昏迷宿敌的安全屋。推门而入时扑面而来的是刺鼻的烟味，地板漆黑满是煤灰。尽管你们严加看守，那名诡异的追兵还是脱身逃走了——锁住他们的手铐并非被火焰融化，而是被外力硬生生砸断的，显然有人出手相助。在剧本日志中记录「烈焰仆从逃离」。每位调查员获得 1 点额外经验值。继续进入冒险 III：灰烬女王。"
+        }
+      ]
+    }
+  }
+}

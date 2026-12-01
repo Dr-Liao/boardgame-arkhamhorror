@@ -182,6 +182,7 @@ export function createTableDecisions(deps) {
       const built = buildDeckFromList(ALL_INVESTIGATORS[inv.code], move.codes,
         { seat, seed: 1, xpBudget: campaignOpeningExperience(state.campaign), deferBasicWeakness: !state._legacyStartingDeckRules, investigatorBuild: inv.investigatorBuild,
           cardCopyLimit: code => customizationEffect(state, seat, code, 'deckLimit'),
+          creationRewards: state.setup?.creationRewards?.[state.laneRuntime?.roomSeats?.[seat] ?? seat],
           playerPool: availablePlayerPool(state), basicWeaknessPool: basicWeaknessPool(state, inv.code) })
       return built.errors?.length ? `自定义卡组无效：${built.errors.join('；')}` : null
     }

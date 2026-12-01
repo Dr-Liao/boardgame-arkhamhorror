@@ -256,6 +256,8 @@ function lookAt(state, seat, rawOptions, events) {
       if (options.filter.canCommit && !abilityApi(state, events).canCommitCard(zone.owner?.seat ?? seat, code)) return false
       if (options.filter.type && def.type !== options.filter.type) return false
       if (options.filter.trait && !(def.traits || []).some(trait => String(trait).toLowerCase() === String(options.filter.trait).toLowerCase())) return false
+      if (options.filter.traitsAny && !(def.traits || []).some(trait =>
+        options.filter.traitsAny.some(wanted => trait.toLowerCase() === wanted.toLowerCase()))) return false
       if (options.filter.usesType) {
         const usesType = registeredEntry(code)?.usesType
         if (!usesType || String(usesType).toLowerCase() !== String(options.filter.usesType).toLowerCase()) return false
@@ -480,7 +482,8 @@ function searchDeck(state, seat, rawOptions, events) {
     const def = cardDef(code)
     if (!def) return false
     if (options.playFound && (!['asset', 'event'].includes(def.type) || isWeaknessCard(def)
-      || playCost(state, inv, def) > availablePlayResources(state, inv, def) || deps.canPlaySearchedCard?.(state,inv,def) === false)) return false
+      || (!options.free && playCost(state, inv, def) > availablePlayResources(state, inv, def))
+      || deps.canPlaySearchedCard?.(state, inv, def, options) === false)) return false
     if (options.type && def.type !== options.type) return false
     if (options.trait && !(def.traits || []).some(trait => String(trait).toLowerCase() === String(options.trait).toLowerCase())) return false
     if (options.traitsAny && !(def.traits || []).some(trait => options.traitsAny.some(wanted=>trait.toLowerCase()===wanted.toLowerCase()))) return false

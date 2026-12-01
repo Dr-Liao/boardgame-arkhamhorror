@@ -1,0 +1,179 @@
+{
+  "id": "riverOfBlood",
+  "campaignId": "childrenOfBlood",
+  "note": "第一章：血河（黎明/黄昏双面地点、血印记、朱莉娅·斯特恩三形态与巢穴追踪）",
+  "locales": {
+    "en": {
+      "intro": [
+        {
+          "id": "prologue",
+          "title": "Prologue: A Powerful Hunger",
+          "text": "The cold autumn wind blows through the streets of Arkham beneath a full moon. Grim paranoia has gripped the Waterfront District in the wake of a series of murders and disappearances. Alongside Detective Reynolds of the Arkham PD, you have been summoned by Christopher Stern to his home on Water Street. With painful effort he recounts how his wife, Julia, an employee at the New Horizons meat packing facility, grew distant and was found three nights ago crouched over a neighbor's corpse in the back alley, drinking the man's blood before vanishing into the night."
+        },
+        {
+          "id": "intro",
+          "title": "Scenario I: River of Blood",
+          "text": "“Whatever you have to do to stop her, to stop that thing,” Christopher says to you as you prepare to set out in search of Julia. “Just do it.” You spend the night searching frantically through the Waterfront District, but are unable to locate anything conclusive. You retire for a restless night, and hope to have better luck in the morning."
+        }
+      ],
+      "setup": [
+        {
+          "id": "setup",
+          "title": "Setup",
+          "children": [
+            {
+              "id": "gatherSets",
+              "text": "Gather all cards from the following encounter sets: River of Blood, Blood Blight, Blood Moon, Children of Blood, Hunted, Infected, Misinformation, Dead Ends, and Flying Terrors. On Easy or Standard difficulty, gather Preyed Upon and Vermin. On Hard or Expert difficulty, gather Agents of Zburamoarte and Mongrels instead. With 3 or 4 investigators, also gather Afflicted."
+            },
+            {
+              "id": "placeLocations",
+              "text": "On Easy or Standard difficulty, put each Dawn location into play and remove each Dusk location from the game. On Hard or Expert difficulty, put each Dusk location into play and remove each Dawn location from the game. Each investigator begins play at Water Street."
+            },
+            {
+              "id": "civilians",
+              "text": "Spawn 1 Waterfront Civilian enemy at Main Street. If there are 3 or 4 investigators in the game, also spawn 1 Waterfront Civilian enemy at Garrison Street."
+            },
+            {
+              "id": "juliaStern",
+              "text": "Set aside Julia Stern (On the Run on Easy, Stalking the Streets on Standard, or Preying Upon Arkham on Hard/Expert) and remove the other copies from the game."
+            },
+            {
+              "id": "setAside",
+              "text": "Set aside the remaining Waterfront Civilians, Night Feeders (or Spawns of Zburamoarte on Hard/Expert), the Infected encounter set, Detective Reynolds, and Fang of Zburamoarte. Place the Blood Token reference story card beside the scenario card."
+            },
+            {
+              "id": "lairs",
+              "text": "Shuffle the top 2 cards of the encounter deck together with the set-aside Julia Stern enemy and place 1 card facedown beneath each Lair location at random."
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "bloodTokens",
+          "title": "Blood Tokens",
+          "text": "The first blood token revealed during a skill test is -1 and reveals another token; if the skill test fails, seal 1 blood token revealed during the test on the performing investigator (maximum 3 per investigator, 12 total in the campaign). Each additional blood token revealed in the same test is -1 and reveals another token."
+        },
+        {
+          "id": "predator",
+          "title": "Predator",
+          "text": "During the enemy phase, after hunter enemies move and before enemies attack, each ready unengaged enemy with Predator deals 1 damage to a non-Elite enemy at its location with a lower fight value (choosing the lowest remaining health)."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "If no resolution was reached (each investigator was defeated): It soon becomes clear that more creatures stalk the night than Julia Stern alone. You awaken to the burning yellow light of dawn and regroup with Detective Reynolds. Record that the investigators failed to stop Julia Stern, add 1 blood token to the chaos bag, each investigator adds The Blood Blight weakness to their deck, each investigator earns victory XP plus 3 bonus experience, and skip to Resolution 4."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "After a grueling conflict, you subdue Julia Stern and knock her unconscious rather than taking her life, hoping she can still be saved—only to return and find she has vanished into the shadows. Record that the investigators spared Julia Stern. Each investigator earns victory XP, and the group may spend 2 per investigator total experience to remove 1 blood token from the chaos bag. Skip to Resolution 4."
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "At long last your hunt ends. Ending Julia's life is a grim necessity to keep the Waterfront District safe. Record that the investigators killed Julia Stern, remove 1 blood token from the chaos bag for the remainder of the campaign, each investigator earns victory XP, and skip to Resolution 4."
+        },
+        {
+          "id": "resolution3",
+          "title": "Resolution 3",
+          "text": "The hunt through the night is arduous, yet Julia proves too swift and cunning. By the third morning you realize you must trace the blight back to its source. Record that the investigators failed to stop Julia Stern, each investigator earns victory XP plus 2 bonus experience, and proceed to Resolution 4."
+        },
+        {
+          "id": "resolution4",
+          "title": "Resolution 4",
+          "text": "Back at Detective Reynolds's office, every lead points toward the New Horizons meat packing facility where Julia worked and where robed figures have been sighted at night. Choose an investigator to add Detective Reynolds to their deck. If the investigators found a sacrificial dagger, choose an investigator to add Fang of Zburamoarte to their deck. Each investigator who ended the scenario with 3 sealed blood tokens adds The Blood Blight weakness if they do not already bear it. Release all sealed blood tokens and proceed to Scenario II: New Horizons."
+        }
+      ]
+    },
+    "zh": {
+      "intro": [
+        {
+          "id": "prologue",
+          "title": "序幕：强烈的饥渴",
+          "text": "深秋寒风吹过满月笼罩下的阿卡姆鹅卵石街道，一连串离奇命案与失踪事件让滨水区陷入阴郁恐慌。你与阿卡姆警局的雷诺兹侦探受克里斯托弗·斯特恩之邀来到水街。他强忍悲痛讲述了妻子朱莉娅的异变——她在新地平线肉类加工厂加班日益频繁，性格日渐疏离，三夜前竟被他撞见在后巷伏于邻居尸体旁贪婪吮吸鲜血，随后以非人迅捷的速度消失在夜色中。"
+        },
+        {
+          "id": "intro",
+          "title": "第一章：血河",
+          "text": "“无论你必须用什么手段去阻止她——阻止那个怪物，”克里斯托弗在你动身追查朱莉娅前嘱咐道，“请务必做到。”你在滨水区焦急搜寻了整整一夜却毫无确凿收获，只能带着不安迎来清晨，期盼天亮后能找到突破口。"
+        }
+      ],
+      "setup": [
+        {
+          "id": "setup",
+          "title": "布置步骤",
+          "children": [
+            {
+              "id": "gatherSets",
+              "text": "收集以下遭遇组的全部卡牌：血河、血疫蔓延、血月、血之子、猎物、感染、误导情报与核心包对应遭遇组。简单/标准难度另行收集沦为猎物与血疫鼠群；困难/专家难度改为收集兹布拉莫尔特的爪牙与狂犬。若为 3 至 4 名调查员，额外收集受难者遭遇组。"
+            },
+            {
+              "id": "placeLocations",
+              "text": "简单/标准难度将全部黎明地点放置入场，移出全部黄昏地点；困难/专家难度将全部黄昏地点放置入场，移出全部黎明地点。每位调查员从水街开始游戏。"
+            },
+            {
+              "id": "civilians",
+              "text": "在主街生成 1 名滨水区平民敌人。若场上有 3 至 4 名调查员，另在驻军街生成 1 名滨水区平民敌人。"
+            },
+            {
+              "id": "juliaStern",
+              "text": "按难度将对应形态的朱莉娅·斯特恩放到一边（简单为仓皇逃窜、标准为潜行街巷、困难/专家为猎杀阿卡姆），将其余版本移出游戏。"
+            },
+            {
+              "id": "setAside",
+              "text": "将其余滨水区平民、暗夜食血者（困难/专家改为兹布拉莫尔特之裔）、感染遭遇组、雷诺兹侦探与兹布拉莫尔特之牙剧情资产放到一边。将血印记参考故事卡置于剧本参考卡旁。"
+            },
+            {
+              "id": "lairs",
+              "text": "将遭遇牌库顶 2 张牌与放一边的朱莉娅·斯特恩洗混，随机面朝下各放置 1 张在三座巢穴地点下方。"
+            }
+          ]
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "bloodTokens",
+          "title": "血印记规则",
+          "text": "技能检定中揭示的第 1 枚血印记效果为修正减 1 并额外揭示 1 枚标记；若本次检定失败，将本次揭示的 1 枚血印记封印在执行检定的调查员卡上（每名调查员最多封印 3 枚，全战役上限 12 枚）。同一检定中后续揭示的血印记均为修正减 1 并额外揭示 1 枚标记。"
+        },
+        {
+          "id": "predator",
+          "title": "捕食者关键字",
+          "text": "敌人阶段中，在猎手敌人移动之后、敌人攻击之前，每名准备状态且未交战的捕食者敌人对同地点一名战斗值低于自身的非精英敌人造成 1 点伤害（优先选择剩余生命值最低者）。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "无结局",
+          "text": "若无结局（每位调查员均被击败）：你很快意识到暗夜中潜伏的猎食者远不止朱莉娅一人。你在刺眼晨光中苏醒并与雷诺兹侦探会合。在战役日志记录“调查员未能阻止朱莉娅·斯特恩”，往混乱袋加入 1 枚血印记，每位调查员获得血疫弱点，获得胜利区经验外加 3 点额外经验，跳转至结局 4。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "历经苦战后你制服了朱莉娅，没有取她性命而是将她击昏，寄望日后能找到救治之法；等你折返时她却已再度遁入暗影。在战役日志记录“调查员饶了朱莉娅·斯特恩一命”。每位调查员获得胜利区经验，全队可共同花费每名调查员 2 点经验以从混乱袋移除 1 枚血印记。跳转至结局 4。"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "漫长的狩猎终于画上句号。亲手终结朱莉娅令人唏嘘，却是守护滨水区安宁的无奈之举。在战役日志记录“调查员杀死了朱莉娅·斯特恩”，从混乱袋永久移除 1 枚血印记，每位调查员获得胜利区经验，跳转至结局 4。"
+        },
+        {
+          "id": "resolution3",
+          "title": "结局 3",
+          "text": "整整三夜的追捕艰苦卓绝，朱莉娅却太过敏捷狡猾。到了第三个清晨，你决定先与雷诺兹侦探汇合，追查这场血祸的真正源头。在战役日志记录“调查员未能阻止朱莉娅·斯特恩”，每位调查员获得胜利区经验外加 2 点额外经验，进入结局 4。"
+        },
+        {
+          "id": "resolution4",
+          "title": "结局 4",
+          "text": "回到雷诺兹侦探办公室后，所有线索都指向朱莉娅工作的新地平线肉类加工厂，夜间曾有人目击身穿长袍的神秘教徒在厂区出没。选择一名调查员将雷诺兹侦探剧情资产加入牌组；若调查员发现了祭祀匕首，选择一名调查员将兹布拉莫尔特之牙加入牌组。结束本关时身上封印 3 枚血印记且尚未持有血疫的调查员各自获得 1 张血疫弱点。释放所有封印血印记归还混乱袋，前往第二章：新地平线。"
+        }
+      ]
+    }
+  }
+}

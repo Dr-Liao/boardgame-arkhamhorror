@@ -610,6 +610,9 @@ export const FAST_TESTS = Object.freeze([
   'acceptance-12-a-shard1.test.mjs',
   'acceptance-12-a-shard2.test.mjs',
   'acceptance-12-a-shard3.test.mjs',
+  'acceptance-12-a-flames.test.mjs',
+  'acceptance-12-a-smoke-repair.test.mjs',
+  'acceptance-12-a-queen-runtime.test.mjs',
   'acceptance-50-a.test.mjs',
   'acceptance-50-a-notz-repair.test.mjs',
   'acceptance-50-a-dwl-repair.test.mjs',
@@ -619,6 +622,14 @@ export const FAST_TESTS = Object.freeze([
   'acceptance-90-a.test.mjs',
   'acceptance-98-a.test.mjs',
   'acceptance-99-a.test.mjs',
+  'side-story-fortuneAndFolly.test.mjs',
+  'side-story-theMidwinterGala.test.mjs',
+  'side-story-filmFatale.test.mjs',
+  'return-player-tfa-tcu.test.mjs',
+  'ret-tfa-chapters.test.mjs',
+  'ret-tcu-chapters.test.mjs',
+  'boa-campaign.test.mjs',
+  'cob-campaign.test.mjs',
 ])
 
 export const SLOW_TESTS = Object.freeze([

@@ -5,12 +5,11 @@
 // 非玩家卡（幕/密谋/地点/敌人/诡计/剧情资产/提示卡），供重返战役章节的
 // requiredPackIds 与 zone 归属校验使用。
 import { ALL_CARDS } from '../../../src/cards/cards-data.js'
-import { returnPlayerCards, returnWeaknesses } from '../../../src/deck/return-packs.js'
+import { returnDerivedWeaknesses, returnPlayerCards, returnWeaknesses } from '../../../src/deck/return-packs.js'
 import { CONTENT_SCHEMA_VERSION } from '../../schema.js'
 
-// 玩家侧卡（50001–50010 / 51001–51010 / 52001–52010 与四个基础弱点）已在
-// `content/packs/returnPlayer/manifests.js` 登记，本文件不重复收录。
-const PLAYER_CARD_CODES = new Set([...returnPlayerCards, ...returnWeaknesses])
+// 玩家侧卡已在 `content/packs/returnPlayer/manifests.js` 登记，本文件不重复收录。
+const PLAYER_CARD_CODES = new Set([...returnPlayerCards, ...returnWeaknesses, ...returnDerivedWeaknesses])
 
 const encounterTypes = new Set(['enemy', 'treachery'])
 
@@ -77,5 +76,19 @@ export const returnCampaignPacks = Object.freeze([
     packCode: 'rtptc',
     ranges: [{ from: '52014', to: '52078' }, { from: '52023b', to: '52063b' }],
     dependencies: ['core', 'carcosaCampaign'],
+  }),
+  campaignPack({
+    id: 'rttfaCampaign',
+    name: '重返失落的时代 · 战役内容',
+    packCode: 'rttfa',
+    ranges: [{ from: '53016', to: '53080' }, { from: '53029b', to: '53046b' }],
+    dependencies: ['core', 'tfaCampaign'],
+  }),
+  campaignPack({
+    id: 'rttcuCampaign',
+    name: '重返万象无终 · 战役内容',
+    packCode: 'rttcu',
+    ranges: [{ from: '54016', to: '54075' }, { from: '54037b', to: '54039b' }],
+    dependencies: ['core', 'tcuCampaign'],
   }),
 ])

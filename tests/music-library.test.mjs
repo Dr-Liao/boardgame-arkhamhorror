@@ -64,6 +64,15 @@ test('沉没之城旧版默认歌单跟随新版曲目，手动排序和自动�
   write({ [id]: { tracks, includeCustom: false } })
   assert.deepEqual(read(id).tracks.map(track => track.id), tracks)
 })
+test('第二季旧版默认歌单跟随新版曲目，自定义配置仍保留', t => {
+  const { write, read } = fixture(t)
+  const id = 'brethrenOfAsh/spreadingFlames'
+  const oldTracks = ['darkestChild', 'chasePulse', 'controlledChaos']
+  write({ [id]: { tracks: oldTracks, includeCustom: true } })
+  assert.deepEqual(read(id).tracks.map(track => track.id), SCENARIO_MUSIC.brethrenOfAsh.spreadingFlames.tracks)
+  write({ [id]: { tracks: oldTracks, includeCustom: false } })
+  assert.deepEqual(read(id).tracks.map(track => track.id), oldTracks)
+})
 test('损坏配置保留有效歌单并提示；越界与链接引用被拒绝', t => {
   const { root, custom, write, read } = fixture(t)
   write({ [chapter]: ['ritual'] }); read(chapter)

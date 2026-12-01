@@ -1698,7 +1698,7 @@ function abilityApi(state, events) {
       const inv = state.investigators[seat]
       return deckOpsApi().searchPlayableAsset(state, inv, {
         ...options, canPlay: candidate => canPlayAssetSearchCandidate(state, inv, candidate, options),
-        play: ({ zone, code }) => doPlay(state, seat, code, events, false, true, null, null, null, null, 0, null, null,
+        play: ({ zone, code }) => doPlay(state, seat, code, events, false, true, null, null, null, null, options.discount || 0, null, null,
           { assetOrigin: zone, hostIgnoresSlots: options.hostIgnoresSlots }),
       }, events)
     },
@@ -2313,6 +2313,7 @@ export function scenarioRuntime(state, events, testSource = null) {
   captureSeat,
   freeCapturedSeat,
   addBasicWeakness,
+  drawSetAsideWeakness,
   // 2026-10-25 第五轮：剧情资产附属到敌人 / 地点当前帷幕读点。
   attachCardTo: (...args) => attachCardTo(...args),
   entityModifierTotal,
@@ -2417,6 +2418,22 @@ export function scenarioRuntime(state, events, testSource = null) {
 
 // Phase 6（6d-14）：弱点结算搬进 weakness.js；同样惰性装配（依赖表在顶层立即求值）。
 let resolveWeaknessImpl = null
+function drawSetAsideWeakness(state, seat, code, events) {
+  const inv = state.investigators[seat]
+  const pile = state.scenarioZones?.setAside
+  const index = pile?.indexOf(code) ?? -1
+  const definition = cardDef(code)
+  if (!inv || inv.defeated || inv.resigned || index < 0 || !definition || !isWeaknessCode(code)) return false
+  pile.splice(index, 1)
+  const name = cardName(code)
+  const hidden = !!definition.hidden
+  info(state, events, hidden ? `⚠️ ${inv.name} 从搁置区抽到了一张隐私弱点。`
+    : `⚠️ ${inv.name} 从搁置区抽到了弱点「${name}」。`)
+  presentWeaknessDraw(state, inv, definition, events, { hidden, name })
+  resolveWeakness(state, inv, definition, events, [])
+  return true
+}
+
 function resolveTekeliWeakness(state, seat, code, events, options = {}) {
   const inv = state.investigators[seat]
   const def = cardDef(code)
@@ -3019,7 +3036,7 @@ function canPlayAssetSearchCandidate(state, inv, { zone, code }, options) {
     && sealAvailable(state, entry) && tokenCostAvailable(state, inv, entry?.additionalTokenCost)
     && bondedPlayCostAvailable(state, inv, code)
     && (options.reservedResources || 0) <= availableResources(inv)
-    && playCost(state, inv, def) + (options.reservedResources || 0) <= availablePlayResources(state, inv, def)
+    && Math.max(0, playCost(state, inv, def) - (options.discount || 0)) + (options.reservedResources || 0) <= availablePlayResources(state, inv, def)
 }
 
 function canPlayNamedAsset(state, inv, options) {
@@ -3046,7 +3063,9 @@ function canPlayCardAsEffect(state, inv, def, { free = false, discount = 0 } = {
 
 function deckOpsApi() {
   deckOpsImpl ||= createDeckOps({
-    canPlaySearchedCard: (state, inv, def) => !playAccess(def.code).onlyFromDiscard
+    canPlaySearchedCard: (state, inv, def, options) => options.free
+      ? canPlayCardAsEffect(state, inv, def, { free: true })
+      : !playAccess(def.code).onlyFromDiscard
       && !cannotPlayTypes(inv, state).has(def.type) && lolaCanUseCard(inv,def.code)
       && !cardPlayBlockedReason(state,inv,def)
       && !playConditionError(state,inv,def.code,playConditionHelpers(state))

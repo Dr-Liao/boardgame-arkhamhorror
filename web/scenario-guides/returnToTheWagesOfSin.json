@@ -1,0 +1,171 @@
+{
+  "id": "returnToTheWagesOfSin",
+  "campaignId": "returnToTheCircleUndone",
+  "sourceKind": "authored",
+  "officialChinese": false,
+  "note": "本关按重返剧本参考卡 54034 布置，新增伊琳·麦考伊剧情线（54035/54036/54041）、新版绞刑者河与两名新异端者，并自动结算关前通用塔罗占卜。",
+  "locales": {
+    "zh": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "冒险 IV：重返恶罪报应",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "绞刑者山丘上鬼雾弥漫，游荡的亡魂仍在追讨两百年前的旧债。这一次，虔诚女巫伊琳·麦考伊也在荒芜的农田间等候答案，而更危险的怨灵与诅咒草药已潜伏在双层遭遇牌库之中。"
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "重返设置差异",
+          "text": "遵循万象无终剧本手册布置本关，将罪恶之城替换为诅咒之城，在劫难逃替换为难言命运，冥界替换为惘界，被困的灵魂替换为嗜血魂灵，巫法替换为邪术，并加入重返恶罪报应遭遇组。将伊琳·麦考伊剧情支援（54041）放在一边；若剧本日志记录「伊琳想要会面」，用场景 1a「追寻答案」（54035）替换原场景 1a，推进至场景 2 时同时使用原版 05165 与新版 54036「追寻彼岸」。两张绞刑者河（05166/54037）随机二选一；2 张新版异端者（54038/54039）并入原版 6 张（8 选 4 放一边）。"
+        },
+        {
+          "id": "tarotSetup",
+          "title": "关前通用塔罗占卜",
+          "text": "本关在开局布置阶段自动结算通用塔罗占卜，优先读取战役命运牌阵中的本章大阿卡纳，否则按当前牌阵模式抽取并结算正逆位效果。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54034b",
+          "title": "看守人的攫噬强化规则（54034）",
+          "text": "本场冒险期间，结算「看守人的攫噬」诡计时，幽灵看守人在攻击后不会横置。将 54034 附属到冒险参考卡作为提醒。"
+        },
+        {
+          "id": "cards-54035-54041",
+          "title": "伊琳剧情线、新异端者与独脚金（54035–54041）",
+          "text": "追寻答案（54035）背面将伊琳·麦考伊（54041）置入闹鬼农田；追寻彼岸（54036）允许在驱除幽灵时将其压于伊琳底下并谈判转移至场景 2 底下，集齐 3 张即可进入结局 3 并招募伊琳加入牌组（+1 意志，3 秘密取消诅咒或力量诡计）。独脚金（54040）会在基础与幽灵牌库间穿梭；两名新异端者（54038/54039）分别要求在无线索的绞刑者河驱除或躲避幽灵看守人。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "未达成结局",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "若至少一位调查员撤退，转至结局 1；若每位调查员均被击败，转至结局 2。"
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "结局 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "晨光刺破鬼雾，绞刑者山丘重归平静。记录仍有若干名异端者被释放到阿卡姆（场景 1 固定为 4 名；不超过 3 名时在遗留记忆下记录「一缕鬼灵迷雾」），获得胜利区经验。"
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "结局 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "幽灵看守人降临在你面前，随即随退散的迷雾一同消失。记录「调查员从看守人之拥下存活」与被释放到阿卡姆的异端者数量，获得胜利区经验。"
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "结局 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "你协助伊琳从三名亡魂身上找到了她追寻的答案。记录「有 1 名异端者被释放到阿卡姆」「血染树雕」遗留记忆以及「伊琳加入了调查员」，一位调查员将伊琳·麦考伊（54041）加入战役牌组，获得胜利区经验。"
+            }
+          ]
+        }
+      ]
+    },
+    "en": {
+      "intro": [
+        {
+          "id": "intro-0",
+          "title": "Scenario IV: Return to The Wages of Sin",
+          "children": [
+            {
+              "id": "intro-0-0",
+              "text": "Spectral mist clings to Hangman's Hill where restless spirits demand old debts. This time the devoted witch Erynn MacAoidh waits in the haunted fields for answers while deadlier Heretics and cursed Witchweed lurk across both encounter decks."
+            }
+          ]
+        }
+      ],
+      "setup": [
+        {
+          "id": "returnToSetup",
+          "title": "Return to Setup Changes",
+          "text": "Perform setup as in The Circle Undone Campaign Guide, replacing City of Sins with City of the Damned, Inexorable Fate with Unspeakable Fate, Realm of Death with Unstable Realm, Trapped Spirits with Bloodthirsty Spirits, and Witchcraft with Hexcraft, plus Return to The Wages of Sin. Set Erynn MacAoidh (54041) aside; if Erynn wants to meet, replace Act 1 with In Pursuit of Answers (54035) and use both Act 2s (05165 and 54036). Randomly pick 1 of 2 Hangman's Brook copies (05166/54037) and shuffle the 2 new Heretics (54038/54039) into the 8-card Heretic pool (set 4 aside)."
+        },
+        {
+          "id": "tarotSetup",
+          "title": "Universal Tarot Reading",
+          "text": "Before play begins, automatically perform the universal tarot reading, revealing the chapter's campaign destiny card if active or drawing under the selected spread mode."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "rule-54034b",
+          "title": "The Watcher's Grasp Reminder (54034)",
+          "text": "For the duration of this scenario, while resolving The Watcher's Grasp treachery, The Spectral Watcher does not exhaust after it attacks. Attach card 54034 to the scenario reference card as a reminder."
+        },
+        {
+          "id": "cards-54035-54041",
+          "title": "Erynn's Path, New Heretics, and Witchweed (54035-54041)",
+          "text": "Act 1b (54035) places Erynn MacAoidh (54041) at Haunted Fields; Act 2a (54036) lets you place banished ghosts beneath Erynn and parley them onto the act to reach Resolution 3 and add Erynn to a deck. Witchweed (54040) jumps between standard and spectral decks, and the two new Heretics (54038/54039) are banished at Hangman's Brook or by evading The Spectral Watcher."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "children": [
+            {
+              "id": "noResolution-0",
+              "text": "If at least one investigator resigned, proceed to Resolution 1; if all investigators were defeated, proceed to Resolution 2."
+            }
+          ]
+        },
+        {
+          "id": "r1",
+          "title": "Resolution 1",
+          "children": [
+            {
+              "id": "r1-0",
+              "text": "Sunlight pierces the fog and Hangman's Hill grows quiet. Record how many Heretics were unleashed unto Arkham (4 if on Act 1; record Wisp of Spectral Mist if 3 or fewer) and earn victory display experience."
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "title": "Resolution 2",
+          "children": [
+            {
+              "id": "r2-0",
+              "text": "The Spectral Watcher looms over you before vanishing with the receding mist. Record that the investigators survived the Watcher's embrace and how many Heretics were unleashed unto Arkham, then earn victory display experience."
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "title": "Resolution 3",
+          "children": [
+            {
+              "id": "r3-0",
+              "text": "You help Erynn glean the answers she sought from three spirits. Record 1 Heretic unleashed unto Arkham, Bloody Tree Carvings under Mementos Discovered, and that Erynn joined the investigators; one investigator adds Erynn MacAoidh (54041) to their deck and earns victory display experience."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

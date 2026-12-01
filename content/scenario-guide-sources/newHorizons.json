@@ -1,0 +1,175 @@
+{
+  "id": "newHorizons",
+  "campaignId": "childrenOfBlood",
+  "note": "第二章：新地平线（白昼/黑夜双线工厂、浅层/深层洞窟、兹布拉莫尔特三形态与猩红之歌/伪造许可证奖励）",
+  "locales": {
+    "en": {
+      "intro": [
+        {
+          "id": "intro",
+          "title": "Scenario II: New Horizons",
+          "text": "With Detective Reynolds at your side, you head to the New Horizons facility in the Waterfront District. Reynolds lays out two approaches: walk in during the day with his warrant while workers are present, or wait until after dark and break in with lockpicks. Add 1 cultist token to the chaos bag for the remainder of the campaign, then choose as a group whether to search during the day (Setup v. I) or after dark (Setup v. II)."
+        }
+      ],
+      "setup": [
+        {
+          "id": "setupDay",
+          "title": "Setup (v. I — Search During the Day)",
+          "children": [
+            {
+              "id": "gatherDay",
+              "text": "Gather New Horizons, Afflicted, Blood Blight, Bloodthirst, Hunted, Infected, Sanguine Secrets, Vermin, and Flying Terrors. Put each Day location into play and remove each Night location from the game. Each investigator begins at a Factory Floor location of their choice, and 1 Factory Worker spawns at each Factory Floor."
+            },
+            {
+              "id": "agendaDay",
+              "text": "Construct the agenda deck using Busy Day and Digging Deeper (v. I). Set aside Javier Rivera, Blighted Workers, Echoing in Darkness, Infected, Flying Terrors, Forged Permit, and Sanguine Song; remove Night Watchman from the game."
+            }
+          ]
+        },
+        {
+          "id": "setupNight",
+          "title": "Setup (v. II — Search After Dark)",
+          "children": [
+            {
+              "id": "gatherNight",
+              "text": "Gather New Horizons, Afflicted, Children of Blood, Infected, Preyed Upon, Sanguine Secrets, Stalked, Flying Terrors, and Reeking Decay. Put each Night location into play and remove each Day location from the game. Each investigator begins at a Factory Floor location of their choice."
+            },
+            {
+              "id": "agendaNight",
+              "text": "Construct the agenda deck using Quiet Night and Digging Deeper (v. II). Set aside Night Watchman, Blighted Workers, Echoing in Darkness, Infected, Flying Terrors, Forged Permit, and Sanguine Song; remove Javier Rivera and Factory Workers from the game."
+            }
+          ]
+        },
+        {
+          "id": "cavesAndBeast",
+          "title": "Subterranean Caverns and Zburamoarte",
+          "text": "Set aside Descending Tunnel along with the Shallow Tunnels cavern locations (Easy/Standard) or Darkest Depths cavern locations (Hard/Expert). Set aside the difficulty-matched form of Zburamoarte (Lethargic Beast, The Source of the Blight, or Progenitor of Monsters) and remove the other copies."
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "dayNightVariants",
+          "title": "Day and Night Approaches",
+          "text": "Searching during the day pits investigators against bustling workers and manager Javier Rivera, while infiltrating at night confronts stalkers and the bloodthirsty Night Watchman. Both routes lead beneath Storage into the cavern lair of Zburamoarte."
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "No Resolution",
+          "text": "If no resolution was reached (each investigator was defeated): You awaken at dawn to Detective Reynolds checking your wounds outside the factory. Add 1 blood token to the chaos bag for the remainder of the campaign, each investigator earns victory XP, and skip to Resolution 5."
+        },
+        {
+          "id": "resolution1",
+          "title": "Resolution 1",
+          "text": "You emerge from the meat packing facility battered and bruised without uncovering everything inside, though you learned the name of its owner and cult leader: Howard Wilkes. Record that the investigators did not complete their search and left Zburamoarte alive. Earn victory XP, optionally spend 2 per investigator XP to remove 1 blood token, and skip to Resolution 5."
+        },
+        {
+          "id": "resolution2",
+          "title": "Resolution 2",
+          "text": "You uncovered the cult's activities beneath the warehouse and traced them to owner Howard Wilkes, though the beast below remains alive. Record that the investigators completed their search and left Zburamoarte alive. Earn victory XP, optionally spend 2 per investigator XP to remove 1 blood token, and skip to Resolution 5."
+        },
+        {
+          "id": "resolution3",
+          "title": "Resolution 3",
+          "text": "After a desperate battle, you slay Zburamoarte, cutting off the tainted blood fueling the cult's rituals and the meat packing plant. Yet Howard Wilkes still walks free. Record that the investigators completed their search and defeated Zburamoarte, remove 1 blood token from the chaos bag, earn victory XP, and skip to Resolution 5."
+        },
+        {
+          "id": "resolution4",
+          "title": "Resolution 4",
+          "text": "Overwhelmed by chanting cultists, you are dragged into the caverns before blacking out and waking alone on the factory floor at dawn. Record that the investigators were left to the cult's mercy, add 2 blood tokens to the chaos bag, each investigator without The Blood Blight adds it to their deck, earn victory XP, and proceed to Resolution 5."
+        },
+        {
+          "id": "resolution5",
+          "title": "Resolution 5",
+          "text": "Regrouping with Detective Reynolds, you prepare to confront Howard Wilkes. If the investigators found a sheet of arcane symbols, choose an investigator to add Sanguine Song to their deck. If the investigators found forged permits, choose an investigator to add Forged Permit to their deck. Each investigator who ended with 2 or more sealed blood tokens adds The Blood Blight if not already a bearer. Release all sealed blood tokens and proceed to Interlude: Friends in Low Places."
+        }
+      ]
+    },
+    "zh": {
+      "intro": [
+        {
+          "id": "intro",
+          "title": "第二章：新地平线",
+          "text": "你与雷诺兹侦探来到滨水区的新地平线肉类加工厂。侦探提出两种潜入策略：趁着白昼持搜查令明查（但工人们在场会让局势复杂），或者等到夜幕降临用开锁工具悄悄潜入。往混乱袋永久加入 1 枚异教徒标记，随后全队决定在白昼搜查（布置版本一）还是夜幕降临后搜查（布置版本二）。"
+        }
+      ],
+      "setup": [
+        {
+          "id": "setupDay",
+          "title": "布置（版本一：白昼搜查）",
+          "children": [
+            {
+              "id": "gatherDay",
+              "text": "收集新地平线、受难者、血疫蔓延、嗜血、猎物、感染、猩红秘辛、血疫鼠群与核心包对应遭遇组。放置全部白昼工厂地点入场，移出全部黑夜工厂地点。每位调查员任选一间工厂车间开始，并在两间工厂车间各生成 1 名工厂工人。"
+            },
+            {
+              "id": "agendaDay",
+              "text": "使用繁忙白昼与深入险境版本一构筑密谋牌库。将哈维尔·里维拉、疫化苦工、黑暗回响、感染组、猩红之歌与伪造许可证放到一边，将夜班守卫移出游戏。"
+            }
+          ]
+        },
+        {
+          "id": "setupNight",
+          "title": "布置（版本二：黑夜潜入）",
+          "children": [
+            {
+              "id": "gatherNight",
+              "text": "收集新地平线、受难者、血之子、感染、沦为猎物、猩红秘辛、尾随暗影与核心包对应遭遇组。放置全部黑夜工厂地点入场，移出全部白昼工厂地点。每位调查员任选一间工厂车间开始游戏。"
+            },
+            {
+              "id": "agendaNight",
+              "text": "使用寂静长夜与深入险境版本二构筑密谋牌库。将夜班守卫、疫化苦工、黑暗回响、感染组、猩红之歌与伪造许可证放到一边，将哈维尔·里维拉与工厂工人移出游戏。"
+            }
+          ]
+        },
+        {
+          "id": "cavesAndBeast",
+          "title": "地下洞窟与兹布拉莫尔特",
+          "text": "将下行隧道以及对应难度的洞窟侧室（简单/标准为浅层隧道，困难/专家为幽暗深窟）放到一边。按难度将对应形态的兹布拉莫尔特（蛰伏血兽、血疫之源或群魔之祖）放到一边并移出其余形态。"
+        }
+      ],
+      "specialRules": [
+        {
+          "id": "dayNightVariants",
+          "title": "昼夜潜入路线",
+          "text": "白昼行动将遭遇巡逻的工厂工人与厂长哈维尔·里维拉；黑夜潜入则直面潜伏怪物与嗜血屠夫夜班守卫。两条路线最终都会穿过冷库储藏室深入兹布拉莫尔特的巢穴。"
+        }
+      ],
+      "story": [],
+      "resolutions": [
+        {
+          "id": "noResolution",
+          "title": "无结局",
+          "text": "若无结局（每位调查员均被击败）：你在清晨伴随雷诺兹侦探的呼唤醒来，浑身关节剧痛。往混乱袋永久加入 1 枚血印记，每位调查员获得胜利区经验，跳转至结局 5。"
+        },
+        {
+          "id": "resolution1",
+          "title": "结局 1",
+          "text": "你狼狈撤出肉类加工厂，虽未能查清厂内全部秘密，却得知工厂老板兼邪教首领名为霍华德·威尔克斯。记录“调查员未能完成搜查”与“调查员放走了兹布拉莫尔特”。获得胜利区经验，全队可花费每名调查员 2 点经验移除 1 枚血印记，跳转至结局 5。"
+        },
+        {
+          "id": "resolution2",
+          "title": "结局 2",
+          "text": "你查明了厂房地底异教徒的勾当并锁定幕后黑手霍华德·威尔克斯，但深窟中的怪物仍未被消灭。记录“调查员完成了搜查”与“调查员放走了兹布拉莫尔特”。获得胜利区经验，全队可花费每名调查员 2 点经验移除 1 枚血印记，跳转至结局 5。"
+        },
+        {
+          "id": "resolution3",
+          "title": "结局 3",
+          "text": "历经惨烈血战，你终于斩杀了庞大畸形体兹布拉莫尔特，切断了邪教仪式与腐化肉类的血疫源头。然而工厂主人霍华德·威尔克斯仍逍遥法外。记录“调查员完成了搜查”与“调查员击败了兹布拉莫尔特”，从混乱袋移除 1 枚血印记，获得胜利区经验，跳转至结局 5。"
+        },
+        {
+          "id": "resolution4",
+          "title": "结局 4",
+          "text": "你被狂热教徒团团制服并拖入深窟举行仪式，昏迷至次日清晨才在车间地板醒来。记录“调查员落入异教徒之手”，往混乱袋永久加入 2 枚血印记，尚未持有血疫弱点的调查员各自获得 1 张血疫弱点，获得胜利区经验，进入结局 5。"
+        },
+        {
+          "id": "resolution5",
+          "title": "结局 5",
+          "text": "与雷诺兹侦探重新汇合后，你们准备直面霍华德·威尔克斯。若发现了奥术符号手稿，选择一名调查员将猩红之歌加入牌组；若发现了伪造许可证，选择一名调查员将伪造许可证加入牌组。结束本关时封印至少 2 枚血印记且尚未持有血疫的调查员获得血疫弱点。释放所有封印血印记归还混乱袋，前往幕间：暗处之友。"
+        }
+      ]
+    }
+  }
+}

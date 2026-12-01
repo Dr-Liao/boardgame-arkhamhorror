@@ -6,25 +6,25 @@
     "effectsEntries": 0,
     "effectsTopLevelFields": 0,
     "escapeCards": 0,
-    "descriptorEntries": 1767,
-    "descriptorAbilities": 2575,
+    "descriptorEntries": 1798,
+    "descriptorAbilities": 2675,
     "abilityKinds": 12,
     "windows": 165,
     "effectPrimitives": 56,
-    "nonPlayerCards": 532,
-    "behaviorLines": 99315,
+    "nonPlayerCards": 584,
+    "behaviorLines": 110415,
     "declaredScenarios": 3
   },
   "channels": {
-    "descriptor": 1767,
+    "descriptor": 1798,
     "data": 4
   },
   "nonPlayer": {
     "byScope": {
-      "enemy": 176,
-      "location": 149,
-      "treachery": 46,
-      "storyAsset": 120,
+      "enemy": 182,
+      "location": 166,
+      "treachery": 50,
+      "storyAsset": 145,
       "act": 16,
       "scenario": 8,
       "agenda": 17
@@ -541,6 +541,41 @@
       "11766",
       "12009",
       "12099",
+      "12113",
+      "12115",
+      "12118",
+      "12119",
+      "12120",
+      "12122",
+      "12125",
+      "12132",
+      "12145",
+      "12146",
+      "12147",
+      "12148",
+      "12149",
+      "12150",
+      "12151",
+      "12153",
+      "12154",
+      "12156",
+      "12159",
+      "12164",
+      "12180",
+      "12185",
+      "12186",
+      "12187",
+      "12188",
+      "12189",
+      "12193",
+      "13029",
+      "13030",
+      "13066",
+      "13067",
+      "13093a",
+      "13093b",
+      "13105",
+      "13118",
       "50015",
       "50016",
       "50027",
@@ -554,17 +589,34 @@
       "51044",
       "51068",
       "51071",
+      "53037",
+      "54041",
+      "54061",
+      "71016",
+      "71022",
+      "71028",
+      "71034",
+      "71040",
+      "71046",
+      "71052",
+      "72005",
+      "72006",
+      "72007",
+      "72024",
       "83055",
       "83056",
       "83057",
       "83058",
+      "88043",
+      "88044",
+      "88045",
       "goatSpawn",
       "relentlessDarkYoung",
       "screechingByakhee",
       "wolfManDrew"
     ],
-    "abilities": 587,
-    "modifiers": 157
+    "abilities": 644,
+    "modifiers": 167
   },
   "declaration": {
     "abilityScopes": [
@@ -581,8 +633,14 @@
     "behaviorFiles": [
       "content/campaigns/allOrNothing/scenarios/allOrNothing/behavior.js",
       "content/campaigns/badBlood/scenarios/badBlood/behavior.js",
+      "content/campaigns/brethrenOfAsh/scenarios/queenOfAsh/behavior.js",
+      "content/campaigns/brethrenOfAsh/scenarios/smokeAndMirrors/behavior.js",
+      "content/campaigns/brethrenOfAsh/scenarios/spreadingFlames/behavior.js",
       "content/campaigns/byTheBook/scenarios/byTheBook/behavior.js",
       "content/campaigns/carnevaleOfHorrors/scenarios/carnevaleOfHorrors/behavior.js",
+      "content/campaigns/childrenOfBlood/scenarios/bloodMoney/behavior.js",
+      "content/campaigns/childrenOfBlood/scenarios/newHorizons/behavior.js",
+      "content/campaigns/childrenOfBlood/scenarios/riverOfBlood/behavior.js",
       "content/campaigns/curseOfTheRougarou/scenarios/curseOfTheRougarou/behavior.js",
       "content/campaigns/edgeOfTheEarth/scenarios/cityOfTheElderThings/behavior.js",
       "content/campaigns/edgeOfTheEarth/scenarios/fatalMirage/behavior.js",
@@ -593,6 +651,9 @@
       "content/campaigns/edgeOfTheEarth/scenarios/theHeartOfMadnessPart2/behavior.js",
       "content/campaigns/edgeOfTheEarth/scenarios/toTheForbiddenPeaks/behavior.js",
       "content/campaigns/enthrallingEncore/scenarios/enthrallingEncore/behavior.js",
+      "content/campaigns/filmFatale/scenarios/filmFatale/behavior.js",
+      "content/campaigns/fortuneAndFolly/scenarios/fortuneAndFollyPartI/behavior.js",
+      "content/campaigns/fortuneAndFolly/scenarios/fortuneAndFollyPartII/behavior.js",
       "content/campaigns/guardiansOfTheAbyss/scenarios/theEternalSlumber/behavior.js",
       "content/campaigns/guardiansOfTheAbyss/scenarios/theNightsUsurper/behavior.js",
       "content/campaigns/laidToRest/scenarios/laidToRest/behavior.js",
@@ -607,6 +668,15 @@
       "content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheDevourerBelow/behavior.js",
       "content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheGathering/behavior.js",
       "content/campaigns/returnToNightOfTheZealot/scenarios/returnToTheMidnightMasks/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToAtDeathsDoorstep/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToBeforeTheBlackThrone/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToDisappearanceAtTheTwilightEstate/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToForTheGreaterGood/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToInTheClutchesOfChaos/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToTheSecretName/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToTheWagesOfSin/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToTheWitchingHour/behavior.js",
+      "content/campaigns/returnToTheCircleUndone/scenarios/returnToUnionAndDisillusion/behavior.js",
       "content/campaigns/returnToTheDunwichLegacy/scenarios/returnToBloodOnTheAltar/behavior.js",
       "content/campaigns/returnToTheDunwichLegacy/scenarios/returnToExtracurricularActivities/behavior.js",
       "content/campaigns/returnToTheDunwichLegacy/scenarios/returnToLostInTimeAndSpace/behavior.js",
@@ -615,6 +685,16 @@
       "content/campaigns/returnToTheDunwichLegacy/scenarios/returnToTheMiskatonicMuseum/behavior.js",
       "content/campaigns/returnToTheDunwichLegacy/scenarios/returnToUndimensionedAndUnseen/behavior.js",
       "content/campaigns/returnToTheDunwichLegacy/scenarios/returnToWhereDoomAwaits/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToHeartOfTheEldersPart1/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToHeartOfTheEldersPart2/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToShatteredAeons/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToTheBoundaryBeyond/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToTheCityOfArchives/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToTheDepthsOfYoth/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToTheDoomOfEztli/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToTheUntamedWilds/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToThreadsOfFate/behavior.js",
+      "content/campaigns/returnToTheForgottenAge/scenarios/returnToTurnBackTime/behavior.js",
       "content/campaigns/returnToThePathToCarcosa/scenarios/returnToAPhantomOfTruth/behavior.js",
       "content/campaigns/returnToThePathToCarcosa/scenarios/returnToBlackStarsRise/behavior.js",
       "content/campaigns/returnToThePathToCarcosa/scenarios/returnToCurtainCall/behavior.js",
@@ -678,6 +758,7 @@
       "content/campaigns/theForgottenAge/scenarios/threadsOfFate/behavior.js",
       "content/campaigns/theForgottenAge/scenarios/turnBackTime/behavior.js",
       "content/campaigns/theLabyrinthsOfLunacy/scenarios/theLabyrinthsOfLunacy/behavior.js",
+      "content/campaigns/theMidwinterGala/scenarios/theMidwinterGala/behavior.js",
       "content/campaigns/thePathToCarcosa/scenarios/aPhantomOfTruth/behavior.js",
       "content/campaigns/thePathToCarcosa/scenarios/blackStarsRise/behavior.js",
       "content/campaigns/thePathToCarcosa/scenarios/curtainCall/behavior.js",
@@ -698,7 +779,7 @@
       "content/campaigns/theScarletKeys/scenarios/withoutATrace/behavior.js",
       "content/campaigns/warOfTheOuterGods/scenarios/warOfTheOuterGods/behavior.js"
     ],
-    "behaviorLines": 99315,
+    "behaviorLines": 110415,
     "declaredScenarios": 3
   },
   "cards": [
@@ -7602,6 +7683,11 @@
       "descriptors": 2
     },
     {
+      "code": "12137",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
       "code": "50001",
       "channel": "descriptor",
       "descriptors": 0
@@ -7770,6 +7856,156 @@
       "code": "52013",
       "channel": "descriptor",
       "descriptors": 2
+    },
+    {
+      "code": "53001",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53002",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "53003",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53004",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53005",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "53006",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "53007",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53008",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53009",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53010",
+      "channel": "descriptor",
+      "descriptors": 0
+    },
+    {
+      "code": "53011",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53012",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "53013",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53014",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "53015",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "54001",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "54002",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "54003",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "54004",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "54005",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "54006",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "54007",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "54008",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "54009",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "54010",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "54011",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "54012",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "54013",
+      "channel": "descriptor",
+      "descriptors": 1
+    },
+    {
+      "code": "54014",
+      "channel": "descriptor",
+      "descriptors": 2
+    },
+    {
+      "code": "54015",
+      "channel": "descriptor",
+      "descriptors": 1
     },
     {
       "code": "60101",
